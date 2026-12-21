@@ -1,0 +1,4255 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_10",
+  "chapter": 10,
+  "title": "درس دهم",
+  "title_transliteration": "dars-e dahom",
+  "title_english": "Lesson Ten",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — Present and past of the same verb",
+      "farsi": "می‌ + [present stem] + [ending] ↔ [past stem] + [ending]",
+      "transliteration": "mi-[present stem]-[ending] / [past stem]-[ending]",
+      "english": "___ does / did.",
+      "grammar_note": "Present: می + present stem + -am, -i, -ad, -im, -id, -and. Past: past stem + the same endings, with no ending for او. داشتن and بودن do not take می.",
+      "examples": [
+        {
+          "farsi": "من نامه می‌نویسم.",
+          "transliteration": "man name mi-nevisam",
+          "english": "I write a letter.",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من نامه نوشتم.",
+          "transliteration": "man name neveshtam",
+          "english": "I wrote a letter.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "مادر ظرف‌ها را می‌شوید.",
+          "transliteration": "madar zarf-ha ra mi-shuyad",
+          "english": "Mother washes the dishes.",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "مادر ظرف‌ها را شست.",
+          "transliteration": "madar zarf-ha ra shost",
+          "english": "Mother washed the dishes.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — Asking 'what' with چه",
+      "farsi": "چه [noun] ...؟ / ... چه [verb]؟",
+      "transliteration": "che [noun] ...? / ... che [verb]?",
+      "english": "What ___?",
+      "grammar_note": "چه (che) = what. It can stand before a noun (what lessons) or before the verb (what did you read).",
+      "examples": [
+        {
+          "farsi": "چه درس‌هایی داشتی؟",
+          "transliteration": "che dars-ha-yi dashti",
+          "english": "What lessons did you have?",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "در درس فارسی چه خواندی؟",
+          "transliteration": "dar dars-e farsi che khandi",
+          "english": "What did you read in the Persian lesson?",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "موضوع درس علوم چه بود؟",
+          "transliteration": "mozu'-e dars-e 'olum che bud",
+          "english": "What was the topic of the science lesson?",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — Interest and opinion",
+      "farsi": "به [noun] علاقه دارم. / به نظر من ...",
+      "transliteration": "be [noun] 'alaqe daram / be nazar-e man ...",
+      "english": "I am interested in ___. / In my opinion ___.",
+      "grammar_note": "علاقه داشتن به = to be interested in. به نظر من = in my opinion.",
+      "examples": [
+        {
+          "farsi": "آیا به این موضوع علاقه داری؟",
+          "transliteration": "aya be in mozu' 'alaqe dari",
+          "english": "Are you interested in this topic?",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "به نظر من این موضوع خیلی جالب است.",
+          "transliteration": "be nazar-e man in mozu' kheyli jaleb ast",
+          "english": "In my opinion this topic is very interesting.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — Attached possessive endings",
+      "farsi": "[noun] + ـم / ـت / ـش",
+      "transliteration": "[noun]-am / -at / -ash",
+      "english": "my / your / his, her, its ___",
+      "grammar_note": "The short endings ـم (-am), ـت (-at), ـش (-ash) can replace من, تو, او: دلم = دل من. After a vowel a y is added: پایم.",
+      "examples": [
+        {
+          "farsi": "رنگش سفید و آبی است.",
+          "transliteration": "rangash sefid va abi ast",
+          "english": "Its colour is white and blue.",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "زیباست آن به پایم.",
+          "transliteration": "zibast an be payam",
+          "english": "It looks lovely on my foot.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "چشم‌هایش باز است.",
+          "transliteration": "cheshm-hayash baz ast",
+          "english": "Her eyes are open.",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "دلم خیلی سوخت.",
+          "transliteration": "delam kheyli sukht",
+          "english": "I felt very sorry.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — Short forms of 'to be'",
+      "farsi": "[noun / adjective] + ـم / ـیم",
+      "transliteration": "[noun / adjective]-am / -im",
+      "english": "I am ___. / We are ___.",
+      "grammar_note": "In poetry and speech هستم and هستیم can be shortened to endings: من ابرم = من ابر هستم.",
+      "examples": [
+        {
+          "farsi": "من ابرم.",
+          "transliteration": "man abram",
+          "english": "I am a cloud.",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من پاکم.",
+          "transliteration": "man pakam",
+          "english": "I am pure.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "ما نوریم.",
+          "transliteration": "ma nurim",
+          "english": "We are light.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "vocabulary": {
+    "days_of_week": [
+      {
+        "farsi": "شنبه",
+        "transliteration": "shanbe",
+        "english": "Saturday",
+        "id": "vocab_1001",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "یک‌شنبه",
+        "transliteration": "yek-shanbe",
+        "english": "Sunday",
+        "id": "vocab_1002",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دوشنبه",
+        "transliteration": "do-shanbe",
+        "english": "Monday",
+        "id": "vocab_1003",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سه‌شنبه",
+        "transliteration": "se-shanbe",
+        "english": "Tuesday",
+        "id": "vocab_1004",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چهارشنبه",
+        "transliteration": "chahar-shanbe",
+        "english": "Wednesday",
+        "id": "vocab_1005",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پنج‌شنبه",
+        "transliteration": "panj-shanbe",
+        "english": "Thursday",
+        "id": "vocab_1006",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "جمعه",
+        "transliteration": "jom'e",
+        "english": "Friday",
+        "id": "vocab_1007",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "months": [
+      {
+        "farsi": "فروردین",
+        "transliteration": "farvardin",
+        "english": "Farvardin (1st month)",
+        "id": "vocab_1008",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "اردیبهشت",
+        "transliteration": "ordibehesht",
+        "english": "Ordibehesht (2nd month)",
+        "id": "vocab_1009",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خرداد",
+        "transliteration": "khordad",
+        "english": "Khordad (3rd month)",
+        "id": "vocab_1010",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "تیر",
+        "transliteration": "tir",
+        "english": "Tir (4th month)",
+        "id": "vocab_1011",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مرداد",
+        "transliteration": "mordad",
+        "english": "Mordad (5th month)",
+        "id": "vocab_1012",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شهریور",
+        "transliteration": "shahrivar",
+        "english": "Shahrivar (6th month)",
+        "id": "vocab_1013",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مهر",
+        "transliteration": "mehr",
+        "english": "Mehr (7th month)",
+        "id": "vocab_1014",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آبان",
+        "transliteration": "aban",
+        "english": "Aban (8th month)",
+        "id": "vocab_1015",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آذر",
+        "transliteration": "azar",
+        "english": "Azar (9th month)",
+        "id": "vocab_1016",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دی",
+        "transliteration": "dey",
+        "english": "Dey (10th month)",
+        "id": "vocab_1017",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بهمن",
+        "transliteration": "bahman",
+        "english": "Bahman (11th month)",
+        "id": "vocab_1018",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "اسفند",
+        "transliteration": "esfand",
+        "english": "Esfand (12th month)",
+        "id": "vocab_1019",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "seasons": [
+      {
+        "farsi": "بهار",
+        "transliteration": "bahar",
+        "english": "spring",
+        "id": "vocab_1020",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "تابستان",
+        "transliteration": "tabestan",
+        "english": "summer",
+        "id": "vocab_1021",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پاییز",
+        "transliteration": "payiz",
+        "english": "autumn",
+        "id": "vocab_1022",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "زمستان",
+        "transliteration": "zemestan",
+        "english": "winter",
+        "id": "vocab_1023",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_time": [
+      {
+        "farsi": "هفته",
+        "transliteration": "hafte",
+        "english": "week",
+        "id": "vocab_1024",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "روز",
+        "transliteration": "ruz",
+        "english": "day",
+        "id": "vocab_1025",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ماه",
+        "transliteration": "mah",
+        "english": "month",
+        "id": "vocab_1026",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سال",
+        "transliteration": "sal",
+        "english": "year",
+        "id": "vocab_1027",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فصل",
+        "transliteration": "fasl",
+        "english": "season",
+        "id": "vocab_1028",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آخر",
+        "transliteration": "akhar",
+        "english": "end / last",
+        "id": "vocab_1029",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فردا",
+        "transliteration": "farda",
+        "english": "tomorrow",
+        "id": "vocab_1030",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_school": [
+      {
+        "farsi": "گفتگو",
+        "transliteration": "goftogu",
+        "english": "conversation",
+        "id": "vocab_1031",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "علوم",
+        "transliteration": "'olum",
+        "english": "science",
+        "id": "vocab_1032",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "موضوع",
+        "transliteration": "mozu'",
+        "english": "topic",
+        "id": "vocab_1033",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "زندگی",
+        "transliteration": "zendegi",
+        "english": "life",
+        "id": "vocab_1034",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "استوا",
+        "transliteration": "esteva",
+        "english": "equator",
+        "id": "vocab_1035",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "علاقه",
+        "transliteration": "'alaqe",
+        "english": "interest",
+        "id": "vocab_1036",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شیرینی",
+        "transliteration": "shirini",
+        "english": "sweets / pastry",
+        "id": "vocab_1037",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_nature": [
+      {
+        "farsi": "ابر",
+        "transliteration": "abr",
+        "english": "cloud",
+        "id": "vocab_1038",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "باران",
+        "transliteration": "baran",
+        "english": "rain",
+        "id": "vocab_1039",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خاک",
+        "transliteration": "khak",
+        "english": "soil / dust",
+        "id": "vocab_1040",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نور",
+        "transliteration": "nur",
+        "english": "light",
+        "id": "vocab_1041",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خورشید",
+        "transliteration": "khorshid",
+        "english": "sun",
+        "id": "vocab_1042",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آسمان",
+        "transliteration": "aseman",
+        "english": "sky",
+        "id": "vocab_1043",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ستاره",
+        "transliteration": "setare",
+        "english": "star",
+        "id": "vocab_1044",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گل",
+        "transliteration": "gol",
+        "english": "flower",
+        "id": "vocab_1045",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_objects_and_body": [
+      {
+        "farsi": "کفش",
+        "transliteration": "kafsh",
+        "english": "shoe",
+        "id": "vocab_1046",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چادر",
+        "transliteration": "chador",
+        "english": "chador (veil)",
+        "id": "vocab_1047",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سوزن",
+        "transliteration": "suzan",
+        "english": "needle",
+        "id": "vocab_1048",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چشم",
+        "transliteration": "cheshm",
+        "english": "eye",
+        "id": "vocab_1049",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پا",
+        "transliteration": "pa",
+        "english": "foot",
+        "id": "vocab_1050",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سر",
+        "transliteration": "sar",
+        "english": "head",
+        "id": "vocab_1051",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دل",
+        "transliteration": "del",
+        "english": "heart",
+        "id": "vocab_1052",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "چه",
+        "transliteration": "che",
+        "english": "what",
+        "id": "vocab_1053",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کدام",
+        "transliteration": "kodam",
+        "english": "which",
+        "id": "vocab_1054",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پس",
+        "transliteration": "pas",
+        "english": "so",
+        "id": "vocab_1055",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "حالا",
+        "transliteration": "hala",
+        "english": "now",
+        "id": "vocab_1056",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بعد از",
+        "transliteration": "ba'd az",
+        "english": "after",
+        "id": "vocab_1057",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مانند",
+        "transliteration": "manand",
+        "english": "like",
+        "id": "vocab_1058",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مثل",
+        "transliteration": "mesl",
+        "english": "like",
+        "id": "vocab_1059",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چون",
+        "transliteration": "chon",
+        "english": "because",
+        "id": "vocab_1060",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "وقتی",
+        "transliteration": "vaqti",
+        "english": "when",
+        "id": "vocab_1061",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هیچ کس",
+        "transliteration": "hich kas",
+        "english": "nobody",
+        "id": "vocab_1062",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "با هم",
+        "transliteration": "ba ham",
+        "english": "together",
+        "id": "vocab_1063",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "عالی",
+      "transliteration": "'ali",
+      "english": "excellent",
+      "id": "vocab_1064",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "جالب",
+      "transliteration": "jaleb",
+      "english": "interesting",
+      "id": "vocab_1065",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "آفریقایی",
+      "transliteration": "afriqayi",
+      "english": "African",
+      "id": "vocab_1066",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "معتدل",
+      "transliteration": "mo'tadel",
+      "english": "mild",
+      "id": "vocab_1067",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "گرم",
+      "transliteration": "garm",
+      "english": "warm / hot",
+      "id": "vocab_1068",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "سرد",
+      "transliteration": "sard",
+      "english": "cold",
+      "id": "vocab_1069",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "نرم",
+      "transliteration": "narm",
+      "english": "soft",
+      "id": "vocab_1070",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "پاک",
+      "transliteration": "pak",
+      "english": "pure",
+      "id": "vocab_1071",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "نمناک",
+      "transliteration": "namnak",
+      "english": "moist",
+      "id": "vocab_1072",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "تابان",
+      "transliteration": "taban",
+      "english": "shining",
+      "id": "vocab_1073",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "خندان",
+      "transliteration": "khandan",
+      "english": "smiling",
+      "id": "vocab_1074",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "گفتگو — کاوه و ژاله",
+      "title_english": "Dialogue — Kaveh and Zhale",
+      "sentences": [
+        {
+          "farsi": "کاوه: «ژاله، امروز به مدرسه رفتی؟»",
+          "transliteration": "kaveh: zhale, emruz be madrese rafti",
+          "english": "Kaveh: Zhale, did you go to school today?",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله: «بله، امروز به مدرسه رفتم.»",
+          "transliteration": "zhale: bale, emruz be madrese raftam",
+          "english": "Zhale: Yes, I went to school today.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "چه درس‌هایی داشتی؟",
+          "transliteration": "che dars-ha-yi dashti",
+          "english": "What lessons did you have?",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "امروز، درس فارسی، علوم و نقاشی داشتم.",
+          "transliteration": "emruz, dars-e farsi, 'olum va naqqashi dashtam",
+          "english": "Today I had Persian, science and drawing.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "در درس فارسی چه خواندی؟",
+          "transliteration": "dar dars-e farsi che khandi",
+          "english": "What did you read in Persian?",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "در درس فارسی، یک شعر خواندم.",
+          "transliteration": "dar dars-e farsi, yek she'r khandam",
+          "english": "In Persian I read a poem.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این شعر قشنگ بود؟",
+          "transliteration": "aya in she'r qashang bud",
+          "english": "Was the poem nice?",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "اوه، بله. عالی بود.",
+          "transliteration": "oh, bale. 'ali bud",
+          "english": "Oh yes, it was excellent.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "موضوع درس علوم چه بود؟",
+          "transliteration": "mozu'-e dars-e 'olum che bud",
+          "english": "What was the science lesson about?",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "موضوع درس علوم، زندگی در استوا بود.",
+          "transliteration": "mozu'-e dars-e 'olum, zendegi dar esteva bud",
+          "english": "The science lesson was about life at the equator.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "آیا به این موضوع علاقه داری؟",
+          "transliteration": "aya be in mozu' 'alaqe dari",
+          "english": "Are you interested in this topic?",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "بله، به نظر من این موضوع خیلی جالب است.",
+          "transliteration": "bale, be nazar-e man in mozu' kheyli jaleb ast",
+          "english": "Yes, I think it is very interesting.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "نقاشی هم کشیدی؟",
+          "transliteration": "naqqashi ham keshidi",
+          "english": "Did you draw a picture too?",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "بله، من یک فیل بزرگ آفریقایی کشیدم.",
+          "transliteration": "bale, man yek fil-e bozorg-e afriqayi keshidam",
+          "english": "Yes, I drew a big African elephant.",
+          "id": "text_1_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "پس حالا، بعد از کشیدن یک فیل بزرگ خیلی خسته هستی.",
+          "transliteration": "pas hala, ba'd az keshidan-e yek fil-e bozorg kheyli khaste hasti",
+          "english": "So now, after drawing a big elephant, you are very tired.",
+          "id": "text_1_sent_15",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_2",
+      "title": "متن — روزهای هفته",
+      "title_english": "Reading Text — Days of the Week",
+      "sentences": [
+        {
+          "farsi": "هفته، هفت روز دارد.",
+          "transliteration": "hafte, haft ruz darad",
+          "english": "A week has seven days.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "هفت روز هفته اینها هستند:",
+          "transliteration": "haft ruz-e hafte inha hastand",
+          "english": "These are the seven days of the week:",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "شنبه، یک‌شنبه، دوشنبه، سه‌شنبه، چهارشنبه، پنج‌شنبه، جمعه.",
+          "transliteration": "shanbe, yek-shanbe, do-shanbe, se-shanbe, chahar-shanbe, panj-shanbe, jom'e",
+          "english": "Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "شنبه روز اول هفته است.",
+          "transliteration": "shanbe ruz-e avval-e hafte ast",
+          "english": "Saturday is the first day of the week.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "جمعه روز آخر هفته است.",
+          "transliteration": "jom'e ruz-e akhar-e hafte ast",
+          "english": "Friday is the last day of the week.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "روز جمعه بچه‌ها به مدرسه نمی‌روند.",
+          "transliteration": "ruz-e jom'e bachche-ha be madrese ne-mi-ravand",
+          "english": "On Friday the children do not go to school.",
+          "id": "text_2_sent_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "text_3",
+      "title": "متن — فصل‌ها و ماه‌ها",
+      "title_english": "Reading Text — Seasons and Months",
+      "sentences": [
+        {
+          "farsi": "یک سال چهار فصل دارد:",
+          "transliteration": "yek sal chahar fasl darad",
+          "english": "A year has four seasons:",
+          "id": "text_3_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "بهار، تابستان، پاییز و زمستان.",
+          "transliteration": "bahar, tabestan, payiz va zemestan",
+          "english": "spring, summer, autumn and winter.",
+          "id": "text_3_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "هوای بهار و پاییز معتدل است.",
+          "transliteration": "hava-ye bahar va payiz mo'tadel ast",
+          "english": "The weather in spring and autumn is mild.",
+          "id": "text_3_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "هوای تابستان گرم است.",
+          "transliteration": "hava-ye tabestan garm ast",
+          "english": "The weather in summer is hot.",
+          "id": "text_3_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "هوای زمستان سرد است.",
+          "transliteration": "hava-ye zemestan sard ast",
+          "english": "The weather in winter is cold.",
+          "id": "text_3_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "هر فصل سه ماه دارد:",
+          "transliteration": "har fasl se mah darad",
+          "english": "Each season has three months:",
+          "id": "text_3_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "فروردین، اردیبهشت و خرداد ماه‌های بهار هستند.",
+          "transliteration": "farvardin, ordibehesht va khordad mah-ha-ye bahar hastand",
+          "english": "Farvardin, Ordibehesht and Khordad are the spring months.",
+          "id": "text_3_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "تیر، مرداد و شهریور ماه‌های تابستان هستند.",
+          "transliteration": "tir, mordad va shahrivar mah-ha-ye tabestan hastand",
+          "english": "Tir, Mordad and Shahrivar are the summer months.",
+          "id": "text_3_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "مهر، آبان و آذر ماه‌های پاییز هستند.",
+          "transliteration": "mehr, aban va azar mah-ha-ye payiz hastand",
+          "english": "Mehr, Aban and Azar are the autumn months.",
+          "id": "text_3_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "دی، بهمن و اسفند ماه‌های زمستان هستند.",
+          "transliteration": "dey, bahman va esfand mah-ha-ye zemestan hastand",
+          "english": "Dey, Bahman and Esfand are the winter months.",
+          "id": "text_3_sent_10",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "text_4",
+      "title": "شعر — ما با هم",
+      "title_english": "Poem — We Together",
+      "author": "اسدالله شعبانی",
+      "sentences": [
+        {
+          "farsi": "من، تو، او",
+          "transliteration": "man, to, u",
+          "english": "I, you, he",
+          "id": "text_4_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "ما هستیم",
+          "transliteration": "ma hastim",
+          "english": "we are",
+          "id": "text_4_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "ما با هم",
+          "transliteration": "ma ba ham",
+          "english": "we together",
+          "id": "text_4_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "پیوستیم",
+          "transliteration": "peyvastim",
+          "english": "are joined",
+          "id": "text_4_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "من ابرم",
+          "transliteration": "man abram",
+          "english": "I am a cloud",
+          "id": "text_4_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "می‌بارم",
+          "transliteration": "mi-baram",
+          "english": "I rain",
+          "id": "text_4_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "می‌گریم",
+          "transliteration": "mi-geryam",
+          "english": "I weep",
+          "id": "text_4_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "نم نم نم",
+          "transliteration": "nam nam nam",
+          "english": "drip, drip, drip",
+          "id": "text_4_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "من خاکم",
+          "transliteration": "man khakam",
+          "english": "I am soil",
+          "id": "text_4_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "من پاکم",
+          "transliteration": "man pakam",
+          "english": "I am pure",
+          "id": "text_4_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "از باران",
+          "transliteration": "az baran",
+          "english": "from the rain",
+          "id": "text_4_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "نمناکم",
+          "transliteration": "namnakam",
+          "english": "I am moist",
+          "id": "text_4_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "من نورم",
+          "transliteration": "man nuram",
+          "english": "I am light",
+          "id": "text_4_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "امیدم",
+          "transliteration": "omidam",
+          "english": "I am hope",
+          "id": "text_4_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "تابانم",
+          "transliteration": "tabanam",
+          "english": "I am shining",
+          "id": "text_4_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "خورشیدم",
+          "transliteration": "khorshidam",
+          "english": "I am the sun",
+          "id": "text_4_sent_16",
+          "audio": null
+        },
+        {
+          "farsi": "ما ابریم",
+          "transliteration": "ma abrim",
+          "english": "we are clouds",
+          "id": "text_4_sent_17",
+          "audio": null
+        },
+        {
+          "farsi": "ما نوریم",
+          "transliteration": "ma nurim",
+          "english": "we are light",
+          "id": "text_4_sent_18",
+          "audio": null
+        },
+        {
+          "farsi": "ما خاکیم",
+          "transliteration": "ma khakim",
+          "english": "we are soil",
+          "id": "text_4_sent_19",
+          "audio": null
+        },
+        {
+          "farsi": "پرشوریم",
+          "transliteration": "por-shurim",
+          "english": "we are full of zest",
+          "id": "text_4_sent_20",
+          "audio": null
+        },
+        {
+          "farsi": "کو کو کو؟",
+          "transliteration": "ku ku ku",
+          "english": "where, where, where?",
+          "id": "text_4_sent_21",
+          "audio": null
+        },
+        {
+          "farsi": "پیدا شد",
+          "transliteration": "peyda shod",
+          "english": "it appeared",
+          "id": "text_4_sent_22",
+          "audio": null
+        },
+        {
+          "farsi": "از هر جا",
+          "transliteration": "az har ja",
+          "english": "from everywhere",
+          "id": "text_4_sent_23",
+          "audio": null
+        },
+        {
+          "farsi": "گل وا شد",
+          "transliteration": "gol va shod",
+          "english": "the flower opened",
+          "id": "text_4_sent_24",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_5",
+      "title": "شعر — کفش",
+      "title_english": "Poem — Shoes",
+      "author": "شکوه قاسم‌نیا",
+      "sentences": [
+        {
+          "farsi": "مادر خرید امروز",
+          "transliteration": "madar kharid emruz",
+          "english": "Mother bought today",
+          "id": "text_5_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "یک کفش نو برایم",
+          "transliteration": "yek kafsh-e no barayam",
+          "english": "a new pair of shoes for me",
+          "id": "text_5_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "مانند ابر نرم است",
+          "transliteration": "manand-e abr narm ast",
+          "english": "soft as a cloud",
+          "id": "text_5_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "زیباست آن به پایم",
+          "transliteration": "zibast an be payam",
+          "english": "lovely on my feet",
+          "id": "text_5_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "رنگش سفید و آبی است",
+          "transliteration": "rangash sefid va abi ast",
+          "english": "their colour is white and blue",
+          "id": "text_5_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "مانند آسمان است",
+          "transliteration": "manand-e aseman ast",
+          "english": "like the sky",
+          "id": "text_5_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "بر روی آبی آن",
+          "transliteration": "bar ru-ye abi-ye an",
+          "english": "on their blue",
+          "id": "text_5_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "نقش ستارگان است",
+          "transliteration": "naqsh-e setaregan ast",
+          "english": "is a pattern of stars",
+          "id": "text_5_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "می‌پوشمش به زودی",
+          "transliteration": "mi-pushamash be zudi",
+          "english": "I will wear them soon",
+          "id": "text_5_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "با شور و شادمانی",
+          "transliteration": "ba shur va shademani",
+          "english": "with joy and delight",
+          "id": "text_5_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "بر خاک می‌دوم من",
+          "transliteration": "bar khak mi-davam man",
+          "english": "I will run on the ground",
+          "id": "text_5_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "با کفش آسمانی",
+          "transliteration": "ba kafsh-e asemani",
+          "english": "in my sky-blue shoes",
+          "id": "text_5_sent_12",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_6",
+      "title": "شعر — عروسک",
+      "title_english": "Poem — The Doll",
+      "author": "ناصر کشاورز",
+      "sentences": [
+        {
+          "farsi": "یک عروسک دارم",
+          "transliteration": "yek arusak daram",
+          "english": "I have a doll",
+          "id": "text_6_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او سولماز است",
+          "transliteration": "esm-e u sulmaz ast",
+          "english": "her name is Solmaz",
+          "id": "text_6_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "صبح تا شب، هر روز",
+          "transliteration": "sobh ta shab, har ruz",
+          "english": "from morning to night, every day",
+          "id": "text_6_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "چشم‌هایش باز است",
+          "transliteration": "cheshm-hayash baz ast",
+          "english": "her eyes are open",
+          "id": "text_6_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او به من می‌خندد",
+          "transliteration": "u be man mi-khandad",
+          "english": "she smiles at me",
+          "id": "text_6_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "بچه خندانی است",
+          "transliteration": "bachche-ye khandani ast",
+          "english": "she is a cheerful child",
+          "id": "text_6_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "هیچ کس در فکرم",
+          "transliteration": "hich kas dar fekram",
+          "english": "to my mind nobody",
+          "id": "text_6_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "مثل او زیبا نیست",
+          "transliteration": "mesl-e u ziba nist",
+          "english": "is as pretty as she is",
+          "id": "text_6_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "مادر من دیشب",
+          "transliteration": "madar-e man dishab",
+          "english": "last night my mother",
+          "id": "text_6_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "این عروسک را ساخت",
+          "transliteration": "in arusak ra sakht",
+          "english": "made this doll",
+          "id": "text_6_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "چادری کوچک هم",
+          "transliteration": "chadori kuchak ham",
+          "english": "and a little veil too",
+          "id": "text_6_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "بر سر او انداخت",
+          "transliteration": "bar sar-e u andakht",
+          "english": "she draped over her head",
+          "id": "text_6_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "مادرم با سوزن",
+          "transliteration": "madaram ba suzan",
+          "english": "as my mother with a needle",
+          "id": "text_6_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "وقتی او را می‌دوخت",
+          "transliteration": "vaqti u ra mi-dukht",
+          "english": "was sewing her",
+          "id": "text_6_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "من شدم ناراحت",
+          "transliteration": "man shodam narahat",
+          "english": "I became upset",
+          "id": "text_6_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "چون دلم خیلی سوخت",
+          "transliteration": "chon delam kheyli sukht",
+          "english": "because I felt so sorry for her",
+          "id": "text_6_sent_16",
+          "audio": null
+        },
+        {
+          "farsi": "من برایش فردا",
+          "transliteration": "man barayash farda",
+          "english": "tomorrow for her",
+          "id": "text_6_sent_17",
+          "audio": null
+        },
+        {
+          "farsi": "خانه‌ای می‌سازم",
+          "transliteration": "khane-i mi-sazam",
+          "english": "I will build a house",
+          "id": "text_6_sent_18",
+          "audio": null
+        },
+        {
+          "farsi": "چون خودم از امروز",
+          "transliteration": "chon khodam az emruz",
+          "english": "because from today I myself",
+          "id": "text_6_sent_19",
+          "audio": null
+        },
+        {
+          "farsi": "مادر سولمازم",
+          "transliteration": "madar-e sulmazam",
+          "english": "am Solmaz's mother",
+          "id": "text_6_sent_20",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Present tense",
+        "structure_farsi": "می + ریشه حال + شناسه",
+        "example_farsi": "من می‌خوانم.",
+        "example_english": "I read."
+      },
+      {
+        "type": "Past tense",
+        "structure_farsi": "ریشه گذشته + شناسه",
+        "example_farsi": "من خواندم.",
+        "example_english": "I read (past)."
+      }
+    ],
+    "verb_table": [
+      {
+        "infinitive_farsi": "بودن",
+        "infinitive_transliteration": "budan",
+        "present_stem_farsi": "هست",
+        "present_stem_transliteration": "hast",
+        "past_stem_farsi": "بود",
+        "past_stem_transliteration": "bud",
+        "english": "to be"
+      },
+      {
+        "infinitive_farsi": "داشتن",
+        "infinitive_transliteration": "dashtan",
+        "present_stem_farsi": "دار",
+        "present_stem_transliteration": "dar",
+        "past_stem_farsi": "داشت",
+        "past_stem_transliteration": "dasht",
+        "english": "to have"
+      },
+      {
+        "infinitive_farsi": "رفتن",
+        "infinitive_transliteration": "raftan",
+        "present_stem_farsi": "رو",
+        "present_stem_transliteration": "rav",
+        "past_stem_farsi": "رفت",
+        "past_stem_transliteration": "raft",
+        "english": "to go"
+      },
+      {
+        "infinitive_farsi": "خریدن",
+        "infinitive_transliteration": "kharidan",
+        "present_stem_farsi": "خر",
+        "present_stem_transliteration": "khar",
+        "past_stem_farsi": "خرید",
+        "past_stem_transliteration": "kharid",
+        "english": "to buy"
+      },
+      {
+        "infinitive_farsi": "گفتن",
+        "infinitive_transliteration": "goftan",
+        "present_stem_farsi": "گوی",
+        "present_stem_transliteration": "guy",
+        "past_stem_farsi": "گفت",
+        "past_stem_transliteration": "goft",
+        "english": "to say"
+      },
+      {
+        "infinitive_farsi": "شستن",
+        "infinitive_transliteration": "shostan",
+        "present_stem_farsi": "شوی",
+        "present_stem_transliteration": "shuy",
+        "past_stem_farsi": "شست",
+        "past_stem_transliteration": "shost",
+        "english": "to wash"
+      },
+      {
+        "infinitive_farsi": "آمدن",
+        "infinitive_transliteration": "amadan",
+        "present_stem_farsi": "آی",
+        "present_stem_transliteration": "ay",
+        "past_stem_farsi": "آمد",
+        "past_stem_transliteration": "amad",
+        "english": "to come"
+      },
+      {
+        "infinitive_farsi": "دیدن",
+        "infinitive_transliteration": "didan",
+        "present_stem_farsi": "بین",
+        "present_stem_transliteration": "bin",
+        "past_stem_farsi": "دید",
+        "past_stem_transliteration": "did",
+        "english": "to see"
+      },
+      {
+        "infinitive_farsi": "خوردن",
+        "infinitive_transliteration": "khordan",
+        "present_stem_farsi": "خور",
+        "present_stem_transliteration": "khor",
+        "past_stem_farsi": "خورد",
+        "past_stem_transliteration": "khord",
+        "english": "to eat"
+      },
+      {
+        "infinitive_farsi": "ماندن",
+        "infinitive_transliteration": "mandan",
+        "present_stem_farsi": "مان",
+        "present_stem_transliteration": "man",
+        "past_stem_farsi": "ماند",
+        "past_stem_transliteration": "mand",
+        "english": "to stay"
+      },
+      {
+        "infinitive_farsi": "خواندن",
+        "infinitive_transliteration": "khandan",
+        "present_stem_farsi": "خوان",
+        "present_stem_transliteration": "khan",
+        "past_stem_farsi": "خواند",
+        "past_stem_transliteration": "khand",
+        "english": "to read"
+      },
+      {
+        "infinitive_farsi": "کشیدن",
+        "infinitive_transliteration": "keshidan",
+        "present_stem_farsi": "کش",
+        "present_stem_transliteration": "kesh",
+        "past_stem_farsi": "کشید",
+        "past_stem_transliteration": "keshid",
+        "english": "to draw"
+      },
+      {
+        "infinitive_farsi": "نوشتن",
+        "infinitive_transliteration": "neveshtan",
+        "present_stem_farsi": "نویس",
+        "present_stem_transliteration": "nevis",
+        "past_stem_farsi": "نوشت",
+        "past_stem_transliteration": "nevesht",
+        "english": "to write"
+      },
+      {
+        "infinitive_farsi": "نوشیدن",
+        "infinitive_transliteration": "nushidan",
+        "present_stem_farsi": "نوش",
+        "present_stem_transliteration": "nush",
+        "past_stem_farsi": "نوشید",
+        "past_stem_transliteration": "nushid",
+        "english": "to drink"
+      },
+      {
+        "infinitive_farsi": "گرفتن",
+        "infinitive_transliteration": "gereftan",
+        "present_stem_farsi": "گیر",
+        "present_stem_transliteration": "gir",
+        "past_stem_farsi": "گرفت",
+        "past_stem_transliteration": "gereft",
+        "english": "to get / take"
+      },
+      {
+        "infinitive_farsi": "دادن",
+        "infinitive_transliteration": "dadan",
+        "present_stem_farsi": "ده",
+        "present_stem_transliteration": "deh",
+        "past_stem_farsi": "داد",
+        "past_stem_transliteration": "dad",
+        "english": "to give"
+      },
+      {
+        "infinitive_farsi": "آوردن",
+        "infinitive_transliteration": "avardan",
+        "present_stem_farsi": "آور",
+        "present_stem_transliteration": "avar",
+        "past_stem_farsi": "آورد",
+        "past_stem_transliteration": "avard",
+        "english": "to bring"
+      },
+      {
+        "infinitive_farsi": "پیوستن",
+        "infinitive_transliteration": "peyvastan",
+        "present_stem_farsi": "پیوند",
+        "present_stem_transliteration": "peyvand",
+        "past_stem_farsi": "پیوست",
+        "past_stem_transliteration": "peyvast",
+        "english": "to join"
+      },
+      {
+        "infinitive_farsi": "باریدن",
+        "infinitive_transliteration": "baridan",
+        "present_stem_farsi": "بار",
+        "present_stem_transliteration": "bar",
+        "past_stem_farsi": "بارید",
+        "past_stem_transliteration": "barid",
+        "english": "to rain"
+      },
+      {
+        "infinitive_farsi": "گریستن",
+        "infinitive_transliteration": "geristan",
+        "present_stem_farsi": "گری",
+        "present_stem_transliteration": "gery",
+        "past_stem_farsi": "گریست",
+        "past_stem_transliteration": "gerist",
+        "english": "to weep"
+      },
+      {
+        "infinitive_farsi": "خندیدن",
+        "infinitive_transliteration": "khandidan",
+        "present_stem_farsi": "خند",
+        "present_stem_transliteration": "khand",
+        "past_stem_farsi": "خندید",
+        "past_stem_transliteration": "khandid",
+        "english": "to laugh"
+      },
+      {
+        "infinitive_farsi": "ساختن",
+        "infinitive_transliteration": "sakhtan",
+        "present_stem_farsi": "ساز",
+        "present_stem_transliteration": "saz",
+        "past_stem_farsi": "ساخت",
+        "past_stem_transliteration": "sakht",
+        "english": "to make / build"
+      },
+      {
+        "infinitive_farsi": "انداختن",
+        "infinitive_transliteration": "andakhtan",
+        "present_stem_farsi": "انداز",
+        "present_stem_transliteration": "andaz",
+        "past_stem_farsi": "انداخت",
+        "past_stem_transliteration": "andakht",
+        "english": "to throw / drape"
+      },
+      {
+        "infinitive_farsi": "دوختن",
+        "infinitive_transliteration": "dukhtan",
+        "present_stem_farsi": "دوز",
+        "present_stem_transliteration": "duz",
+        "past_stem_farsi": "دوخت",
+        "past_stem_transliteration": "dukht",
+        "english": "to sew"
+      },
+      {
+        "infinitive_farsi": "سوختن",
+        "infinitive_transliteration": "sukhtan",
+        "present_stem_farsi": "سوز",
+        "present_stem_transliteration": "suz",
+        "past_stem_farsi": "سوخت",
+        "past_stem_transliteration": "sukht",
+        "english": "to burn"
+      }
+    ],
+    "conjugation_tables": [
+      {
+        "infinitive_farsi": "نوشتن",
+        "english": "to write",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌نویسم",
+            "present_transliteration": "mi-nevisam",
+            "past_farsi": "نوشتم",
+            "past_transliteration": "neveshtam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌نویسی",
+            "present_transliteration": "mi-nevisi",
+            "past_farsi": "نوشتی",
+            "past_transliteration": "neveshti"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌نویسد",
+            "present_transliteration": "mi-nevisad",
+            "past_farsi": "نوشت",
+            "past_transliteration": "nevesht"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌نویسیم",
+            "present_transliteration": "mi-nevisim",
+            "past_farsi": "نوشتیم",
+            "past_transliteration": "neveshtim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌نویسید",
+            "present_transliteration": "mi-nevisid",
+            "past_farsi": "نوشتید",
+            "past_transliteration": "neveshtid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌نویسند",
+            "present_transliteration": "mi-nevisand",
+            "past_farsi": "نوشتند",
+            "past_transliteration": "neveshtand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "دیدن",
+        "english": "to see",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌بینم",
+            "present_transliteration": "mi-binam",
+            "past_farsi": "دیدم",
+            "past_transliteration": "didam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌بینی",
+            "present_transliteration": "mi-bini",
+            "past_farsi": "دیدی",
+            "past_transliteration": "didi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌بیند",
+            "present_transliteration": "mi-binad",
+            "past_farsi": "دید",
+            "past_transliteration": "did"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌بینیم",
+            "present_transliteration": "mi-binim",
+            "past_farsi": "دیدیم",
+            "past_transliteration": "didim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌بینید",
+            "present_transliteration": "mi-binid",
+            "past_farsi": "دیدید",
+            "past_transliteration": "didid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌بینند",
+            "present_transliteration": "mi-binand",
+            "past_farsi": "دیدند",
+            "past_transliteration": "didand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "آوردن",
+        "english": "to bring",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌آورم",
+            "present_transliteration": "mi-avaram",
+            "past_farsi": "آوردم",
+            "past_transliteration": "avardam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌آوری",
+            "present_transliteration": "mi-avari",
+            "past_farsi": "آوردی",
+            "past_transliteration": "avardi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌آورد",
+            "present_transliteration": "mi-avarad",
+            "past_farsi": "آورد",
+            "past_transliteration": "avard"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌آوریم",
+            "present_transliteration": "mi-avarim",
+            "past_farsi": "آوردیم",
+            "past_transliteration": "avardim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌آورید",
+            "present_transliteration": "mi-avarid",
+            "past_farsi": "آوردید",
+            "past_transliteration": "avardid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌آورند",
+            "present_transliteration": "mi-avarand",
+            "past_farsi": "آوردند",
+            "past_transliteration": "avardand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "رفتن",
+        "english": "to go",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌روم",
+            "present_transliteration": "mi-ravam",
+            "past_farsi": "رفتم",
+            "past_transliteration": "raftam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌روی",
+            "present_transliteration": "mi-ravi",
+            "past_farsi": "رفتی",
+            "past_transliteration": "rafti"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌رود",
+            "present_transliteration": "mi-ravad",
+            "past_farsi": "رفت",
+            "past_transliteration": "raft"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌رویم",
+            "present_transliteration": "mi-ravim",
+            "past_farsi": "رفتیم",
+            "past_transliteration": "raftim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌روید",
+            "present_transliteration": "mi-ravid",
+            "past_farsi": "رفتید",
+            "past_transliteration": "raftid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌روند",
+            "present_transliteration": "mi-ravand",
+            "past_farsi": "رفتند",
+            "past_transliteration": "raftand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "دادن",
+        "english": "to give",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌دهم",
+            "present_transliteration": "mi-deham",
+            "past_farsi": "دادم",
+            "past_transliteration": "dadam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌دهی",
+            "present_transliteration": "mi-dehi",
+            "past_farsi": "دادی",
+            "past_transliteration": "dadi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌دهد",
+            "present_transliteration": "mi-dehad",
+            "past_farsi": "داد",
+            "past_transliteration": "dad"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌دهیم",
+            "present_transliteration": "mi-dehim",
+            "past_farsi": "دادیم",
+            "past_transliteration": "dadim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌دهید",
+            "present_transliteration": "mi-dehid",
+            "past_farsi": "دادید",
+            "past_transliteration": "dadid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌دهند",
+            "present_transliteration": "mi-dehand",
+            "past_farsi": "دادند",
+            "past_transliteration": "dadand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "خریدن",
+        "english": "to buy",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌خرم",
+            "present_transliteration": "mi-kharam",
+            "past_farsi": "خریدم",
+            "past_transliteration": "kharidam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌خری",
+            "present_transliteration": "mi-khari",
+            "past_farsi": "خریدی",
+            "past_transliteration": "kharidi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌خرد",
+            "present_transliteration": "mi-kharad",
+            "past_farsi": "خرید",
+            "past_transliteration": "kharid"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌خریم",
+            "present_transliteration": "mi-kharim",
+            "past_farsi": "خریدیم",
+            "past_transliteration": "kharidim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌خرید",
+            "present_transliteration": "mi-kharid",
+            "past_farsi": "خریدید",
+            "past_transliteration": "kharidid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌خرند",
+            "present_transliteration": "mi-kharand",
+            "past_farsi": "خریدند",
+            "past_transliteration": "kharidand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "خواندن",
+        "english": "to read",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌خوانم",
+            "present_transliteration": "mi-khanam",
+            "past_farsi": "خواندم",
+            "past_transliteration": "khandam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌خوانی",
+            "present_transliteration": "mi-khani",
+            "past_farsi": "خواندی",
+            "past_transliteration": "khandi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌خواند",
+            "present_transliteration": "mi-khanad",
+            "past_farsi": "خواند",
+            "past_transliteration": "khand"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌خوانیم",
+            "present_transliteration": "mi-khanim",
+            "past_farsi": "خواندیم",
+            "past_transliteration": "khandim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌خوانید",
+            "present_transliteration": "mi-khanid",
+            "past_farsi": "خواندید",
+            "past_transliteration": "khandid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌خوانند",
+            "present_transliteration": "mi-khanand",
+            "past_farsi": "خواندند",
+            "past_transliteration": "khandand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "نوشیدن",
+        "english": "to drink",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌نوشم",
+            "present_transliteration": "mi-nusham",
+            "past_farsi": "نوشیدم",
+            "past_transliteration": "nushidam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌نوشی",
+            "present_transliteration": "mi-nushi",
+            "past_farsi": "نوشیدی",
+            "past_transliteration": "nushidi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌نوشد",
+            "present_transliteration": "mi-nushad",
+            "past_farsi": "نوشید",
+            "past_transliteration": "nushid"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌نوشیم",
+            "present_transliteration": "mi-nushim",
+            "past_farsi": "نوشیدیم",
+            "past_transliteration": "nushidim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌نوشید",
+            "present_transliteration": "mi-nushid",
+            "past_farsi": "نوشیدید",
+            "past_transliteration": "nushidid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌نوشند",
+            "present_transliteration": "mi-nushand",
+            "past_farsi": "نوشیدند",
+            "past_transliteration": "nushidand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "گرفتن",
+        "english": "to get / take",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌گیرم",
+            "present_transliteration": "mi-giram",
+            "past_farsi": "گرفتم",
+            "past_transliteration": "gereftam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌گیری",
+            "present_transliteration": "mi-giri",
+            "past_farsi": "گرفتی",
+            "past_transliteration": "gerefti"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌گیرد",
+            "present_transliteration": "mi-girad",
+            "past_farsi": "گرفت",
+            "past_transliteration": "gereft"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌گیریم",
+            "present_transliteration": "mi-girim",
+            "past_farsi": "گرفتیم",
+            "past_transliteration": "gereftim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌گیرید",
+            "present_transliteration": "mi-girid",
+            "past_farsi": "گرفتید",
+            "past_transliteration": "gereftid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌گیرند",
+            "present_transliteration": "mi-girand",
+            "past_farsi": "گرفتند",
+            "past_transliteration": "gereftand"
+          }
+        ]
+      },
+      {
+        "infinitive_farsi": "ماندن",
+        "english": "to stay",
+        "forms": [
+          {
+            "pronoun_farsi": "من",
+            "present_farsi": "می‌مانم",
+            "present_transliteration": "mi-manam",
+            "past_farsi": "ماندم",
+            "past_transliteration": "mandam"
+          },
+          {
+            "pronoun_farsi": "تو",
+            "present_farsi": "می‌مانی",
+            "present_transliteration": "mi-mani",
+            "past_farsi": "ماندی",
+            "past_transliteration": "mandi"
+          },
+          {
+            "pronoun_farsi": "او",
+            "present_farsi": "می‌ماند",
+            "present_transliteration": "mi-manad",
+            "past_farsi": "ماند",
+            "past_transliteration": "mand"
+          },
+          {
+            "pronoun_farsi": "ما",
+            "present_farsi": "می‌مانیم",
+            "present_transliteration": "mi-manim",
+            "past_farsi": "ماندیم",
+            "past_transliteration": "mandim"
+          },
+          {
+            "pronoun_farsi": "شما",
+            "present_farsi": "می‌مانید",
+            "present_transliteration": "mi-manid",
+            "past_farsi": "ماندید",
+            "past_transliteration": "mandid"
+          },
+          {
+            "pronoun_farsi": "آنها",
+            "present_farsi": "می‌مانند",
+            "present_transliteration": "mi-manand",
+            "past_farsi": "ماندند",
+            "past_transliteration": "mandand"
+          }
+        ]
+      }
+    ],
+    "vocabulary_groups": {
+      "days_of_week": [
+        "شنبه",
+        "یک‌شنبه",
+        "دوشنبه",
+        "سه‌شنبه",
+        "چهارشنبه",
+        "پنج‌شنبه",
+        "جمعه"
+      ],
+      "months": [
+        "فروردین",
+        "اردیبهشت",
+        "خرداد",
+        "تیر",
+        "مرداد",
+        "شهریور",
+        "مهر",
+        "آبان",
+        "آذر",
+        "دی",
+        "بهمن",
+        "اسفند"
+      ],
+      "seasons": [
+        "بهار",
+        "تابستان",
+        "پاییز",
+        "زمستان"
+      ],
+      "nouns_time": [
+        "هفته",
+        "روز",
+        "ماه",
+        "سال",
+        "فصل",
+        "آخر",
+        "فردا"
+      ],
+      "nouns_school": [
+        "گفتگو",
+        "علوم",
+        "موضوع",
+        "زندگی",
+        "استوا",
+        "علاقه",
+        "شیرینی"
+      ],
+      "nouns_nature": [
+        "ابر",
+        "باران",
+        "خاک",
+        "نور",
+        "خورشید",
+        "آسمان",
+        "ستاره",
+        "گل"
+      ],
+      "nouns_objects_and_body": [
+        "کفش",
+        "چادر",
+        "سوزن",
+        "چشم",
+        "پا",
+        "سر",
+        "دل"
+      ],
+      "function_words": [
+        "چه",
+        "کدام",
+        "پس",
+        "حالا",
+        "بعد از",
+        "مانند",
+        "مثل",
+        "چون",
+        "وقتی",
+        "هیچ کس",
+        "با هم"
+      ],
+      "adjectives": [
+        "عالی",
+        "جالب",
+        "آفریقایی",
+        "معتدل",
+        "گرم",
+        "سرد",
+        "نرم",
+        "پاک",
+        "نمناک",
+        "تابان",
+        "خندان"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": null,
+    "phoneme_note": "Lesson 10 has no dictation section.",
+    "sound_groups": []
+  },
+  "named_characters": [
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "talks with Zhale about school"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "describes her school day"
+    },
+    {
+      "name_farsi": "سولماز",
+      "name_transliteration": "sulmaz",
+      "gender": "female",
+      "role": "the doll in the poem"
+    },
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "appears in exercises"
+    },
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "appears in exercises"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "appears in exercises"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1001",
+      "question_farsi": "می‌خواند ← ___",
+      "question_english": "Write the past tense of می‌خواند.",
+      "answer_farsi": "خواند",
+      "answer_transliteration": "khand",
+      "answer_english": "to read (past)",
+      "options": [
+        "خواند",
+        "خواندیم",
+        "خواندند",
+        "می‌خواند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1002",
+      "question_farsi": "می‌خورند ← ___",
+      "question_english": "Write the past tense of می‌خورند.",
+      "answer_farsi": "خوردند",
+      "answer_transliteration": "khordand",
+      "answer_english": "to eat (past)",
+      "options": [
+        "خوردم",
+        "خوردند",
+        "خورد",
+        "می‌خورند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1003",
+      "question_farsi": "می‌خرید ← ___",
+      "question_english": "Write the past tense of می‌خرید.",
+      "answer_farsi": "خریدید",
+      "answer_transliteration": "kharidid",
+      "answer_english": "to buy (past)",
+      "options": [
+        "خریدند",
+        "خریدی",
+        "خریدید",
+        "می‌خرید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1004",
+      "question_farsi": "می‌رویم ← ___",
+      "question_english": "Write the past tense of می‌رویم.",
+      "answer_farsi": "رفتیم",
+      "answer_transliteration": "raftim",
+      "answer_english": "to go (past)",
+      "options": [
+        "رفتید",
+        "رفتم",
+        "می‌رویم",
+        "رفتیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1005",
+      "question_farsi": "می‌نوشیم ← ___",
+      "question_english": "Write the past tense of می‌نوشیم.",
+      "answer_farsi": "نوشیدیم",
+      "answer_transliteration": "nushidim",
+      "answer_english": "to drink (past)",
+      "options": [
+        "نوشیدیم",
+        "نوشیدید",
+        "نوشیدم",
+        "می‌نوشیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1006",
+      "question_farsi": "می‌گیرم ← ___",
+      "question_english": "Write the past tense of می‌گیرم.",
+      "answer_farsi": "گرفتم",
+      "answer_transliteration": "gereftam",
+      "answer_english": "to get / take (past)",
+      "options": [
+        "گرفتی",
+        "گرفتم",
+        "گرفتیم",
+        "می‌گیرم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1007",
+      "question_farsi": "می‌بینی ← ___",
+      "question_english": "Write the past tense of می‌بینی.",
+      "answer_farsi": "دیدی",
+      "answer_transliteration": "didi",
+      "answer_english": "to see (past)",
+      "options": [
+        "دید",
+        "دیدید",
+        "دیدی",
+        "می‌بینی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1008",
+      "question_farsi": "می‌روند ← ___",
+      "question_english": "Write the past tense of می‌روند.",
+      "answer_farsi": "رفتند",
+      "answer_transliteration": "raftand",
+      "answer_english": "to go (past)",
+      "options": [
+        "رفتم",
+        "رفت",
+        "می‌روند",
+        "رفتند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1009",
+      "question_farsi": "می‌بینید ← ___",
+      "question_english": "Write the past tense of می‌بینید.",
+      "answer_farsi": "دیدید",
+      "answer_transliteration": "didid",
+      "answer_english": "to see (past)",
+      "options": [
+        "دیدید",
+        "دیدند",
+        "دیدی",
+        "می‌بینید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1010",
+      "question_farsi": "می‌گیرد ← ___",
+      "question_english": "Write the past tense of می‌گیرد.",
+      "answer_farsi": "گرفت",
+      "answer_transliteration": "gereft",
+      "answer_english": "to get / take (past)",
+      "options": [
+        "گرفتیم",
+        "گرفت",
+        "گرفتند",
+        "می‌گیرد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1011",
+      "question_farsi": "می‌مانند ← ___",
+      "question_english": "Write the past tense of می‌مانند.",
+      "answer_farsi": "ماندند",
+      "answer_transliteration": "mandand",
+      "answer_english": "to stay (past)",
+      "options": [
+        "ماندم",
+        "ماند",
+        "ماندند",
+        "می‌مانند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1012",
+      "question_farsi": "می‌خوانیم ← ___",
+      "question_english": "Write the past tense of می‌خوانیم.",
+      "answer_farsi": "خواندیم",
+      "answer_transliteration": "khandim",
+      "answer_english": "to read (past)",
+      "options": [
+        "خواندید",
+        "خواندم",
+        "می‌خوانیم",
+        "خواندیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1013",
+      "question_farsi": "دارند ← ___",
+      "question_english": "Write the past tense of دارند.",
+      "answer_farsi": "داشتند",
+      "answer_transliteration": "dashtand",
+      "answer_english": "to have (past)",
+      "options": [
+        "داشتند",
+        "داشتم",
+        "داشت",
+        "دارند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1014",
+      "question_farsi": "می‌آورند ← ___",
+      "question_english": "Write the past tense of می‌آورند.",
+      "answer_farsi": "آوردند",
+      "answer_transliteration": "avardand",
+      "answer_english": "to bring (past)",
+      "options": [
+        "آوردم",
+        "آوردند",
+        "آورد",
+        "می‌آورند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1015",
+      "question_farsi": "هستند ← ___",
+      "question_english": "Write the past tense of هستند.",
+      "answer_farsi": "بودند",
+      "answer_transliteration": "budand",
+      "answer_english": "to be (past)",
+      "options": [
+        "بودم",
+        "بود",
+        "بودند",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1016",
+      "question_farsi": "می‌گویند ← ___",
+      "question_english": "Write the past tense of می‌گویند.",
+      "answer_farsi": "گفتند",
+      "answer_transliteration": "goftand",
+      "answer_english": "to say (past)",
+      "options": [
+        "گفتم",
+        "گفت",
+        "می‌گویند",
+        "گفتند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1017",
+      "question_farsi": "می‌دهند ← ___",
+      "question_english": "Write the past tense of می‌دهند.",
+      "answer_farsi": "دادند",
+      "answer_transliteration": "dadand",
+      "answer_english": "to give (past)",
+      "options": [
+        "دادند",
+        "دادم",
+        "داد",
+        "می‌دهند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1018",
+      "question_farsi": "آوردم ← ___",
+      "question_english": "Write the present tense of آوردم.",
+      "answer_farsi": "می‌آورم",
+      "answer_transliteration": "mi-avaram",
+      "answer_english": "to bring (present)",
+      "options": [
+        "می‌آوری",
+        "می‌آورم",
+        "می‌آوریم",
+        "آوردم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1019",
+      "question_farsi": "رفتند ← ___",
+      "question_english": "Write the present tense of رفتند.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "to go (present)",
+      "options": [
+        "می‌روم",
+        "می‌رود",
+        "می‌روند",
+        "رفتند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1020",
+      "question_farsi": "داشت ← ___",
+      "question_english": "Write the present tense of داشت.",
+      "answer_farsi": "دارد",
+      "answer_transliteration": "darad",
+      "answer_english": "to have (present)",
+      "options": [
+        "داریم",
+        "دارند",
+        "داشت",
+        "دارد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1021",
+      "question_farsi": "خواندید ← ___",
+      "question_english": "Write the present tense of خواندید.",
+      "answer_farsi": "می‌خوانید",
+      "answer_transliteration": "mi-khanid",
+      "answer_english": "to read (present)",
+      "options": [
+        "می‌خوانید",
+        "می‌خوانند",
+        "می‌خوانی",
+        "خواندید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1022",
+      "question_farsi": "گرفتید ← ___",
+      "question_english": "Write the present tense of گرفتید.",
+      "answer_farsi": "می‌گیرید",
+      "answer_transliteration": "mi-girid",
+      "answer_english": "to get / take (present)",
+      "options": [
+        "می‌گیرند",
+        "می‌گیرید",
+        "می‌گیری",
+        "گرفتید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1023",
+      "question_farsi": "نوشیدند ← ___",
+      "question_english": "Write the present tense of نوشیدند.",
+      "answer_farsi": "می‌نوشند",
+      "answer_transliteration": "mi-nushand",
+      "answer_english": "to drink (present)",
+      "options": [
+        "می‌نوشم",
+        "می‌نوشد",
+        "می‌نوشند",
+        "نوشیدند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1024",
+      "question_farsi": "خریدند ← ___",
+      "question_english": "Write the present tense of خریدند.",
+      "answer_farsi": "می‌خرند",
+      "answer_transliteration": "mi-kharand",
+      "answer_english": "to buy (present)",
+      "options": [
+        "می‌خرم",
+        "می‌خرد",
+        "خریدند",
+        "می‌خرند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1025",
+      "question_farsi": "خواندم ← ___",
+      "question_english": "Write the present tense of خواندم.",
+      "answer_farsi": "می‌خوانم",
+      "answer_transliteration": "mi-khanam",
+      "answer_english": "to read (present)",
+      "options": [
+        "می‌خوانم",
+        "می‌خوانی",
+        "می‌خوانیم",
+        "خواندم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1026",
+      "question_farsi": "آوردیم ← ___",
+      "question_english": "Write the present tense of آوردیم.",
+      "answer_farsi": "می‌آوریم",
+      "answer_transliteration": "mi-avarim",
+      "answer_english": "to bring (present)",
+      "options": [
+        "می‌آورید",
+        "می‌آوریم",
+        "می‌آورم",
+        "آوردیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1027",
+      "question_farsi": "گفتیم ← ___",
+      "question_english": "Write the present tense of گفتیم.",
+      "answer_farsi": "می‌گوییم",
+      "answer_transliteration": "mi-guyim",
+      "answer_english": "to say (present)",
+      "options": [
+        "می‌گویید",
+        "می‌گویم",
+        "می‌گوییم",
+        "گفتیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1028",
+      "question_farsi": "داد ← ___",
+      "question_english": "Write the present tense of داد.",
+      "answer_farsi": "می‌دهد",
+      "answer_transliteration": "mi-dehad",
+      "answer_english": "to give (present)",
+      "options": [
+        "می‌دهیم",
+        "می‌دهند",
+        "داد",
+        "می‌دهد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1029",
+      "question_farsi": "گرفتند ← ___",
+      "question_english": "Write the present tense of گرفتند.",
+      "answer_farsi": "می‌گیرند",
+      "answer_transliteration": "mi-girand",
+      "answer_english": "to get / take (present)",
+      "options": [
+        "می‌گیرند",
+        "می‌گیرم",
+        "می‌گیرد",
+        "گرفتند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1030",
+      "question_farsi": "ماندند ← ___",
+      "question_english": "Write the present tense of ماندند.",
+      "answer_farsi": "می‌مانند",
+      "answer_transliteration": "mi-manand",
+      "answer_english": "to stay (present)",
+      "options": [
+        "می‌مانم",
+        "می‌مانند",
+        "می‌ماند",
+        "ماندند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1031",
+      "question_farsi": "دیدیم ← ___",
+      "question_english": "Write the present tense of دیدیم.",
+      "answer_farsi": "می‌بینیم",
+      "answer_transliteration": "mi-binim",
+      "answer_english": "to see (present)",
+      "options": [
+        "می‌بینید",
+        "می‌بینم",
+        "می‌بینیم",
+        "دیدیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1032",
+      "question_farsi": "خوردم ← ___",
+      "question_english": "Write the present tense of خوردم.",
+      "answer_farsi": "می‌خورم",
+      "answer_transliteration": "mi-khoram",
+      "answer_english": "to eat (present)",
+      "options": [
+        "می‌خوری",
+        "می‌خوریم",
+        "خوردم",
+        "می‌خورم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1033",
+      "question_farsi": "بودم ← ___",
+      "question_english": "Write the present tense of بودم.",
+      "answer_farsi": "هستم",
+      "answer_transliteration": "hastam",
+      "answer_english": "to be (present)",
+      "options": [
+        "هستم",
+        "هستی",
+        "هستیم",
+        "بودم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1034",
+      "question_farsi": "خرید ← ___",
+      "question_english": "Write the present tense of خرید.",
+      "answer_farsi": "می‌خرد",
+      "answer_transliteration": "mi-kharad",
+      "answer_english": "to buy (present)",
+      "options": [
+        "می‌خریم",
+        "می‌خرد",
+        "می‌خرند",
+        "خرید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1035",
+      "question_farsi": "رفتیم ← ___",
+      "question_english": "Write the present tense of رفتیم.",
+      "answer_farsi": "می‌رویم",
+      "answer_transliteration": "mi-ravim",
+      "answer_english": "to go (present)",
+      "options": [
+        "می‌روید",
+        "می‌روم",
+        "می‌رویم",
+        "رفتیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1036",
+      "question_farsi": "الآن من ناهار ___.",
+      "question_english": "I am eating lunch now.",
+      "answer_farsi": "می‌خورم",
+      "answer_transliteration": "mi-khoram",
+      "answer_english": "to eat (present)",
+      "options": [
+        "می‌خورم",
+        "خوردم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1037",
+      "question_farsi": "دیروز ظهر مادر ظرف‌ها را ___.",
+      "question_english": "Yesterday at noon Mother washed the dishes.",
+      "answer_farsi": "شست",
+      "answer_transliteration": "shost",
+      "answer_english": "to wash (past)",
+      "options": [
+        "می‌شوید",
+        "شست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1038",
+      "question_farsi": "هفته گذشته بچه‌ها به سینما ___.",
+      "question_english": "Last week the children went to the cinema.",
+      "answer_farsi": "رفتند",
+      "answer_transliteration": "raftand",
+      "answer_english": "to go (past)",
+      "options": [
+        "رفتند",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1039",
+      "question_farsi": "دیروز من کاوه را ___.",
+      "question_english": "Yesterday I saw Kaveh.",
+      "answer_farsi": "دیدم",
+      "answer_transliteration": "didam",
+      "answer_english": "to see (past)",
+      "options": [
+        "می‌بینم",
+        "دیدم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1040",
+      "question_farsi": "الآن دارا نامه ___.",
+      "question_english": "Dara is writing a letter now.",
+      "answer_farsi": "می‌نویسد",
+      "answer_transliteration": "mi-nevisad",
+      "answer_english": "to write (present)",
+      "options": [
+        "می‌نویسد",
+        "نوشت"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1041",
+      "question_farsi": "دیروز آقای معلم در کلاس ___.",
+      "question_english": "Yesterday the teacher stayed in class.",
+      "answer_farsi": "ماند",
+      "answer_transliteration": "mand",
+      "answer_english": "to stay (past)",
+      "options": [
+        "می‌ماند",
+        "ماند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1042",
+      "question_farsi": "پارسال او به فرانسه ___.",
+      "question_english": "Last year he or she went to France.",
+      "answer_farsi": "رفت",
+      "answer_transliteration": "raft",
+      "answer_english": "to go (past)",
+      "options": [
+        "رفت",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1043",
+      "question_farsi": "الآن سارا نقاشی ___.",
+      "question_english": "Sara is drawing now.",
+      "answer_farsi": "می‌کشد",
+      "answer_transliteration": "mi-keshad",
+      "answer_english": "to draw (present)",
+      "options": [
+        "کشید",
+        "می‌کشد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1044",
+      "question_farsi": "الآن شما از بازار میوه ___.",
+      "question_english": "You are buying fruit at the bazaar now.",
+      "answer_farsi": "می‌خرید",
+      "answer_transliteration": "mi-kharid",
+      "answer_english": "to buy (present)",
+      "options": [
+        "می‌خرید",
+        "خریدید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1045",
+      "question_farsi": "هفته گذشته ما درس نهم را ___.",
+      "question_english": "Last week we read lesson nine.",
+      "answer_farsi": "خواندیم",
+      "answer_transliteration": "khandim",
+      "answer_english": "to read (past)",
+      "options": [
+        "می‌خوانیم",
+        "خواندیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1046",
+      "question_farsi": "آقای معلم کاوه را ___.",
+      "question_english": "The teacher saw Kaveh.",
+      "answer_farsi": "دید",
+      "answer_transliteration": "did",
+      "answer_english": "to see (past)",
+      "options": [
+        "دیدیم",
+        "دید",
+        "دیدند",
+        "می‌بیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1047",
+      "question_farsi": "بچه‌ها شیرینی‌ها را ___.",
+      "question_english": "The children ate the sweets.",
+      "answer_farsi": "خوردند",
+      "answer_transliteration": "khordand",
+      "answer_english": "to eat (past)",
+      "options": [
+        "خوردم",
+        "خورد",
+        "خوردند",
+        "می‌خورند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1048",
+      "question_farsi": "ما در کلاس ___.",
+      "question_english": "We stayed in class.",
+      "answer_farsi": "ماندیم",
+      "answer_transliteration": "mandim",
+      "answer_english": "to stay (past)",
+      "options": [
+        "ماندید",
+        "ماندم",
+        "می‌مانیم",
+        "ماندیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1049",
+      "question_farsi": "آنها در پارک ___.",
+      "question_english": "They were in the park.",
+      "answer_farsi": "بودند",
+      "answer_transliteration": "budand",
+      "answer_english": "to be (past)",
+      "options": [
+        "بودند",
+        "بودم",
+        "بود",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1050",
+      "question_farsi": "سارا فارسی ___.",
+      "question_english": "Sara read Persian.",
+      "answer_farsi": "خواند",
+      "answer_transliteration": "khand",
+      "answer_english": "to read (past)",
+      "options": [
+        "خواندیم",
+        "خواند",
+        "خواندند",
+        "می‌خواند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1051",
+      "question_farsi": "من کتاب را به تو ___.",
+      "question_english": "I gave the book to you.",
+      "answer_farsi": "دادم",
+      "answer_transliteration": "dadam",
+      "answer_english": "to give (past)",
+      "options": [
+        "دادی",
+        "دادیم",
+        "دادم",
+        "می‌دهم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1052",
+      "question_farsi": "شما به جنگل ___.",
+      "question_english": "You went to the forest.",
+      "answer_farsi": "رفتید",
+      "answer_transliteration": "raftid",
+      "answer_english": "to go (past)",
+      "options": [
+        "رفتند",
+        "رفتی",
+        "می‌روید",
+        "رفتید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1053",
+      "question_farsi": "آنها ظرف‌ها را ___.",
+      "question_english": "They washed the dishes.",
+      "answer_farsi": "شستند",
+      "answer_transliteration": "shostand",
+      "answer_english": "to wash (past)",
+      "options": [
+        "شستند",
+        "شستم",
+        "شست",
+        "می‌شویند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1054",
+      "question_farsi": "تو چای ___.",
+      "question_english": "You drank tea.",
+      "answer_farsi": "نوشیدی",
+      "answer_transliteration": "nushidi",
+      "answer_english": "to drink (past)",
+      "options": [
+        "نوشید",
+        "نوشیدی",
+        "نوشیدید",
+        "می‌نوشی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1055",
+      "question_farsi": "من نامه ___.",
+      "question_english": "I wrote a letter.",
+      "answer_farsi": "نوشتم",
+      "answer_transliteration": "neveshtam",
+      "answer_english": "to write (past)",
+      "options": [
+        "نوشتی",
+        "نوشتیم",
+        "نوشتم",
+        "می‌نویسم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1056",
+      "question_farsi": "آنها از بازار میوه ___. (حال)",
+      "question_english": "They buy fruit at the bazaar.",
+      "answer_farsi": "می‌خرند",
+      "answer_transliteration": "mi-kharand",
+      "answer_english": "to buy (present)",
+      "options": [
+        "می‌خرم",
+        "می‌خرد",
+        "خریدند",
+        "می‌خرند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1057",
+      "question_farsi": "ما از مدرسه ___. (حال)",
+      "question_english": "We come from school.",
+      "answer_farsi": "می‌آییم",
+      "answer_transliteration": "mi-ayim",
+      "answer_english": "to come (present)",
+      "options": [
+        "می‌آییم",
+        "می‌آیید",
+        "می‌آیم",
+        "آمدیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1058",
+      "question_farsi": "سارا نقاشی ___. (حال)",
+      "question_english": "Sara draws a picture.",
+      "answer_farsi": "می‌کشد",
+      "answer_transliteration": "mi-keshad",
+      "answer_english": "to draw (present)",
+      "options": [
+        "می‌کشیم",
+        "می‌کشد",
+        "می‌کشند",
+        "کشید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1059",
+      "question_farsi": "من کتاب را ___. (حال)",
+      "question_english": "I take the book.",
+      "answer_farsi": "می‌گیرم",
+      "answer_transliteration": "mi-giram",
+      "answer_english": "to get / take (present)",
+      "options": [
+        "می‌گیری",
+        "می‌گیریم",
+        "می‌گیرم",
+        "گرفتم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1060",
+      "question_farsi": "دارا کاوه را در خیابان ___. (حال)",
+      "question_english": "Dara sees Kaveh in the street.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "to see (present)",
+      "options": [
+        "می‌بینیم",
+        "می‌بینند",
+        "دید",
+        "می‌بیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1061",
+      "question_farsi": "پروین و ژاله در اتاق ___. (حال)",
+      "question_english": "Parvin and Zhale are in the room.",
+      "answer_farsi": "هستند",
+      "answer_transliteration": "hastand",
+      "answer_english": "to be (present)",
+      "options": [
+        "هستند",
+        "هستم",
+        "است",
+        "بودند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1062",
+      "question_farsi": "این دانش‌آموزها در مدرسه ___. (حال)",
+      "question_english": "These pupils stay at school.",
+      "answer_farsi": "می‌مانند",
+      "answer_transliteration": "mi-manand",
+      "answer_english": "to stay (present)",
+      "options": [
+        "می‌مانم",
+        "می‌مانند",
+        "می‌ماند",
+        "ماندند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1063",
+      "question_farsi": "شما ناهار ___. (حال)",
+      "question_english": "You eat lunch.",
+      "answer_farsi": "می‌خورید",
+      "answer_transliteration": "mi-khorid",
+      "answer_english": "to eat (present)",
+      "options": [
+        "می‌خورند",
+        "می‌خوری",
+        "می‌خورید",
+        "خوردید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1064",
+      "question_farsi": "تو از پارک ___. (حال)",
+      "question_english": "You come from the park.",
+      "answer_farsi": "می‌آیی",
+      "answer_transliteration": "mi-ayi",
+      "answer_english": "to come (present)",
+      "options": [
+        "می‌آید",
+        "می‌آیید",
+        "آمدی",
+        "می‌آیی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1065",
+      "question_farsi": "آنها در جنگل ___. (حال)",
+      "question_english": "They are in the forest.",
+      "answer_farsi": "هستند",
+      "answer_transliteration": "hastand",
+      "answer_english": "to be (present)",
+      "options": [
+        "هستند",
+        "هستم",
+        "است",
+        "بودند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1066",
+      "question_farsi": "مادر یک لیوان آب ___.",
+      "question_english": "Mother drank a glass of water.",
+      "answer_farsi": "نوشید",
+      "answer_transliteration": "nushid",
+      "answer_english": "to drink (past)",
+      "options": [
+        "نوشیدم",
+        "نوشید",
+        "نوشیدند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1067",
+      "question_farsi": "من کتاب را ___.",
+      "question_english": "I got the book.",
+      "answer_farsi": "گرفتم",
+      "answer_transliteration": "gereftam",
+      "answer_english": "to get / take (past)",
+      "options": [
+        "گرفتم",
+        "گرفت",
+        "گرفتید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1068",
+      "question_farsi": "مردها به بازار ___.",
+      "question_english": "The men go to the bazaar.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "to go (present)",
+      "options": [
+        "می‌رویم",
+        "می‌روید",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1069",
+      "question_farsi": "ما در اتاق ___.",
+      "question_english": "We stayed in the room.",
+      "answer_farsi": "ماندیم",
+      "answer_transliteration": "mandim",
+      "answer_english": "to stay (past)",
+      "options": [
+        "ماندم",
+        "ماندند",
+        "ماندیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1070",
+      "question_farsi": "دوست کاوه از پارک ___.",
+      "question_english": "Kaveh's friend comes from the park.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "to come (present)",
+      "options": [
+        "می‌آید",
+        "می‌آیی",
+        "می‌آیید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1071",
+      "question_farsi": "آنها در پارک ___.",
+      "question_english": "They were in the park.",
+      "answer_farsi": "بودند",
+      "answer_transliteration": "budand",
+      "answer_english": "to be (past)",
+      "options": [
+        "بودید",
+        "بودیم",
+        "بودند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1072",
+      "question_farsi": "بچه‌ها شیرینی‌ها را ___.",
+      "question_english": "The children ate the sweets.",
+      "answer_farsi": "خوردند",
+      "answer_transliteration": "khordand",
+      "answer_english": "to eat (past)",
+      "options": [
+        "خوردند",
+        "خوردیم",
+        "خورد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1073",
+      "question_farsi": "من نامه ___.",
+      "question_english": "I write a letter.",
+      "answer_farsi": "می‌نویسم",
+      "answer_transliteration": "mi-nevisam",
+      "answer_english": "to write (present)",
+      "options": [
+        "می‌نویسیم",
+        "می‌نویسد",
+        "می‌نویسم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1074",
+      "question_farsi": "شما ظرف‌ها را ___.",
+      "question_english": "You washed the dishes.",
+      "answer_farsi": "شستید",
+      "answer_transliteration": "shostid",
+      "answer_english": "to wash (past)",
+      "options": [
+        "شستی",
+        "شستید",
+        "شستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1075",
+      "question_farsi": "آنها خانه‌ها را ___.",
+      "question_english": "They saw the houses.",
+      "answer_farsi": "دیدند",
+      "answer_transliteration": "didand",
+      "answer_english": "to see (past)",
+      "options": [
+        "دیدیم",
+        "دیدند",
+        "دیدید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1076",
+      "question_farsi": "آنها به مدرسه ___. (رفتن)",
+      "question_english": "They go to school.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "to go (present)",
+      "options": [
+        "می‌روم",
+        "می‌رود",
+        "رفتند",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1077",
+      "question_farsi": "کاوه ناهار ___. (خوردن)",
+      "question_english": "Kaveh eats lunch.",
+      "answer_farsi": "می‌خورد",
+      "answer_transliteration": "mi-khorad",
+      "answer_english": "to eat (present)",
+      "options": [
+        "می‌خورد",
+        "می‌خوریم",
+        "می‌خورند",
+        "خورد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1078",
+      "question_farsi": "من نامه ___. (نوشتن)",
+      "question_english": "I write a letter.",
+      "answer_farsi": "می‌نویسم",
+      "answer_transliteration": "mi-nevisam",
+      "answer_english": "to write (present)",
+      "options": [
+        "می‌نویسی",
+        "می‌نویسم",
+        "می‌نویسیم",
+        "نوشتم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1079",
+      "question_farsi": "شما در اتاق ___. (بودن)",
+      "question_english": "You are in the room.",
+      "answer_farsi": "هستید",
+      "answer_transliteration": "hastid",
+      "answer_english": "to be (present)",
+      "options": [
+        "هستند",
+        "هستی",
+        "هستید",
+        "بودید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1080",
+      "question_farsi": "ما از جنگل ___. (آمدن)",
+      "question_english": "We come from the forest.",
+      "answer_farsi": "می‌آییم",
+      "answer_transliteration": "mi-ayim",
+      "answer_english": "to come (present)",
+      "options": [
+        "می‌آیید",
+        "می‌آیم",
+        "آمدیم",
+        "می‌آییم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1081",
+      "question_farsi": "من میوه ___. (خریدن)",
+      "question_english": "I buy fruit.",
+      "answer_farsi": "می‌خرم",
+      "answer_transliteration": "mi-kharam",
+      "answer_english": "to buy (present)",
+      "options": [
+        "می‌خرم",
+        "می‌خری",
+        "می‌خریم",
+        "خریدم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1082",
+      "question_farsi": "دارا و سارا به خانه مادربزرگ ___. (رفتن)",
+      "question_english": "Dara and Sara go to their grandmother's house.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "to go (present)",
+      "options": [
+        "می‌روم",
+        "می‌روند",
+        "می‌رود",
+        "رفتند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1083",
+      "question_farsi": "ما ناهار ___. (خوردن)",
+      "question_english": "We eat lunch.",
+      "answer_farsi": "می‌خوریم",
+      "answer_transliteration": "mi-khorim",
+      "answer_english": "to eat (present)",
+      "options": [
+        "می‌خورید",
+        "می‌خورم",
+        "می‌خوریم",
+        "خوردیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1084",
+      "question_farsi": "تو چای ___. (نوشیدن)",
+      "question_english": "You drink tea.",
+      "answer_farsi": "می‌نوشی",
+      "answer_transliteration": "mi-nushi",
+      "answer_english": "to drink (present)",
+      "options": [
+        "می‌نوشد",
+        "می‌نوشید",
+        "نوشیدی",
+        "می‌نوشی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1085",
+      "question_farsi": "شما آقای ناظم را ___. (دیدن)",
+      "question_english": "You see the supervisor.",
+      "answer_farsi": "می‌بینید",
+      "answer_transliteration": "mi-binid",
+      "answer_english": "to see (present)",
+      "options": [
+        "می‌بینید",
+        "می‌بینند",
+        "می‌بینی",
+        "دیدید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1086",
+      "question_farsi": "شما در خانه ___. (ماندن)",
+      "question_english": "You stayed at home.",
+      "answer_farsi": "ماندید",
+      "answer_transliteration": "mandid",
+      "answer_english": "to stay (past)",
+      "options": [
+        "ماندند",
+        "ماندید",
+        "ماندی",
+        "می‌مانید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1087",
+      "question_farsi": "او پیراهن‌ها را ___. (شستن)",
+      "question_english": "He or she washed the shirts.",
+      "answer_farsi": "شست",
+      "answer_transliteration": "shost",
+      "answer_english": "to wash (past)",
+      "options": [
+        "شستیم",
+        "شستند",
+        "شست",
+        "می‌شوید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1088",
+      "question_farsi": "ما نقاشی ___. (کشیدن)",
+      "question_english": "We drew a picture.",
+      "answer_farsi": "کشیدیم",
+      "answer_transliteration": "keshidim",
+      "answer_english": "to draw (past)",
+      "options": [
+        "کشیدید",
+        "کشیدم",
+        "می‌کشیم",
+        "کشیدیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1089",
+      "question_farsi": "شما این کتاب‌ها را ___. (گرفتن)",
+      "question_english": "You got these books.",
+      "answer_farsi": "گرفتید",
+      "answer_transliteration": "gereftid",
+      "answer_english": "to get / take (past)",
+      "options": [
+        "گرفتید",
+        "گرفتند",
+        "گرفتی",
+        "می‌گیرید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1090",
+      "question_farsi": "من فارسی ___. (خواندن)",
+      "question_english": "I read Persian.",
+      "answer_farsi": "خواندم",
+      "answer_transliteration": "khandam",
+      "answer_english": "to read (past)",
+      "options": [
+        "خواندی",
+        "خواندم",
+        "خواندیم",
+        "می‌خوانم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1091",
+      "question_farsi": "تو دوست کاوه را ___. (دیدن)",
+      "question_english": "You saw Kaveh's friend.",
+      "answer_farsi": "دیدی",
+      "answer_transliteration": "didi",
+      "answer_english": "to see (past)",
+      "options": [
+        "دید",
+        "دیدید",
+        "دیدی",
+        "می‌بینی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1092",
+      "question_farsi": "ما صبحانه ___. (خوردن)",
+      "question_english": "We ate breakfast.",
+      "answer_farsi": "خوردیم",
+      "answer_transliteration": "khordim",
+      "answer_english": "to eat (past)",
+      "options": [
+        "خوردید",
+        "خوردم",
+        "می‌خوریم",
+        "خوردیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1093",
+      "question_farsi": "دیروز او دو تا سیب ___. (داشتن)",
+      "question_english": "Yesterday he or she had two apples.",
+      "answer_farsi": "داشت",
+      "answer_transliteration": "dasht",
+      "answer_english": "to have (past)",
+      "options": [
+        "داشت",
+        "داشتیم",
+        "داشتند",
+        "دارد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1094",
+      "question_farsi": "کاوه و ژاله نامه ___. (نوشتن)",
+      "question_english": "Kaveh and Zhale wrote a letter.",
+      "answer_farsi": "نوشتند",
+      "answer_transliteration": "neveshtand",
+      "answer_english": "to write (past)",
+      "options": [
+        "نوشتم",
+        "نوشتند",
+        "نوشت",
+        "می‌نویسند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_1095",
+      "question_farsi": "آنها چند کتاب ___. (خریدن)",
+      "question_english": "They bought several books.",
+      "answer_farsi": "خریدند",
+      "answer_transliteration": "kharidand",
+      "answer_english": "to buy (past)",
+      "options": [
+        "خریدم",
+        "خرید",
+        "خریدند",
+        "می‌خرند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_1001",
+      "instruction": "Match each past-tense verb to its present-tense partner.",
+      "pairs": [
+        {
+          "farsi": "خریدید",
+          "english": "می‌خرید"
+        },
+        {
+          "farsi": "آوردی",
+          "english": "می‌آوری"
+        },
+        {
+          "farsi": "رفت",
+          "english": "می‌رود"
+        },
+        {
+          "farsi": "آمدیم",
+          "english": "می‌آییم"
+        },
+        {
+          "farsi": "دیدید",
+          "english": "می‌بینید"
+        },
+        {
+          "farsi": "خریدم",
+          "english": "می‌خرم"
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_1002",
+      "instruction": "Match each past-tense verb to its present-tense partner.",
+      "pairs": [
+        {
+          "farsi": "گفتید",
+          "english": "می‌گویید"
+        },
+        {
+          "farsi": "خوردیم",
+          "english": "می‌خوریم"
+        },
+        {
+          "farsi": "شستند",
+          "english": "می‌شویند"
+        },
+        {
+          "farsi": "گرفت",
+          "english": "می‌گیرد"
+        },
+        {
+          "farsi": "نوشیدم",
+          "english": "می‌نوشم"
+        },
+        {
+          "farsi": "داد",
+          "english": "می‌دهد"
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1001",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "هفته چند روز دارد؟",
+        "english": "How many days are in a week?"
+      },
+      "options": [
+        {
+          "farsi": "پنج"
+        },
+        {
+          "farsi": "شش"
+        },
+        {
+          "farsi": "هفت"
+        },
+        {
+          "farsi": "هشت"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1002",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "روز اول هفته کدام است؟",
+        "english": "Which is the first day of the week?"
+      },
+      "options": [
+        {
+          "farsi": "جمعه"
+        },
+        {
+          "farsi": "شنبه"
+        },
+        {
+          "farsi": "دوشنبه"
+        },
+        {
+          "farsi": "پنج‌شنبه"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1003",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "روز آخر هفته کدام است؟",
+        "english": "Which is the last day of the week?"
+      },
+      "options": [
+        {
+          "farsi": "جمعه"
+        },
+        {
+          "farsi": "شنبه"
+        },
+        {
+          "farsi": "یک‌شنبه"
+        },
+        {
+          "farsi": "چهارشنبه"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1004",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "روزهای هفته را به ترتیب نام ببرید.",
+        "english": "Which list is in the correct order?"
+      },
+      "options": [
+        {
+          "farsi": "یک‌شنبه، شنبه، دوشنبه"
+        },
+        {
+          "farsi": "شنبه، دوشنبه، یک‌شنبه"
+        },
+        {
+          "farsi": "سه‌شنبه، پنج‌شنبه، چهارشنبه"
+        },
+        {
+          "farsi": "سه‌شنبه، چهارشنبه، پنج‌شنبه"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1005",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا روز جمعه بچه‌ها به مدرسه می‌روند؟",
+        "english": "Do children go to school on Friday?"
+      },
+      "options": [
+        {
+          "farsi": "بله، می‌روند."
+        },
+        {
+          "farsi": "خیر، نمی‌روند."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1006",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "یک سال چند فصل دارد؟",
+        "english": "How many seasons are in a year?"
+      },
+      "options": [
+        {
+          "farsi": "سه"
+        },
+        {
+          "farsi": "چهار"
+        },
+        {
+          "farsi": "هفت"
+        },
+        {
+          "farsi": "دوازده"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1007",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا هوای تابستان گرم است؟",
+        "english": "Is summer weather hot?"
+      },
+      "options": [
+        {
+          "farsi": "بله"
+        },
+        {
+          "farsi": "خیر"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1008",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا هوای بهار سرد است؟",
+        "english": "Is spring weather cold?"
+      },
+      "options": [
+        {
+          "farsi": "بله"
+        },
+        {
+          "farsi": "خیر"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1009",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا هوای زمستان سرد است؟",
+        "english": "Is winter weather cold?"
+      },
+      "options": [
+        {
+          "farsi": "بله"
+        },
+        {
+          "farsi": "خیر"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1010",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "هر فصل چند ماه دارد؟",
+        "english": "How many months are in each season?"
+      },
+      "options": [
+        {
+          "farsi": "دو"
+        },
+        {
+          "farsi": "سه"
+        },
+        {
+          "farsi": "چهار"
+        },
+        {
+          "farsi": "شش"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1011",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "ماه‌های بهار کدام هستند؟",
+        "english": "Which are the spring months?"
+      },
+      "options": [
+        {
+          "farsi": "تیر، مرداد، شهریور"
+        },
+        {
+          "farsi": "مهر، آبان، آذر"
+        },
+        {
+          "farsi": "فروردین، اردیبهشت، خرداد"
+        },
+        {
+          "farsi": "دی، بهمن، اسفند"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1012",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "ماه‌های تابستان کدام هستند؟",
+        "english": "Which are the summer months?"
+      },
+      "options": [
+        {
+          "farsi": "تیر، مرداد، شهریور"
+        },
+        {
+          "farsi": "مهر، آبان، آذر"
+        },
+        {
+          "farsi": "فروردین، اردیبهشت، خرداد"
+        },
+        {
+          "farsi": "دی، بهمن، اسفند"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1013",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا دی در فصل زمستان است؟",
+        "english": "Is Dey in winter?"
+      },
+      "options": [
+        {
+          "farsi": "بله"
+        },
+        {
+          "farsi": "خیر"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_1014",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آیا آبان در فصل زمستان است؟",
+        "english": "Is Aban in winter?"
+      },
+      "options": [
+        {
+          "farsi": "بله"
+        },
+        {
+          "farsi": "خیر"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_1001",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "رفتم",
+        "مدرسه",
+        "به",
+        "امروز"
+      ],
+      "correct_sentence_farsi": "امروز به مدرسه رفتم.",
+      "correct_sentence_english": "Today I went to school.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_1002",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "دارد",
+        "روز",
+        "هفت",
+        "هفته"
+      ],
+      "correct_sentence_farsi": "هفته هفت روز دارد.",
+      "correct_sentence_english": "A week has seven days.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_1003",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "است",
+        "سرد",
+        "زمستان",
+        "هوای"
+      ],
+      "correct_sentence_farsi": "هوای زمستان سرد است.",
+      "correct_sentence_english": "Winter weather is cold.",
+      "difficulty": "medium"
+    }
+  ]
+}

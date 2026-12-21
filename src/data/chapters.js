@@ -7,6 +7,7 @@ import chapter6 from './chapters/chapter6_farsi.json';
 import chapter7 from './chapters/chapter7_farsi.json';
 import chapter8 from './chapters/chapter8_farsi.json';
 import chapter9 from './chapters/chapter9_farsi.json';
+import chapter10 from './chapters/chapter10_farsi.json';
 
 export const chapters = [
   {
@@ -80,6 +81,14 @@ export const chapters = [
     farsi: 'درس نهم',
     transliteration: 'dars-e nohom',
     data: chapter9
+  },
+  {
+    id: 'lesson_10',
+    chapter: 10,
+    title: 'Lesson Ten',
+    farsi: 'درس دهم',
+    transliteration: 'dars-e dahom',
+    data: chapter10
   }
 ];
 

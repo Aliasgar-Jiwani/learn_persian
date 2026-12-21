@@ -92,6 +92,49 @@ export default function SummaryPage() {
           </section>
         )}
 
+        {/* Verb Conjugation Tables */}
+        {summary.conjugation_tables?.length > 0 && (
+          <section className="summary-section">
+            <h2 className="summary-section__title">📊 Present &amp; Past Conjugations</h2>
+            <div className="conj-grid">
+              {summary.conjugation_tables.map((table, i) => (
+                <div key={i} className="conj-card">
+                  <div className="conj-card__header">
+                    <span className="conj-card__inf" dir="rtl">{table.infinitive_farsi}</span>
+                    <span className="conj-card__en">{table.english}</span>
+                  </div>
+                  <div className="verb-table-wrap">
+                    <table className="verb-table">
+                      <thead>
+                        <tr>
+                          <th>Pronoun</th>
+                          <th>Present</th>
+                          <th>Past</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {table.forms.map((f, j) => (
+                          <tr key={j}>
+                            <td dir="rtl" className="verb-table__fa">{f.pronoun_farsi}</td>
+                            <td>
+                              <div className="verb-table__fa" dir="rtl">{f.present_farsi}</div>
+                              <div className="verb-table__tr">{f.present_transliteration}</div>
+                            </td>
+                            <td>
+                              <div className="verb-table__fa" dir="rtl">{f.past_farsi}</div>
+                              <div className="verb-table__tr">{f.past_transliteration}</div>
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Vocabulary Groups */}
         <section className="summary-section">
           <h2 className="summary-section__title">📚 Key Vocabulary</h2>
