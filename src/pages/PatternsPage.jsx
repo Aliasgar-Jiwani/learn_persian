@@ -34,7 +34,7 @@ export default function PatternsPage() {
 
   const currentStep = steps[currentIndex];
   const { pattern, example } = currentStep || {};
-  const hasGrammarTip = pattern?.grammar_note || pattern?.pronouns_table || pattern?.to_be_table || pattern?.negative_table;
+  const hasGrammarTip = pattern?.grammar_note || pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table;
 
   function handleContinue() {
     if (currentIndex < steps.length - 1) {
@@ -190,7 +190,7 @@ export default function PatternsPage() {
               <p className="modal-note">{pattern.grammar_note}</p>
             )}
 
-            {(pattern.pronouns_table || pattern.to_be_table || pattern.negative_table) && (
+            {(pattern.pronouns_table || pattern.to_be_table || pattern.have_table || pattern.negative_table || pattern.numbers_table) && (
               <div className="modal-table-wrap">
                 <table className="modal-table">
                   <thead>
@@ -200,7 +200,7 @@ export default function PatternsPage() {
                     </tr>
                   </thead>
                   <tbody>
-                    {(pattern.pronouns_table || pattern.to_be_table || pattern.negative_table).map((pr, idx) => (
+                    {(pattern.pronouns_table || pattern.to_be_table || pattern.have_table || pattern.negative_table || pattern.numbers_table).map((pr, idx) => (
                       <tr key={idx}>
                         <td dir="rtl" className="modal-table-fa">{pr.farsi}</td>
                         <td className="modal-table-en">{pr.english}</td>

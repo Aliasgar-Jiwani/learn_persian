@@ -102,12 +102,14 @@ export default function SummaryPage() {
               </div>
             ))}
 
-            {/* Chapter 2 style: sound_groups */}
-            {chapter.dictation_section.sound_groups && (
+            {/* Chapter 2+ style: sound_groups */}
+            {chapter.dictation_section.sound_groups?.length > 0 && (
               <div className="dictation-sounds">
-                <div className="dictation-sounds__letter" dir="rtl">
-                  <span className="dictation-sounds__letter-char">{chapter.dictation_section.letter}</span>
-                </div>
+                {chapter.dictation_section.letter && (
+                  <div className="dictation-sounds__letter" dir="rtl">
+                    <span className="dictation-sounds__letter-char">{chapter.dictation_section.letter}</span>
+                  </div>
+                )}
                 <div className="dictation-sounds__groups">
                   {chapter.dictation_section.sound_groups.map((group, i) => (
                     <div key={i} className="sound-group">

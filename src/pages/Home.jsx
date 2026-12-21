@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { chapters } from '../data/chapters';
 import { useProgress } from '../hooks/useProgress';
-import { Lock, ChevronRight, CheckCircle2, BookOpen } from 'lucide-react';
+import { ChevronRight, CheckCircle2, BookOpen } from 'lucide-react';
 import './Home.css';
 
 function ChapterCard({ chapter }) {
@@ -92,21 +92,6 @@ export default function Home() {
           <div className="chapters-grid">
             {chapters.map((chapter) => (
               <ChapterCard key={chapter.id} chapter={chapter} />
-            ))}
-
-            {/* Coming Soon */}
-            {[4, 5].map(num => (
-              <div key={num} className="chapter-card chapter-card--locked glass">
-                <div className="chapter-card__number chapter-card__number--locked">
-                  <Lock size={18} />
-                </div>
-                <div className="chapter-card__info">
-                  <div className="chapter-card__farsi chapter-card__farsi--locked">Lesson {num}</div>
-                  <div className="chapter-card__meta">
-                    <span className="chapter-card__english">Coming soon</span>
-                  </div>
-                </div>
-              </div>
             ))}
           </div>
         </section>

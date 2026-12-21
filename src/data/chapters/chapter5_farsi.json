@@ -1,0 +1,2559 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_5",
+  "chapter": 5,
+  "title": "درس پنجم",
+  "title_transliteration": "dars-e panjom",
+  "title_english": "Lesson Five (Revision)",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — [body part]-ِ [person] [adjective] است (Describing a face)",
+      "farsi": "[body part]-ِ [person] [adjective] است.",
+      "transliteration": "[body part]-e [person] [adjective] ast",
+      "english": "___'s ___ is ___.",
+      "grammar_note": "The ezafe links a body part to its owner: مویِ دارا = 'Dara's hair'. After a word ending in a vowel (مو، چانه) the ezafe is pronounced -ye: موی دارا [mu-ye dara], چانهٔ او [chane-ye u]. The adjective comes after the owner and is followed by است. خیلی (kheyli) = 'very'.",
+      "examples": [
+        {
+          "farsi": "این تصویرِ سرِ دارا است.",
+          "transliteration": "in tasvir-e sar-e dara ast",
+          "english": "This is a picture of Dara's head.",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "موی دارا سیاه است.",
+          "transliteration": "mu-ye dara siyah ast",
+          "english": "Dara's hair is black.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "این صورتِ دارا است.",
+          "transliteration": "in surat-e dara ast",
+          "english": "This is Dara's face.",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "بینی و لبِ دارا کوچک است.",
+          "transliteration": "bini va lab-e dara kuchak ast",
+          "english": "Dara's nose and lips are small.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "چانهٔ او خیلی بزرگ نیست.",
+          "transliteration": "chane-ye u kheyli bozorg nist",
+          "english": "His chin is not very big.",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "صورتِ دارا گرد است.",
+          "transliteration": "surat-e dara gerd ast",
+          "english": "Dara's face is round.",
+          "id": "pattern_1_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "موی سارا بلند و سیاه است.",
+          "transliteration": "mu-ye sara boland va siyah ast",
+          "english": "Sara's hair is long and black.",
+          "id": "pattern_1_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "بینی و لبِ سارا هم کوچک است.",
+          "transliteration": "bini va lab-e sara ham kuchak ast",
+          "english": "Sara's nose and lips are small too.",
+          "id": "pattern_1_ex_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — [person] دو [body part] دارد (Having two of something)",
+      "farsi": "[person] دو [body part] دارد.",
+      "transliteration": "[person] do [body part] darad",
+      "english": "___ has two ___.",
+      "grammar_note": "Pattern from lesson 4 (number + singular noun + دارد) applied to the body. An adjective follows the noun with the ezafe: چشمِ ریز = 'tiny eyes'.",
+      "examples": [
+        {
+          "farsi": "او دو گوش دارد.",
+          "transliteration": "u do gush darad",
+          "english": "He has two ears.",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "دارا دو چشم و دو ابرو دارد.",
+          "transliteration": "dara do cheshm va do abru darad",
+          "english": "Dara has two eyes and two eyebrows.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "سارا دو چشمِ ریز دارد.",
+          "transliteration": "sara do cheshm-e riz darad",
+          "english": "Sara has two tiny eyes.",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — [noun]-ِ [owner] چه رنگی است؟ (What colour is ...?)",
+      "farsi": "[noun]-ِ [owner] چه رنگی است؟ — [noun]-ِ [owner] [colour] است.",
+      "transliteration": "[noun]-e [owner] che rangi ast? — [noun]-e [owner] [colour] ast",
+      "english": "What colour is ___'s ___? — ___'s ___ is [colour].",
+      "grammar_note": "چه رنگی (che rangi) = 'what colour'. The answer is just the colour word followed by است. Colours: سیاه (black), سفید (white), آبی (blue), قهوه‌ای (brown). The colours آبی and قهوه‌ای end in -i, and there is no extra ending before است.",
+      "examples": [
+        {
+          "farsi": "دست‌کشِ بهروز چه رنگی است؟",
+          "transliteration": "dast-kesh-e behruz che rangi ast",
+          "english": "What colour are Behruz's gloves?",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "دست‌کشِ بهروز آبی است.",
+          "transliteration": "dast-kesh-e behruz abi ast",
+          "english": "Behruz's gloves are blue.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "جورابِ تو چه رنگی است؟",
+          "transliteration": "jurab-e to che rangi ast",
+          "english": "What colour are your socks?",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "جورابِ من قهوه‌ای است.",
+          "transliteration": "jurab-e man qahve-i ast",
+          "english": "My socks are brown.",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "جورابِ بهروز سفید است.",
+          "transliteration": "jurab-e behruz sefid ast",
+          "english": "Behruz's socks are white.",
+          "id": "pattern_3_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "شلوارِ ما سیاه است.",
+          "transliteration": "shalvar-e ma siyah ast",
+          "english": "Our trousers are black.",
+          "id": "pattern_3_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — ... هم ... ، ولی ... (also ..., but ...)",
+      "farsi": "[A] هم [adjective] است، ولی [B] [adjective] است.",
+      "transliteration": "[A] ham [adjective] ast, vali [B] [adjective] ast",
+      "english": "___ is also ___, but ___ is ___.",
+      "grammar_note": "هم (ham) after a noun means 'also / too'. ولی (vali) = 'but' and starts the contrasting clause. Together they compare two people's things.",
+      "examples": [
+        {
+          "farsi": "دست‌کشِ من هم آبی است، ولی دست‌کشِ تو سفید است.",
+          "transliteration": "dast-kesh-e man ham abi ast, vali dast-kesh-e to sefid ast",
+          "english": "My gloves are blue too, but your gloves are white.",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "جورابِ من هم قهوه‌ای است، ولی جورابِ بهروز سفید است.",
+          "transliteration": "jurab-e man ham qahve-i ast, vali jurab-e behruz sefid ast",
+          "english": "My socks are brown too, but Behruz's socks are white.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "شلوارِ بهروز هم سیاه است.",
+          "transliteration": "shalvar-e behruz ham siyah ast",
+          "english": "Behruz's trousers are black too.",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و سارا زیرک و مهربان هستند.",
+          "transliteration": "dara va sara zirak va mehraban hastand",
+          "english": "Dara and Sara are clever and kind.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — آن پسر کیست؟ (Who is ...?)",
+      "farsi": "آن [person] کیست؟ — آن [person]، [name] است.",
+      "transliteration": "an [person] kist? — an [person], [name] ast",
+      "english": "Who is that ___? — That ___ is ___.",
+      "grammar_note": "کیست (kist) = کی + است, 'who is'. Use it for people, and چیست for things. Family links use the ezafe: برادرِ بهرام = 'Bahram's brother'; پسرِ مهران و شهین = 'the son of Mehran and Shahin'. در دست دارد = 'has in (his) hand'.",
+      "examples": [
+        {
+          "farsi": "دارا، آن پسر کیست؟",
+          "transliteration": "dara, an pesar kist",
+          "english": "Dara, who is that boy?",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آن پسر، بهروز است.",
+          "transliteration": "an pesar, behruz ast",
+          "english": "That boy is Behruz.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "بهروز برادرِ بهرام است.",
+          "transliteration": "behruz baradar-e bahram ast",
+          "english": "Behruz is Bahram's brother.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "دارا پسرِ مهران و شهین است.",
+          "transliteration": "dara pesar-e mehran va shahin ast",
+          "english": "Dara is the son of Mehran and Shahin.",
+          "id": "pattern_5_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "سارا خواهرِ دارا است.",
+          "transliteration": "sara khahar-e dara ast",
+          "english": "Sara is Dara's sister.",
+          "id": "pattern_5_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "بهروز دست‌کش در دست دارد.",
+          "transliteration": "behruz dast-kesh dar dast darad",
+          "english": "Behruz has gloves in his hands.",
+          "id": "pattern_5_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_6",
+      "label": "Pattern 6 — یک جفت [noun] ؛ آن را دوست ندارم (A pair of ...; I don't like it)",
+      "farsi": "من یک جفت [noun] دارم ولی آن را دوست ندارم.",
+      "transliteration": "man yek joft [noun] daram vali an ra dust nadaram",
+      "english": "I have a pair of ___ but I do not like them.",
+      "grammar_note": "یک جفت (yek joft) = 'a pair', used for things that come in twos (socks, gloves). دوست داشتن (dust dashtan) = 'to like' (literally 'to have friend'); its negative is دوست ندارم. The word را (ra) marks the definite object (آن را = 'it / them'). This construction is only introduced in the lesson's dialogue, not explained.",
+      "examples": [
+        {
+          "farsi": "من یک جفت جورابِ سفید دارم.",
+          "transliteration": "man yek joft jurab-e sefid daram",
+          "english": "I have a pair of white socks.",
+          "id": "pattern_6_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "ولی آن را دوست ندارم.",
+          "transliteration": "vali an ra dust nadaram",
+          "english": "But I do not like them.",
+          "id": "pattern_6_ex_2",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_7",
+      "label": "Review 1 — Verb agreement: هستم / هستی / است / هستیم / هستید / هستند ; دارم / داری / دارد / داریم / دارید / دارند",
+      "farsi": "[subject] [complement] [verb agreeing with subject].",
+      "transliteration": "[subject] [complement] [verb agreeing with subject]",
+      "english": "The verb always agrees with its subject.",
+      "grammar_note": "Revision of lessons 3 and 4. Singular subjects (and names) take است / دارد; من takes هستم / دارم; تو takes هستی / داری; ما takes هستیم / داریم; شما takes هستید / دارید; آنها and any two subjects joined by و take هستند / دارند.",
+      "examples": [
+        {
+          "farsi": "او در مدرسه است.",
+          "transliteration": "u dar madrese ast",
+          "english": "He / she is at school.",
+          "id": "pattern_7_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و سارا در مدرسه هستند.",
+          "transliteration": "dara va sara dar madrese hastand",
+          "english": "Dara and Sara are at school.",
+          "id": "pattern_7_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "من در مدرسه هستم.",
+          "transliteration": "man dar madrese hastam",
+          "english": "I am at school.",
+          "id": "pattern_7_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "شما در مدرسه هستید.",
+          "transliteration": "shoma dar madrese hastid",
+          "english": "You (pl.) are at school.",
+          "id": "pattern_7_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آنها در مدرسه هستند.",
+          "transliteration": "anha dar madrese hastand",
+          "english": "They are at school.",
+          "id": "pattern_7_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه در مدرسه است.",
+          "transliteration": "kaveh dar madrese ast",
+          "english": "Kaveh is at school.",
+          "id": "pattern_7_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "شما کلاس دارید.",
+          "transliteration": "shoma kelas darid",
+          "english": "You (pl.) have a class.",
+          "id": "pattern_7_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "مژده کلاس دارد.",
+          "transliteration": "mozhde kelas darad",
+          "english": "Mozhde has a class.",
+          "id": "pattern_7_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "من کلاس دارم.",
+          "transliteration": "man kelas daram",
+          "english": "I have a class.",
+          "id": "pattern_7_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و کاوه کلاس دارند.",
+          "transliteration": "dara va kaveh kelas darand",
+          "english": "Dara and Kaveh have a class.",
+          "id": "pattern_7_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "تو کلاس داری.",
+          "transliteration": "to kelas dari",
+          "english": "You have a class.",
+          "id": "pattern_7_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "ما کلاس داریم.",
+          "transliteration": "ma kelas darim",
+          "english": "We have a class.",
+          "id": "pattern_7_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله و سارا کلاس دارند.",
+          "transliteration": "zhale va sara kelas darand",
+          "english": "Zhale and Sara have a class.",
+          "id": "pattern_7_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "تو دانش‌آموز هستی.",
+          "transliteration": "to danesh-amuz hasti",
+          "english": "You are a student.",
+          "id": "pattern_7_ex_14",
+          "audio": null
+        },
+        {
+          "farsi": "ما کوچک هستیم.",
+          "transliteration": "ma kuchak hastim",
+          "english": "We are small.",
+          "id": "pattern_7_ex_15",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام بزرگ است.",
+          "transliteration": "bahram bozorg ast",
+          "english": "Bahram is big.",
+          "id": "pattern_7_ex_16",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی ماشین دارد.",
+          "transliteration": "aqa-ye javadi mashin darad",
+          "english": "Mr. Javadi has a car.",
+          "id": "pattern_7_ex_17",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه و ژاله دانش‌آموز هستند.",
+          "transliteration": "kaveh va zhale danesh-amuz hastand",
+          "english": "Kaveh and Zhale are students.",
+          "id": "pattern_7_ex_18",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_8",
+      "label": "Review 2 — Answering yes / no questions (بله / خیر)",
+      "farsi": "آیا ... ؟ — بله، ... / خیر، ...",
+      "transliteration": "aya ... ? — bale, ... / khayr, ...",
+      "english": "Is / does ...? — Yes, ... / No, ...",
+      "grammar_note": "Revision of lessons 3 and 4. Repeat the sentence in the answer, changing the pronoun to the speaker's perspective (تو → من, شما → ما), and use the affirmative or the negative verb. The lesson gives these questions with blank answer lines; the answers below are model answers.",
+      "examples": [
+        {
+          "farsi": "آیا تو ماشین داری؟",
+          "transliteration": "aya to mashin dari",
+          "english": "Do you have a car?",
+          "id": "pattern_8_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "بله، من ماشین دارم.",
+          "transliteration": "bale, man mashin daram",
+          "english": "Yes, I have a car.",
+          "id": "pattern_8_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، من ماشین ندارم.",
+          "transliteration": "khayr, man mashin nadaram",
+          "english": "No, I do not have a car.",
+          "id": "pattern_8_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آیا لیوان مالِ کاوه است؟",
+          "transliteration": "aya livan mal-e kaveh ast",
+          "english": "Does the glass belong to Kaveh?",
+          "id": "pattern_8_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "بله، لیوان مالِ کاوه است.",
+          "transliteration": "bale, livan mal-e kaveh ast",
+          "english": "Yes, the glass belongs to Kaveh.",
+          "id": "pattern_8_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، لیوان مالِ کاوه نیست.",
+          "transliteration": "khayr, livan mal-e kaveh nist",
+          "english": "No, the glass does not belong to Kaveh.",
+          "id": "pattern_8_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آیا او پرویز است؟",
+          "transliteration": "aya u parviz ast",
+          "english": "Is he Parviz?",
+          "id": "pattern_8_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "بله، او پرویز است.",
+          "transliteration": "bale, u parviz ast",
+          "english": "Yes, he is Parviz.",
+          "id": "pattern_8_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، او پرویز نیست.",
+          "transliteration": "khayr, u parviz nist",
+          "english": "No, he is not Parviz.",
+          "id": "pattern_8_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "آیا شما در کلاس هستید؟",
+          "transliteration": "aya shoma dar kelas hastid",
+          "english": "Are you (pl.) in the classroom?",
+          "id": "pattern_8_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "بله، ما در کلاس هستیم.",
+          "transliteration": "bale, ma dar kelas hastim",
+          "english": "Yes, we are in the classroom.",
+          "id": "pattern_8_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، ما در کلاس نیستیم.",
+          "transliteration": "khayr, ma dar kelas nistim",
+          "english": "No, we are not in the classroom.",
+          "id": "pattern_8_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها کتابخانه دارند؟",
+          "transliteration": "aya anha ketabkhane darand",
+          "english": "Do they have a bookcase?",
+          "id": "pattern_8_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "بله، آنها کتابخانه دارند.",
+          "transliteration": "bale, anha ketabkhane darand",
+          "english": "Yes, they have a bookcase.",
+          "id": "pattern_8_ex_14",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، آنها کتابخانه ندارند.",
+          "transliteration": "khayr, anha ketabkhane nadarand",
+          "english": "No, they do not have a bookcase.",
+          "id": "pattern_8_ex_15",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_9",
+      "label": "Review 3 — Making sentences negative (منفی کنید)",
+      "farsi": "[affirmative sentence] → [same sentence with نیست / نیستم / ... or ندارم / ... ]",
+      "transliteration": "[affirmative] → [negative]",
+      "english": "Turn an affirmative sentence into a negative one.",
+      "grammar_note": "Replace هستم / هستی / است / هستیم / هستید / هستند with نیستم / نیستی / نیست / نیستیم / نیستید / نیستند, and دارم / داری / دارد / داریم / دارید / دارند with ندارم / نداری / ندارد / نداریم / ندارید / ندارند. Each pair below lists the affirmative sentence first, then its negative.",
+      "examples": [
+        {
+          "farsi": "این خانه مالِ آقا و خانمِ امینی است.",
+          "transliteration": "in khane mal-e aqa va khanom-e amini ast",
+          "english": "This house belongs to Mr. and Mrs. Amini.",
+          "id": "pattern_9_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "این خانه مالِ آقا و خانمِ امینی نیست.",
+          "transliteration": "in khane mal-e aqa va khanom-e amini nist",
+          "english": "This house does not belong to Mr. and Mrs. Amini.",
+          "id": "pattern_9_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و سارا کتابخانه دارند.",
+          "transliteration": "dara va sara ketabkhane darand",
+          "english": "Dara and Sara have a bookcase.",
+          "id": "pattern_9_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و سارا کتابخانه ندارند.",
+          "transliteration": "dara va sara ketabkhane nadarand",
+          "english": "Dara and Sara do not have a bookcase.",
+          "id": "pattern_9_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "مداد در کیفِ من است.",
+          "transliteration": "medad dar kif-e man ast",
+          "english": "The pencil is in my bag.",
+          "id": "pattern_9_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "مداد در کیفِ من نیست.",
+          "transliteration": "medad dar kif-e man nist",
+          "english": "The pencil is not in my bag.",
+          "id": "pattern_9_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "مادرِ ژاله در خانه است.",
+          "transliteration": "madar-e zhale dar khane ast",
+          "english": "Zhale's mother is at home.",
+          "id": "pattern_9_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "مادرِ ژاله در خانه نیست.",
+          "transliteration": "madar-e zhale dar khane nist",
+          "english": "Zhale's mother is not at home.",
+          "id": "pattern_9_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "پرویز کلید دارد.",
+          "transliteration": "parviz kelid darad",
+          "english": "Parviz has a key.",
+          "id": "pattern_9_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "پرویز کلید ندارد.",
+          "transliteration": "parviz kelid nadarad",
+          "english": "Parviz does not have a key.",
+          "id": "pattern_9_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "این دختر ژاله است.",
+          "transliteration": "in dokhtar zhale ast",
+          "english": "This girl is Zhale.",
+          "id": "pattern_9_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "این دختر ژاله نیست.",
+          "transliteration": "in dokhtar zhale nist",
+          "english": "This girl is not Zhale.",
+          "id": "pattern_9_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "پروین و مژگان در بازار هستند.",
+          "transliteration": "parvin va mozhgan dar bazar hastand",
+          "english": "Parvin and Mozhgan are at the bazaar.",
+          "id": "pattern_9_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "پروین و مژگان در بازار نیستند.",
+          "transliteration": "parvin va mozhgan dar bazar nistand",
+          "english": "Parvin and Mozhgan are not at the bazaar.",
+          "id": "pattern_9_ex_14",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی یک خانهٔ بزرگ دارد.",
+          "transliteration": "aqa-ye javadi yek khane-ye bozorg darad",
+          "english": "Mr. Javadi has a big house.",
+          "id": "pattern_9_ex_15",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی یک خانهٔ بزرگ ندارد.",
+          "transliteration": "aqa-ye javadi yek khane-ye bozorg nadarad",
+          "english": "Mr. Javadi does not have a big house.",
+          "id": "pattern_9_ex_16",
+          "audio": null
+        },
+        {
+          "farsi": "من در کوچه هستم.",
+          "transliteration": "man dar kuche hastam",
+          "english": "I am in the lane.",
+          "id": "pattern_9_ex_17",
+          "audio": null
+        },
+        {
+          "farsi": "من در کوچه نیستم.",
+          "transliteration": "man dar kuche nistam",
+          "english": "I am not in the lane.",
+          "id": "pattern_9_ex_18",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه برادرِ ژاله است.",
+          "transliteration": "kaveh baradar-e zhale ast",
+          "english": "Kaveh is Zhale's brother.",
+          "id": "pattern_9_ex_19",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه برادرِ ژاله نیست.",
+          "transliteration": "kaveh baradar-e zhale nist",
+          "english": "Kaveh is not Zhale's brother.",
+          "id": "pattern_9_ex_20",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_10",
+      "label": "Review 4 — Making questions (سوالی کنید)",
+      "farsi": "[statement] → آیا [statement]؟",
+      "transliteration": "[statement] → aya [statement]?",
+      "english": "Turn a statement into a yes / no question.",
+      "grammar_note": "Put آیا (aya) at the start and keep the rest of the sentence unchanged. Each pair below lists the statement first, then the question.",
+      "examples": [
+        {
+          "farsi": "این میز است.",
+          "transliteration": "in miz ast",
+          "english": "This is a table.",
+          "id": "pattern_10_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این میز است؟",
+          "transliteration": "aya in miz ast",
+          "english": "Is this a table?",
+          "id": "pattern_10_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "خانم امینی آموزگار است.",
+          "transliteration": "khanom-e amini amuzegar ast",
+          "english": "Mrs. Amini is a primary school teacher.",
+          "id": "pattern_10_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آیا خانم امینی آموزگار است؟",
+          "transliteration": "aya khanom-e amini amuzegar ast",
+          "english": "Is Mrs. Amini a primary school teacher?",
+          "id": "pattern_10_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "ما در خانه هستیم.",
+          "transliteration": "ma dar khane hastim",
+          "english": "We are at home.",
+          "id": "pattern_10_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آیا ما در خانه هستیم؟",
+          "transliteration": "aya ma dar khane hastim",
+          "english": "Are we at home?",
+          "id": "pattern_10_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "خواهرِ دارا یک کیف دارد.",
+          "transliteration": "khahar-e dara yek kif darad",
+          "english": "Dara's sister has a bag.",
+          "id": "pattern_10_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "آیا خواهرِ دارا یک کیف دارد؟",
+          "transliteration": "aya khahar-e dara yek kif darad",
+          "english": "Does Dara's sister have a bag?",
+          "id": "pattern_10_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "آقای ناظم بیمار است.",
+          "transliteration": "aqa-ye nazem bimar ast",
+          "english": "The vice principal is sick.",
+          "id": "pattern_10_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آقای ناظم بیمار است؟",
+          "transliteration": "aya aqa-ye nazem bimar ast",
+          "english": "Is the vice principal sick?",
+          "id": "pattern_10_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "در شهرِ ما یک بیمارستان وجود دارد.",
+          "transliteration": "dar shahr-e ma yek bimarestan vojud darad",
+          "english": "There is a hospital in our city.",
+          "id": "pattern_10_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "آیا در شهرِ ما یک بیمارستان وجود دارد؟",
+          "transliteration": "aya dar shahr-e ma yek bimarestan vojud darad",
+          "english": "Is there a hospital in our city?",
+          "id": "pattern_10_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "این دختر، خواهرِ کاوه است.",
+          "transliteration": "in dokhtar, khahar-e kaveh ast",
+          "english": "This girl is Kaveh's sister.",
+          "id": "pattern_10_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این دختر، خواهرِ کاوه است؟",
+          "transliteration": "aya in dokhtar, khahar-e kaveh ast",
+          "english": "Is this girl Kaveh's sister?",
+          "id": "pattern_10_ex_14",
+          "audio": null
+        },
+        {
+          "farsi": "آنها یک خانهٔ بزرگ دارند.",
+          "transliteration": "anha yek khane-ye bozorg darand",
+          "english": "They have a big house.",
+          "id": "pattern_10_ex_15",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها یک خانهٔ بزرگ دارند؟",
+          "transliteration": "aya anha yek khane-ye bozorg darand",
+          "english": "Do they have a big house?",
+          "id": "pattern_10_ex_16",
+          "audio": null
+        },
+        {
+          "farsi": "برادرِ منیژه پزشک است.",
+          "transliteration": "baradar-e manijhe pezeshk ast",
+          "english": "Manijhe's brother is a doctor.",
+          "id": "pattern_10_ex_17",
+          "audio": null
+        },
+        {
+          "farsi": "آیا برادرِ منیژه پزشک است؟",
+          "transliteration": "aya baradar-e manijhe pezeshk ast",
+          "english": "Is Manijhe's brother a doctor?",
+          "id": "pattern_10_ex_18",
+          "audio": null
+        },
+        {
+          "farsi": "آنها در مدرسه هستند.",
+          "transliteration": "anha dar madrese hastand",
+          "english": "They are at school.",
+          "id": "pattern_10_ex_19",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها در مدرسه هستند؟",
+          "transliteration": "aya anha dar madrese hastand",
+          "english": "Are they at school?",
+          "id": "pattern_10_ex_20",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_11",
+      "label": "Review 5 — Answering open questions (کجا؟ چیست؟ چه کاره؟ چند؟)",
+      "farsi": "[question word] ... ؟",
+      "transliteration": "[question word] ... ?",
+      "english": "Where? What is? What occupation? How many?",
+      "grammar_note": "Revision of the question words from lessons 3 and 4: کجاست (where is), چیست (what is), چه کاره (what occupation), چند (how many), کیست (who is). The lesson asks the learner to answer these personally, so no fixed answers are given.",
+      "examples": [
+        {
+          "farsi": "اینجا کجاست؟",
+          "transliteration": "inja kojast",
+          "english": "Where is here? (What place is this?)",
+          "id": "pattern_11_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "اسمِ شما چیست؟",
+          "transliteration": "esm-e shoma chist",
+          "english": "What is your name?",
+          "id": "pattern_11_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "شما چه کاره هستید؟",
+          "transliteration": "shoma che kare hastid",
+          "english": "What do you do?",
+          "id": "pattern_11_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "مدادِ شما کجاست؟",
+          "transliteration": "medad-e shoma kojast",
+          "english": "Where is your pencil?",
+          "id": "pattern_11_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آن چیست؟",
+          "transliteration": "an chist",
+          "english": "What is that?",
+          "id": "pattern_11_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "چند مداد روی کیفِ شما وجود دارد؟",
+          "transliteration": "chand medad roo-ye kif-e shoma vojud darad",
+          "english": "How many pencils are there on your bag?",
+          "id": "pattern_11_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آیا بهروز دوستِ شما است؟",
+          "transliteration": "aya behruz dust-e shoma ast",
+          "english": "Is Behruz your friend?",
+          "id": "pattern_11_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او چیست؟",
+          "transliteration": "esm-e u chist",
+          "english": "What is his / her name?",
+          "id": "pattern_11_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "پروین چه کاره است؟",
+          "transliteration": "parvin che kare ast",
+          "english": "What does Parvin do?",
+          "id": "pattern_11_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "خانهٔ کاوه کجاست؟",
+          "transliteration": "khane-ye kaveh kojast",
+          "english": "Where is Kaveh's house?",
+          "id": "pattern_11_ex_10",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "vocabulary": {
+    "body_parts": [
+      {
+        "farsi": "سر",
+        "transliteration": "sar",
+        "english": "head",
+        "id": "vocab_501",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مو",
+        "transliteration": "mu",
+        "english": "hair",
+        "id": "vocab_502",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Used in the reading text but not in the printed word list"
+      },
+      {
+        "farsi": "گوش",
+        "transliteration": "gush",
+        "english": "ear",
+        "id": "vocab_503",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "صورت",
+        "transliteration": "surat",
+        "english": "face",
+        "id": "vocab_504",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چشم",
+        "transliteration": "cheshm",
+        "english": "eye",
+        "id": "vocab_505",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ابرو",
+        "transliteration": "abru",
+        "english": "eyebrow",
+        "id": "vocab_506",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بینی",
+        "transliteration": "bini",
+        "english": "nose",
+        "id": "vocab_507",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "لب",
+        "transliteration": "lab",
+        "english": "lip",
+        "id": "vocab_508",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چانه",
+        "transliteration": "chane",
+        "english": "chin",
+        "id": "vocab_509",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دست",
+        "transliteration": "dast",
+        "english": "hand",
+        "id": "vocab_510",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 4"
+      },
+      {
+        "farsi": "تصویر",
+        "transliteration": "tasvir",
+        "english": "picture / image",
+        "id": "vocab_511",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "clothing": [
+      {
+        "farsi": "دست‌کش",
+        "transliteration": "dast-kesh",
+        "english": "glove",
+        "id": "vocab_512",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "جوراب",
+        "transliteration": "jurab",
+        "english": "sock",
+        "id": "vocab_513",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شلوار",
+        "transliteration": "shalvar",
+        "english": "trousers / pants",
+        "id": "vocab_514",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "colors": [
+      {
+        "farsi": "سیاه",
+        "transliteration": "siyah",
+        "english": "black",
+        "id": "vocab_515",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سفید",
+        "transliteration": "sefid",
+        "english": "white",
+        "id": "vocab_516",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آبی",
+        "transliteration": "abi",
+        "english": "blue",
+        "id": "vocab_517",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "قهوه‌ای",
+        "transliteration": "qahve-i",
+        "english": "brown",
+        "id": "vocab_518",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_places": [
+      {
+        "farsi": "شهر",
+        "transliteration": "shahr",
+        "english": "city / town",
+        "id": "vocab_519",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بازار",
+        "transliteration": "bazar",
+        "english": "bazaar / market",
+        "id": "vocab_520",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_objects": [
+      {
+        "farsi": "کیف",
+        "transliteration": "kif",
+        "english": "bag",
+        "id": "vocab_521",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 2"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "کیست",
+        "transliteration": "kist",
+        "english": "who is (کی + است)",
+        "id": "vocab_522",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چه رنگی",
+        "transliteration": "che rangi",
+        "english": "what colour",
+        "id": "vocab_523",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیلی",
+        "transliteration": "kheyli",
+        "english": "very",
+        "id": "vocab_524",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "یک جفت",
+        "transliteration": "yek joft",
+        "english": "a pair",
+        "id": "vocab_525",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ولی",
+        "transliteration": "vali",
+        "english": "but",
+        "id": "vocab_526",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 3"
+      },
+      {
+        "farsi": "هم",
+        "transliteration": "ham",
+        "english": "also / too",
+        "id": "vocab_527",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 4"
+      },
+      {
+        "farsi": "را",
+        "transliteration": "ra",
+        "english": "marker of a definite direct object",
+        "id": "vocab_528",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "verbs": [
+      {
+        "farsi": "دوست داشتن",
+        "transliteration": "dust dashtan",
+        "english": "to like (lit. 'to have a friend')",
+        "id": "vocab_529",
+        "audio": null,
+        "difficulty": "easy",
+        "note": "Used in the dialogue as آن را دوست ندارم = 'I do not like it'"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "گرد",
+      "transliteration": "gerd",
+      "english": "round",
+      "id": "vocab_530",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "ریز",
+      "transliteration": "riz",
+      "english": "tiny / small / fine",
+      "id": "vocab_531",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "زیرک",
+      "transliteration": "zirak",
+      "english": "clever / smart",
+      "id": "vocab_532",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "مهربان",
+      "transliteration": "mehraban",
+      "english": "kind",
+      "id": "vocab_533",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "سرد",
+      "transliteration": "sard",
+      "english": "cold",
+      "id": "vocab_534",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy",
+      "note": "Review from lesson 4"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — صورتِ دارا و سارا",
+      "title_english": "Reading Text — Dara's and Sara's Faces",
+      "sentences": [
+        {
+          "farsi": "دارا پسرِ مهران و شهین است.",
+          "transliteration": "dara pesar-e mehran va shahin ast",
+          "english": "Dara is the son of Mehran and Shahin.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "این تصویرِ سرِ دارا است.",
+          "transliteration": "in tasvir-e sar-e dara ast",
+          "english": "This is a picture of Dara's head.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "موی دارا سیاه است.",
+          "transliteration": "mu-ye dara siyah ast",
+          "english": "Dara's hair is black.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "او دو گوش دارد.",
+          "transliteration": "u do gush darad",
+          "english": "He has two ears.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "این صورتِ دارا است.",
+          "transliteration": "in surat-e dara ast",
+          "english": "This is Dara's face.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "دارا دو چشم و دو ابرو دارد.",
+          "transliteration": "dara do cheshm va do abru darad",
+          "english": "Dara has two eyes and two eyebrows.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "بینی و لبِ دارا کوچک است.",
+          "transliteration": "bini va lab-e dara kuchak ast",
+          "english": "Dara's nose and lips are small.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "چانهٔ او خیلی بزرگ نیست.",
+          "transliteration": "chane-ye u kheyli bozorg nist",
+          "english": "His chin is not very big.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "صورتِ دارا گرد است.",
+          "transliteration": "surat-e dara gerd ast",
+          "english": "Dara's face is round.",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "سارا خواهرِ دارا است.",
+          "transliteration": "sara khahar-e dara ast",
+          "english": "Sara is Dara's sister.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "سارا دو چشمِ ریز دارد.",
+          "transliteration": "sara do cheshm-e riz darad",
+          "english": "Sara has two tiny eyes.",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "موی سارا بلند و سیاه است.",
+          "transliteration": "mu-ye sara boland va siyah ast",
+          "english": "Sara's hair is long and black.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "بینی و لبِ سارا هم کوچک است.",
+          "transliteration": "bini va lab-e sara ham kuchak ast",
+          "english": "Sara's nose and lips are small too.",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "دارا و سارا زیرک و مهربان هستند.",
+          "transliteration": "dara va sara zirak va mehraban hastand",
+          "english": "Dara and Sara are clever and kind.",
+          "id": "text_1_sent_14",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "text_2",
+      "title": "گفتگو — رنگِ لباس",
+      "title_english": "Dialogue — The Colour of Clothes",
+      "sentences": [
+        {
+          "speaker": "کاوه",
+          "farsi": "دارا، آن پسر کیست؟",
+          "transliteration": "dara, an pesar kist",
+          "english": "Dara, who is that boy?",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "آن پسر، بهروز است.",
+          "transliteration": "an pesar, behruz ast",
+          "english": "That boy is Behruz.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "بهروز برادرِ بهرام است.",
+          "transliteration": "behruz baradar-e bahram ast",
+          "english": "Behruz is Bahram's brother.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "الآن هوا سرد است.",
+          "transliteration": "alan hava sard ast",
+          "english": "It is cold now.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "بهروز دست‌کش در دست دارد.",
+          "transliteration": "behruz dast-kesh dar dast darad",
+          "english": "Behruz has gloves in his hands.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "دست‌کشِ بهروز چه رنگی است؟",
+          "transliteration": "dast-kesh-e behruz che rangi ast",
+          "english": "What colour are Behruz's gloves?",
+          "id": "text_2_sent_6",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "دست‌کشِ بهروز آبی است.",
+          "transliteration": "dast-kesh-e behruz abi ast",
+          "english": "Behruz's gloves are blue.",
+          "id": "text_2_sent_7",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "دست‌کشِ من هم آبی است، ولی دست‌کشِ تو سفید است.",
+          "transliteration": "dast-kesh-e man ham abi ast, vali dast-kesh-e to sefid ast",
+          "english": "My gloves are blue too, but your gloves are white.",
+          "id": "text_2_sent_8",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "جورابِ تو چه رنگی است؟",
+          "transliteration": "jurab-e to che rangi ast",
+          "english": "What colour are your socks?",
+          "id": "text_2_sent_9",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "جورابِ من قهوه‌ای است.",
+          "transliteration": "jurab-e man qahve-i ast",
+          "english": "My socks are brown.",
+          "id": "text_2_sent_10",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "جورابِ من هم قهوه‌ای است، ولی جورابِ بهروز سفید است.",
+          "transliteration": "jurab-e man ham qahve-i ast, vali jurab-e behruz sefid ast",
+          "english": "My socks are brown too, but Behruz's socks are white.",
+          "id": "text_2_sent_11",
+          "audio": null
+        },
+        {
+          "speaker": "دارا",
+          "farsi": "من یک جفت جورابِ سفید دارم، ولی آن را دوست ندارم.",
+          "transliteration": "man yek joft jurab-e sefid daram, vali an ra dust nadaram",
+          "english": "I have a pair of white socks, but I do not like them.",
+          "id": "text_2_sent_12",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "شلوارِ ما سیاه است.",
+          "transliteration": "shalvar-e ma siyah ast",
+          "english": "Our trousers are black.",
+          "id": "text_2_sent_13",
+          "audio": null
+        },
+        {
+          "speaker": "کاوه",
+          "farsi": "شلوارِ بهروز هم سیاه است.",
+          "transliteration": "shalvar-e behruz ham siyah ast",
+          "english": "Behruz's trousers are black too.",
+          "id": "text_2_sent_14",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Describing a body part",
+        "structure_farsi": "[body part]-ِ [person] + [adjective] + است",
+        "example_farsi": "موی دارا سیاه است.",
+        "example_english": "Dara's hair is black."
+      },
+      {
+        "type": "Having two of something",
+        "structure_farsi": "[person] + دو + [body part] + دارد",
+        "example_farsi": "او دو گوش دارد.",
+        "example_english": "He has two ears."
+      },
+      {
+        "type": "Asking about colour",
+        "structure_farsi": "[noun]-ِ [owner] + چه رنگی + است؟",
+        "example_farsi": "جورابِ تو چه رنگی است؟",
+        "example_english": "What colour are your socks?"
+      },
+      {
+        "type": "Also / but",
+        "structure_farsi": "[A] هم [adjective] است، ولی [B] [adjective] است",
+        "example_farsi": "جورابِ من هم قهوه‌ای است، ولی جورابِ بهروز سفید است.",
+        "example_english": "My socks are brown too, but Behruz's socks are white."
+      },
+      {
+        "type": "Asking who someone is",
+        "structure_farsi": "آن [person] + کیست؟",
+        "example_farsi": "آن پسر کیست؟",
+        "example_english": "Who is that boy?"
+      },
+      {
+        "type": "Review: verb agreement",
+        "structure_farsi": "[subject] + [complement] + [هستم / هستی / است / هستیم / هستید / هستند یا دارم / داری / دارد / داریم / دارید / دارند]",
+        "example_farsi": "دارا و کاوه کلاس دارند.",
+        "example_english": "Dara and Kaveh have a class."
+      },
+      {
+        "type": "Review: negation",
+        "structure_farsi": "[subject] + [complement] + [نیستم ... / ندارم ...]",
+        "example_farsi": "من در کوچه نیستم.",
+        "example_english": "I am not in the lane."
+      },
+      {
+        "type": "Review: yes / no question",
+        "structure_farsi": "آیا + [statement]؟",
+        "example_farsi": "آیا آنها در مدرسه هستند؟",
+        "example_english": "Are they at school?"
+      }
+    ],
+    "vocabulary_groups": {
+      "body_parts": [
+        "تصویر",
+        "سر",
+        "مو",
+        "گوش",
+        "صورت",
+        "چشم",
+        "ابرو",
+        "بینی",
+        "لب",
+        "چانه",
+        "دست"
+      ],
+      "clothing": [
+        "دست‌کش",
+        "جوراب",
+        "شلوار"
+      ],
+      "colors": [
+        "سیاه",
+        "سفید",
+        "آبی",
+        "قهوه‌ای"
+      ],
+      "adjectives_new": [
+        "گرد",
+        "ریز",
+        "زیرک",
+        "مهربان"
+      ],
+      "places": [
+        "شهر",
+        "بازار"
+      ],
+      "question_words": [
+        "کیست",
+        "چه رنگی"
+      ],
+      "function_words": [
+        "خیلی",
+        "یک جفت",
+        "هم",
+        "ولی",
+        "را"
+      ],
+      "verbs": [
+        "دوست داشتن"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": null,
+    "phoneme_note": "Lesson 5 is a revision lesson and has no dictation or spelling section. The spelling contrasts taught earlier are ز / ظ and ezafe -e / -ye (lesson 3), and خا / خوا and س / ص (lesson 4).",
+    "sound_groups": []
+  },
+  "named_characters": [
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "son of Mehran and Shahin; Kaveh's friend; black hair, round face; clever and kind"
+    },
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "Dara's sister; tiny eyes, long black hair; clever and kind"
+    },
+    {
+      "name_farsi": "مهران",
+      "name_transliteration": "mehran",
+      "gender": "male",
+      "role": "Dara and Sara's father"
+    },
+    {
+      "name_farsi": "شهین",
+      "name_transliteration": "shahin",
+      "gender": "female",
+      "role": "Dara and Sara's mother"
+    },
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "Dara's friend; speaker in the dialogue about clothes"
+    },
+    {
+      "name_farsi": "بهروز",
+      "name_transliteration": "behruz",
+      "gender": "male",
+      "role": "Bahram's brother; wears blue gloves, white socks and black trousers"
+    },
+    {
+      "name_farsi": "بهرام",
+      "name_transliteration": "bahram",
+      "gender": "male",
+      "role": "Behruz's brother"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "Kaveh's sister"
+    },
+    {
+      "name_farsi": "پرویز",
+      "name_transliteration": "parviz",
+      "gender": "male",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "آقای جوادی",
+      "name_transliteration": "aqa-ye javadi",
+      "gender": "male",
+      "role": "name used in revision exercises; has a big house and a car"
+    },
+    {
+      "name_farsi": "آقای مجیدی",
+      "name_transliteration": "aqa-ye majidi",
+      "gender": "male",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "خانم امینی",
+      "name_transliteration": "khanom-e amini",
+      "gender": "female",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "مژده",
+      "name_transliteration": "mozhde",
+      "gender": "female",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "مژگان",
+      "name_transliteration": "mozhgan",
+      "gender": "female",
+      "role": "name used in revision exercises"
+    },
+    {
+      "name_farsi": "منیژه",
+      "name_transliteration": "manijhe",
+      "gender": "female",
+      "role": "name used in revision exercises; her brother is a doctor"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_501",
+      "question_farsi": "تو دانش‌آموز ___.",
+      "question_english": "You are a student.",
+      "answer_farsi": "هستی",
+      "answer_transliteration": "hasti",
+      "answer_english": "are",
+      "options": [
+        "هستی",
+        "داری",
+        "هستم",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_502",
+      "question_farsi": "دارا کتاب ___.",
+      "question_english": "Dara has a book.",
+      "answer_farsi": "دارد",
+      "answer_transliteration": "darad",
+      "answer_english": "has",
+      "options": [
+        "دارد",
+        "است",
+        "دارند",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_503",
+      "question_farsi": "ما کوچک ___.",
+      "question_english": "We are small.",
+      "answer_farsi": "هستیم",
+      "answer_transliteration": "hastim",
+      "answer_english": "are",
+      "options": [
+        "هستیم",
+        "داریم",
+        "هستید",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_504",
+      "question_farsi": "کاوه و ژاله کلاس ___.",
+      "question_english": "Kaveh and Zhale have a class.",
+      "answer_farsi": "دارند",
+      "answer_transliteration": "darand",
+      "answer_english": "have",
+      "options": [
+        "دارند",
+        "دارد",
+        "هستند",
+        "داریم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_505",
+      "question_farsi": "شما در خانه ___.",
+      "question_english": "You (pl.) are at home.",
+      "answer_farsi": "هستید",
+      "answer_transliteration": "hastid",
+      "answer_english": "are",
+      "options": [
+        "هستید",
+        "دارید",
+        "هستیم",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_506",
+      "question_farsi": "من صندلی ___.",
+      "question_english": "I have a chair.",
+      "answer_farsi": "دارم",
+      "answer_transliteration": "daram",
+      "answer_english": "have",
+      "options": [
+        "دارم",
+        "هستم",
+        "داری",
+        "ندارم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_507",
+      "question_farsi": "بهرام بزرگ ___.",
+      "question_english": "Bahram is big.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "است",
+        "دارد",
+        "هستند",
+        "هستی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_508",
+      "question_farsi": "آقای جوادی ماشین ___.",
+      "question_english": "Mr. Javadi has a car.",
+      "answer_farsi": "دارد",
+      "answer_transliteration": "darad",
+      "answer_english": "has",
+      "options": [
+        "دارد",
+        "است",
+        "دارم",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_509",
+      "question_farsi": "آنها در دبستان ___.",
+      "question_english": "They are not at primary school.",
+      "answer_farsi": "نیستند",
+      "answer_transliteration": "nistand",
+      "answer_english": "are not",
+      "options": [
+        "نیستند",
+        "نیست",
+        "هستند",
+        "نیستیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_510",
+      "question_farsi": "این شهر یک بیمارستان ___.",
+      "question_english": "This city has a hospital.",
+      "answer_farsi": "دارد",
+      "answer_transliteration": "darad",
+      "answer_english": "has",
+      "options": [
+        "دارد",
+        "داریم",
+        "است",
+        "ندارند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_511",
+      "question_farsi": "آن مرد نانوا ___.",
+      "question_english": "That man is a baker.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "است",
+        "هستید",
+        "دارد",
+        "هستم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_512",
+      "question_farsi": "ما در کوچه ___.",
+      "question_english": "We are in the lane.",
+      "answer_farsi": "هستیم",
+      "answer_transliteration": "hastim",
+      "answer_english": "are",
+      "options": [
+        "هستیم",
+        "هستم",
+        "هستند",
+        "داریم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_513",
+      "question_farsi": "اسم مادرِ کاوه پروین ___.",
+      "question_english": "The name of Kaveh's mother is Parvin.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "است",
+        "هستید",
+        "هستند",
+        "دارد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_514",
+      "question_farsi": "دست‌کشِ بهروز ___ است.",
+      "question_english": "Behruz's gloves are blue.",
+      "answer_farsi": "آبی",
+      "answer_transliteration": "abi",
+      "answer_english": "blue",
+      "options": [
+        "آبی",
+        "سفید",
+        "سیاه",
+        "قهوه‌ای"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_515",
+      "question_farsi": "موی دارا ___ است.",
+      "question_english": "Dara's hair is black.",
+      "answer_farsi": "سیاه",
+      "answer_transliteration": "siyah",
+      "answer_english": "black",
+      "options": [
+        "سیاه",
+        "سفید",
+        "آبی",
+        "قهوه‌ای"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_516",
+      "question_farsi": "دارا دو ___ و دو ابرو دارد.",
+      "question_english": "Dara has two eyes and two eyebrows.",
+      "answer_farsi": "چشم",
+      "answer_transliteration": "cheshm",
+      "answer_english": "eyes",
+      "options": [
+        "چشم",
+        "گوش",
+        "لب",
+        "چانه"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_517",
+      "question_farsi": "دست‌کشِ من هم آبی است، ___ دست‌کشِ تو سفید است.",
+      "question_english": "My gloves are blue too, but your gloves are white.",
+      "answer_farsi": "ولی",
+      "answer_transliteration": "vali",
+      "answer_english": "but",
+      "options": [
+        "ولی",
+        "هم",
+        "خیلی",
+        "را"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_518",
+      "question_farsi": "جورابِ تو چه ___ است؟",
+      "question_english": "What colour are your socks?",
+      "answer_farsi": "رنگی",
+      "answer_transliteration": "rangi",
+      "answer_english": "colour",
+      "options": [
+        "رنگی",
+        "کیست",
+        "چیست",
+        "کجاست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_519",
+      "question_farsi": "آن پسر ___؟",
+      "question_english": "Who is that boy?",
+      "answer_farsi": "کیست",
+      "answer_transliteration": "kist",
+      "answer_english": "who is",
+      "options": [
+        "کیست",
+        "چیست",
+        "کجاست",
+        "چند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_520",
+      "question_farsi": "صورتِ دارا ___ است.",
+      "question_english": "Dara's face is round.",
+      "answer_farsi": "گرد",
+      "answer_transliteration": "gerd",
+      "answer_english": "round",
+      "options": [
+        "گرد",
+        "ریز",
+        "سرد",
+        "زیرک"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_501",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does سفید mean?"
+      },
+      "options": [
+        {
+          "english": "white"
+        },
+        {
+          "english": "black"
+        },
+        {
+          "english": "blue"
+        },
+        {
+          "english": "brown"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_502",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which word means 'face'?"
+      },
+      "options": [
+        {
+          "farsi": "صورت"
+        },
+        {
+          "farsi": "چشم"
+        },
+        {
+          "farsi": "ابرو"
+        },
+        {
+          "farsi": "چانه"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_503",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "آن پسر کیست؟",
+        "english": "What does this question mean?"
+      },
+      "options": [
+        {
+          "english": "Who is that boy?"
+        },
+        {
+          "english": "Where is that boy?"
+        },
+        {
+          "english": "What is that boy's name?"
+        },
+        {
+          "english": "How old is that boy?"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_504",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which verb completes: دارا و سارا در مدرسه ___؟"
+      },
+      "options": [
+        {
+          "farsi": "هستند"
+        },
+        {
+          "farsi": "است"
+        },
+        {
+          "farsi": "هستم"
+        },
+        {
+          "farsi": "هستیم"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_505",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "مداد در کیفِ من است.",
+        "english": "Which is the correct negative form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "مداد در کیفِ من نیست."
+        },
+        {
+          "farsi": "مداد در کیفِ من ندارد."
+        },
+        {
+          "farsi": "مداد در کیفِ من نیستند."
+        },
+        {
+          "farsi": "مداد در کیفِ من نیستم."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_506",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "این میز است.",
+        "english": "Which is the correct question form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "آیا این میز است؟"
+        },
+        {
+          "farsi": "این میز کیست؟"
+        },
+        {
+          "farsi": "آیا این میز دارد؟"
+        },
+        {
+          "farsi": "این میز چند است؟"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_507",
+      "difficulty": "easy",
+      "question": {
+        "english": "According to the dialogue, what colour are Behruz's socks?"
+      },
+      "options": [
+        {
+          "english": "white"
+        },
+        {
+          "english": "brown"
+        },
+        {
+          "english": "blue"
+        },
+        {
+          "english": "black"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_508",
+      "difficulty": "easy",
+      "question": {
+        "english": "According to the reading text, what colour is Dara's hair?"
+      },
+      "options": [
+        {
+          "english": "black"
+        },
+        {
+          "english": "brown"
+        },
+        {
+          "english": "white"
+        },
+        {
+          "english": "blue"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_509",
+      "difficulty": "medium",
+      "question": {
+        "english": "Which word does NOT fit: پرویز در ___ است."
+      },
+      "options": [
+        {
+          "farsi": "لیوان"
+        },
+        {
+          "farsi": "بیمارستان"
+        },
+        {
+          "farsi": "مدرسه"
+        },
+        {
+          "farsi": "شهر"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_510",
+      "difficulty": "medium",
+      "question": {
+        "english": "Which subject cannot be used with the verb دارد in a sentence like '___ کتاب دارد'?"
+      },
+      "options": [
+        {
+          "farsi": "کاوه و ژاله"
+        },
+        {
+          "farsi": "سارا"
+        },
+        {
+          "farsi": "این پسر"
+        },
+        {
+          "farsi": "پسرِ پرویز"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_511",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does یک جفت mean?"
+      },
+      "options": [
+        {
+          "english": "a pair"
+        },
+        {
+          "english": "one only"
+        },
+        {
+          "english": "a lot of"
+        },
+        {
+          "english": "very"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_512",
+      "difficulty": "easy",
+      "question": {
+        "english": "According to the text, which adjective describes the shape of Dara's face?"
+      },
+      "options": [
+        {
+          "farsi": "گرد"
+        },
+        {
+          "farsi": "ریز"
+        },
+        {
+          "farsi": "سرد"
+        },
+        {
+          "farsi": "مهربان"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_501",
+      "instruction": "Match the Persian body part to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "سر",
+          "english": "head"
+        },
+        {
+          "farsi": "گوش",
+          "english": "ear"
+        },
+        {
+          "farsi": "چشم",
+          "english": "eye"
+        },
+        {
+          "farsi": "ابرو",
+          "english": "eyebrow"
+        },
+        {
+          "farsi": "بینی",
+          "english": "nose"
+        },
+        {
+          "farsi": "لب",
+          "english": "lip"
+        },
+        {
+          "farsi": "چانه",
+          "english": "chin"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_502",
+      "instruction": "Match the Persian colour to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "سیاه",
+          "english": "black"
+        },
+        {
+          "farsi": "سفید",
+          "english": "white"
+        },
+        {
+          "farsi": "آبی",
+          "english": "blue"
+        },
+        {
+          "farsi": "قهوه‌ای",
+          "english": "brown"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_503",
+      "instruction": "Match the Persian word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "دست‌کش",
+          "english": "glove"
+        },
+        {
+          "farsi": "جوراب",
+          "english": "sock"
+        },
+        {
+          "farsi": "شلوار",
+          "english": "trousers"
+        },
+        {
+          "farsi": "تصویر",
+          "english": "picture"
+        },
+        {
+          "farsi": "شهر",
+          "english": "city"
+        },
+        {
+          "farsi": "بازار",
+          "english": "bazaar"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_504",
+      "instruction": "Match the Persian adjective to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "گرد",
+          "english": "round"
+        },
+        {
+          "farsi": "ریز",
+          "english": "tiny"
+        },
+        {
+          "farsi": "زیرک",
+          "english": "clever"
+        },
+        {
+          "farsi": "مهربان",
+          "english": "kind"
+        },
+        {
+          "farsi": "سرد",
+          "english": "cold"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_505",
+      "instruction": "Match the Persian question word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "کجا",
+          "english": "where"
+        },
+        {
+          "farsi": "چه کاره",
+          "english": "what occupation"
+        },
+        {
+          "farsi": "چیست",
+          "english": "what is"
+        },
+        {
+          "farsi": "کیست",
+          "english": "who is"
+        },
+        {
+          "farsi": "چند",
+          "english": "how many"
+        },
+        {
+          "farsi": "چه رنگی",
+          "english": "what colour"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_501",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "است",
+        "سیاه",
+        "دارا",
+        "موی"
+      ],
+      "correct_sentence_farsi": "موی دارا سیاه است.",
+      "correct_sentence_english": "Dara's hair is black.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_502",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "دارد",
+        "گوش",
+        "او",
+        "دو"
+      ],
+      "correct_sentence_farsi": "او دو گوش دارد.",
+      "correct_sentence_english": "He has two ears.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_503",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "چه",
+        "است",
+        "رنگی",
+        "دست‌کش",
+        "بهروز"
+      ],
+      "correct_sentence_farsi": "دست‌کش بهروز چه رنگی است؟",
+      "correct_sentence_english": "What colour are Behruz's gloves?",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_504",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستند",
+        "زیرک",
+        "و",
+        "مهربان",
+        "دارا",
+        "و",
+        "سارا"
+      ],
+      "correct_sentence_farsi": "دارا و سارا زیرک و مهربان هستند.",
+      "correct_sentence_english": "Dara and Sara are clever and kind.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_505",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "سفید",
+        "جفت",
+        "من",
+        "یک",
+        "دارم",
+        "جوراب"
+      ],
+      "correct_sentence_farsi": "من یک جفت جوراب سفید دارم.",
+      "correct_sentence_english": "I have a pair of white socks.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_506",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هوا",
+        "الآن",
+        "است",
+        "سرد"
+      ],
+      "correct_sentence_farsi": "الآن هوا سرد است.",
+      "correct_sentence_english": "It is cold now.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_507",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "کیست",
+        "آن",
+        "پسر"
+      ],
+      "correct_sentence_farsi": "آن پسر کیست؟",
+      "correct_sentence_english": "Who is that boy?",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_508",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "نیستند",
+        "آنها",
+        "در",
+        "دبستان"
+      ],
+      "correct_sentence_farsi": "آنها در دبستان نیستند.",
+      "correct_sentence_english": "They are not at primary school.",
+      "difficulty": "medium"
+    }
+  ]
+}
