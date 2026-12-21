@@ -92,6 +92,47 @@
   color: var(--color-text-secondary);
 }
 
+/* Verb Stems Table */
+.verb-table-wrap {
+  overflow-x: auto;
+}
+
+.verb-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.verb-table th,
+.verb-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.verb-table th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  background: var(--color-bg);
+}
+
+.verb-table__fa {
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 1.2rem;
+  color: var(--color-text);
+}
+
+.verb-table__tr {
+  font-size: 0.8rem;
+  color: var(--color-text-tertiary);
+  font-style: italic;
+}
+
+.verb-table__en {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
 /* Vocab Groups */
 .vocab-group {
   margin-bottom: 24px;

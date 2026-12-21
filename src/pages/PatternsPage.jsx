@@ -34,7 +34,7 @@ export default function PatternsPage() {
 
   const currentStep = steps[currentIndex];
   const { pattern, example } = currentStep || {};
-  const simpleTable = pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table;
+  const simpleTable = pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table || pattern?.number_table;
   const hasGrammarTip = pattern?.grammar_note || simpleTable || pattern?.conjugation_table;
 
   function handleContinue() {
@@ -196,6 +196,7 @@ export default function PatternsPage() {
                 <table className="modal-table">
                   <thead>
                     <tr>
+                      {pattern.number_table && <th>Number</th>}
                       <th>فارسی</th>
                       <th>English</th>
                     </tr>
@@ -203,6 +204,7 @@ export default function PatternsPage() {
                   <tbody>
                     {simpleTable.map((pr, idx) => (
                       <tr key={idx}>
+                        {pattern.number_table && <td dir="rtl" className="modal-table-fa">{pr.cardinal_farsi}</td>}
                         <td dir="rtl" className="modal-table-fa">{pr.farsi}</td>
                         <td className="modal-table-en">{pr.english}</td>
                       </tr>

@@ -54,6 +54,44 @@ export default function SummaryPage() {
           </div>
         </section>
 
+        {/* Verb Stems Table */}
+        {summary.verb_table?.length > 0 && (
+          <section className="summary-section">
+            <h2 className="summary-section__title">🔤 Verb Stems</h2>
+            <div className="verb-table-wrap">
+              <table className="verb-table">
+                <thead>
+                  <tr>
+                    <th>Infinitive</th>
+                    <th>Present Stem</th>
+                    <th>Past Stem</th>
+                    <th>English</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {summary.verb_table.map((v, i) => (
+                    <tr key={i}>
+                      <td>
+                        <div className="verb-table__fa" dir="rtl">{v.infinitive_farsi}</div>
+                        <div className="verb-table__tr">{v.infinitive_transliteration}</div>
+                      </td>
+                      <td>
+                        <div className="verb-table__fa" dir="rtl">{v.present_stem_farsi}</div>
+                        <div className="verb-table__tr">{v.present_stem_transliteration}</div>
+                      </td>
+                      <td>
+                        <div className="verb-table__fa" dir="rtl">{v.past_stem_farsi}</div>
+                        <div className="verb-table__tr">{v.past_stem_transliteration}</div>
+                      </td>
+                      <td className="verb-table__en">{v.english}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
         {/* Vocabulary Groups */}
         <section className="summary-section">
           <h2 className="summary-section__title">📚 Key Vocabulary</h2>
