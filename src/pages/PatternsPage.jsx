@@ -34,7 +34,8 @@ export default function PatternsPage() {
 
   const currentStep = steps[currentIndex];
   const { pattern, example } = currentStep || {};
-  const hasGrammarTip = pattern?.grammar_note || pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table;
+  const simpleTable = pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table;
+  const hasGrammarTip = pattern?.grammar_note || simpleTable || pattern?.conjugation_table;
 
   function handleContinue() {
     if (currentIndex < steps.length - 1) {
@@ -190,7 +191,7 @@ export default function PatternsPage() {
               <p className="modal-note">{pattern.grammar_note}</p>
             )}
 
-            {(pattern.pronouns_table || pattern.to_be_table || pattern.have_table || pattern.negative_table || pattern.numbers_table) && (
+            {simpleTable && (
               <div className="modal-table-wrap">
                 <table className="modal-table">
                   <thead>
@@ -200,10 +201,33 @@ export default function PatternsPage() {
                     </tr>
                   </thead>
                   <tbody>
-                    {(pattern.pronouns_table || pattern.to_be_table || pattern.have_table || pattern.negative_table || pattern.numbers_table).map((pr, idx) => (
+                    {simpleTable.map((pr, idx) => (
                       <tr key={idx}>
                         <td dir="rtl" className="modal-table-fa">{pr.farsi}</td>
                         <td className="modal-table-en">{pr.english}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+
+            {pattern.conjugation_table && (
+              <div className="modal-table-wrap">
+                <table className="modal-table">
+                  <thead>
+                    <tr>
+                      <th>فارسی</th>
+                      <th>Ending</th>
+                      <th>Pronoun</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {pattern.conjugation_table.map((row, idx) => (
+                      <tr key={idx}>
+                        <td dir="rtl" className="modal-table-fa">{row.pronoun_farsi} {row.verb_farsi}</td>
+                        <td className="modal-table-en">{row.ending}</td>
+                        <td className="modal-table-en">{row.english}</td>
                       </tr>
                     ))}
                   </tbody>

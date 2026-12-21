@@ -48,6 +48,8 @@ export default function ReadingPage() {
     const clean = farsiWord.replace(/[.،؟!]/g, '').trim();
     const allVocab = [
       ...(chapter.vocabulary?.nouns_objects || []),
+      ...(chapter.vocabulary?.nouns_school || []),
+      ...(chapter.vocabulary?.nouns_food || []),
       ...(chapter.vocabulary?.nouns_people || []),
       ...(chapter.vocabulary?.nouns_places || []),
       ...(chapter.vocabulary?.nouns_professions || []),
@@ -56,9 +58,11 @@ export default function ReadingPage() {
       ...(chapter.vocabulary?.clothing || []),
       ...(chapter.vocabulary?.colors || []),
       ...(chapter.vocabulary?.nouns_time || []),
+      ...(chapter.vocabulary?.time_words || []),
       ...(chapter.vocabulary?.nouns_time_nature || []),
       ...(chapter.vocabulary?.numbers || []),
       ...(chapter.vocabulary?.function_words || []),
+      ...(chapter.vocabulary?.expressions || []),
       ...(chapter.vocabulary?.pronouns || []),
       ...(chapter.vocabulary?.verbs || []),
       ...(chapter.vocabulary?.to_be_forms || []),

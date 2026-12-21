@@ -9,6 +9,8 @@ import './VocabularyPage.css';
 
 const categoryLabels = {
   nouns_objects: 'Object',
+  nouns_school: 'School',
+  nouns_food: 'Food & Drink',
   nouns_people: 'Person',
   nouns_places: 'Place',
   nouns_professions: 'Profession',
@@ -17,9 +19,11 @@ const categoryLabels = {
   clothing: 'Clothing',
   colors: 'Colour',
   nouns_time: 'Time',
+  time_words: 'Time',
   nouns_time_nature: 'Time & Nature',
   numbers: 'Number',
   function_words: 'Function Word',
+  expressions: 'Expression',
   pronouns: 'Pronoun',
   verbs: 'Verb',
   to_be_forms: 'To Be (Affirmative)',

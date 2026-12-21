@@ -1,0 +1,1909 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_7",
+  "chapter": 7,
+  "title": "درس هفتم",
+  "title_transliteration": "dars-e haftom",
+  "title_english": "Lesson Seven",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — Negative present: نمی‌نویسد (does not write)",
+      "farsi": "[subject] [object] نمی‌[stem][ending].",
+      "transliteration": "[subject] [object] ne-mi-[stem]-[ending]",
+      "english": "___ does not write ___.",
+      "grammar_note": "Add نـ (ne-) before می (mi-) to make a present-tense verb negative. The personal endings do not change. The verb 'to be' is different: است → نیست, هستند → نیستند.",
+      "conjugation_table": [
+        {
+          "pronoun_farsi": "من",
+          "pronoun_transliteration": "man",
+          "verb_farsi": "نمی‌نویسم",
+          "transliteration": "ne-mi-nevisam",
+          "ending": "-am",
+          "english": "I"
+        },
+        {
+          "pronoun_farsi": "تو",
+          "pronoun_transliteration": "to",
+          "verb_farsi": "نمی‌نویسی",
+          "transliteration": "ne-mi-nevisi",
+          "ending": "-i",
+          "english": "you (informal)"
+        },
+        {
+          "pronoun_farsi": "او",
+          "pronoun_transliteration": "u",
+          "verb_farsi": "نمی‌نویسد",
+          "transliteration": "ne-mi-nevisad",
+          "ending": "-ad",
+          "english": "he/she"
+        },
+        {
+          "pronoun_farsi": "ما",
+          "pronoun_transliteration": "ma",
+          "verb_farsi": "نمی‌نویسیم",
+          "transliteration": "ne-mi-nevisim",
+          "ending": "-im",
+          "english": "we"
+        },
+        {
+          "pronoun_farsi": "شما",
+          "pronoun_transliteration": "shoma",
+          "verb_farsi": "نمی‌نویسید",
+          "transliteration": "ne-mi-nevisid",
+          "ending": "-id",
+          "english": "you (formal/plural)"
+        },
+        {
+          "pronoun_farsi": "آنها",
+          "pronoun_transliteration": "anha",
+          "verb_farsi": "نمی‌نویسند",
+          "transliteration": "ne-mi-nevisand",
+          "ending": "-and",
+          "english": "they"
+        }
+      ],
+      "examples": [
+        {
+          "farsi": "من نامه نمی‌نویسم.",
+          "transliteration": "man name ne-mi-nevisam",
+          "english": "I do not write a letter.",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "او به پارک نمی‌رود.",
+          "transliteration": "u be park ne-mi-ravad",
+          "english": "He or she does not go to the park.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "ما نان نمی‌خریم.",
+          "transliteration": "ma nan ne-mi-kharim",
+          "english": "We do not buy bread.",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آنها از مدرسه نمی‌آیند.",
+          "transliteration": "anha az madrese ne-mi-ayand",
+          "english": "They do not come from school.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "مادر در خانه نیست.",
+          "transliteration": "madar dar khane nist",
+          "english": "Mother is not at home.",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — Yes/no questions with آیا",
+      "farsi": "آیا [statement]؟",
+      "transliteration": "aya [statement]?",
+      "english": "Does / Is ___?",
+      "grammar_note": "آیا (aya) at the start turns a statement into a yes/no question; the word order stays the same. Answer with بله (bale, yes) or خیر (kheyr, no). The subject of the answer changes to match the speaker.",
+      "examples": [
+        {
+          "farsi": "آیا کاوه نامه می‌نویسد؟",
+          "transliteration": "aya kaveh name mi-nevisad",
+          "english": "Is Kaveh writing a letter?",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "بله، او نامه می‌نویسد.",
+          "transliteration": "bale, u name mi-nevisad",
+          "english": "Yes, he is writing a letter.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، او نامه نمی‌نویسد.",
+          "transliteration": "kheyr, u name ne-mi-nevisad",
+          "english": "No, he is not writing a letter.",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آیا تو به پارک می‌روی؟",
+          "transliteration": "aya to be park mi-ravi",
+          "english": "Are you going to the park?",
+          "id": "pattern_2_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "بله، من به پارک می‌روم.",
+          "transliteration": "bale, man be park mi-ravam",
+          "english": "Yes, I am going to the park.",
+          "id": "pattern_2_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آیا شما آقای ناظم را می‌بینید؟",
+          "transliteration": "aya shoma aqa-ye nazem ra mi-binid",
+          "english": "Do you see the supervisor?",
+          "id": "pattern_2_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، ما آقای ناظم را نمی‌بینیم.",
+          "transliteration": "kheyr, ma aqa-ye nazem ra ne-mi-binim",
+          "english": "No, we do not see the supervisor.",
+          "id": "pattern_2_ex_7",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — Plural with ها",
+      "farsi": "[noun] + ها",
+      "transliteration": "[noun]-ha",
+      "english": "___s",
+      "grammar_note": "ها (-ha) makes a noun plural. In these examples a plural subject takes a plural verb (هستند, می‌روند).",
+      "examples": [
+        {
+          "farsi": "کتاب روی میز است.",
+          "transliteration": "ketab roo-ye miz ast",
+          "english": "The book is on the table.",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "کتاب‌ها روی میز هستند.",
+          "transliteration": "ketab-ha roo-ye miz hastand",
+          "english": "The books are on the table.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "پسرها در اتاق هستند.",
+          "transliteration": "pesar-ha dar otaq hastand",
+          "english": "The boys are in the room.",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "درها باز هستند.",
+          "transliteration": "dar-ha baz hastand",
+          "english": "The doors are open.",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "پنجره‌ها بسته هستند.",
+          "transliteration": "panjere-ha baste hastand",
+          "english": "The windows are closed.",
+          "id": "pattern_3_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "استادها به دانشگاه می‌روند.",
+          "transliteration": "ostad-ha be daneshgah mi-ravand",
+          "english": "The professors go to the university.",
+          "id": "pattern_3_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "دخترها شانه دارند.",
+          "transliteration": "dokhtar-ha shane darand",
+          "english": "The girls have combs.",
+          "id": "pattern_3_ex_7",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — این / آن with plural nouns",
+      "farsi": "این / آن [noun]ها [...] هستند.",
+      "transliteration": "in / an [noun]-ha [...] hastand",
+      "english": "These / those ___ are ___.",
+      "grammar_note": "این (in, this) and آن (an, that) do not change in the plural; only the noun takes ها. این کتاب‌ها = these books.",
+      "examples": [
+        {
+          "farsi": "این مداد روی میز است.",
+          "transliteration": "in medad roo-ye miz ast",
+          "english": "This pencil is on the table.",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "این مدادها روی میز هستند.",
+          "transliteration": "in medad-ha roo-ye miz hastand",
+          "english": "These pencils are on the table.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "آن مدادها روی میز هستند.",
+          "transliteration": "an medad-ha roo-ye miz hastand",
+          "english": "Those pencils are on the table.",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "این دخترها از مدرسه می‌آیند.",
+          "transliteration": "in dokhtar-ha az madrese mi-ayand",
+          "english": "These girls are coming from school.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "این پنجره‌ها باز هستند.",
+          "transliteration": "in panjere-ha baz hastand",
+          "english": "These windows are open.",
+          "id": "pattern_4_ex_5",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — Plural object with را",
+      "farsi": "[subject] [noun]ها را [verb].",
+      "transliteration": "[subject] [noun]-ha ra [verb]",
+      "english": "___ verbs the ___s.",
+      "grammar_note": "را comes after the whole plural noun phrase. The verb agrees with the subject, not with the object.",
+      "examples": [
+        {
+          "farsi": "آقای ناظم دانش‌آموزها را می‌بیند.",
+          "transliteration": "aqa-ye nazem danesh-amuz-ha ra mi-binad",
+          "english": "The supervisor sees the pupils.",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من این سیب‌ها را می‌خورم.",
+          "transliteration": "man in sib-ha ra mi-khoram",
+          "english": "I am eating these apples.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "پستچی آن درخت‌ها را می‌بیند.",
+          "transliteration": "postchi an derakht-ha ra mi-binad",
+          "english": "The postman sees those trees.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "vocabulary": {
+    "nouns_objects": [
+      {
+        "farsi": "درخت",
+        "transliteration": "derakht",
+        "english": "tree",
+        "id": "vocab_701",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پنجره",
+        "transliteration": "panjere",
+        "english": "window",
+        "id": "vocab_702",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "در",
+        "transliteration": "dar",
+        "english": "door",
+        "id": "vocab_703",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شانه",
+        "transliteration": "shane",
+        "english": "comb",
+        "id": "vocab_704",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ظرف",
+        "transliteration": "zarf",
+        "english": "dish / utensil",
+        "id": "vocab_705",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "لوازم",
+        "transliteration": "lavazem",
+        "english": "things / household items",
+        "id": "vocab_706",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_places": [
+      {
+        "farsi": "دانشگاه",
+        "transliteration": "daneshgah",
+        "english": "university",
+        "id": "vocab_707",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "اداره",
+        "transliteration": "edare",
+        "english": "office",
+        "id": "vocab_708",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آشپزخانه",
+        "transliteration": "ashpazkhane",
+        "english": "kitchen",
+        "id": "vocab_709",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کارخانه",
+        "transliteration": "karkhane",
+        "english": "factory",
+        "id": "vocab_710",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شهر",
+        "transliteration": "shahr",
+        "english": "city / town",
+        "id": "vocab_711",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_people": [
+      {
+        "farsi": "استاد",
+        "transliteration": "ostad",
+        "english": "professor",
+        "id": "vocab_712",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پرستار",
+        "transliteration": "parastar",
+        "english": "nurse",
+        "id": "vocab_713",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کارگر",
+        "transliteration": "kargar",
+        "english": "worker",
+        "id": "vocab_714",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پستچی",
+        "transliteration": "postchi",
+        "english": "postman",
+        "id": "vocab_715",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کارخانه‌دار",
+        "transliteration": "karkhanedar",
+        "english": "factory owner",
+        "id": "vocab_716",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_general": [
+      {
+        "farsi": "صبح",
+        "transliteration": "sobh",
+        "english": "morning",
+        "id": "vocab_717",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "صبحانه",
+        "transliteration": "sobhane",
+        "english": "breakfast",
+        "id": "vocab_718",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ناهار",
+        "transliteration": "nahar",
+        "english": "lunch",
+        "id": "vocab_719",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ظهر",
+        "transliteration": "zohr",
+        "english": "noon",
+        "id": "vocab_720",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کار",
+        "transliteration": "kar",
+        "english": "work",
+        "id": "vocab_721",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هوا",
+        "transliteration": "hava",
+        "english": "air / weather",
+        "id": "vocab_722",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "حوصله",
+        "transliteration": "hosele",
+        "english": "patience",
+        "id": "vocab_723",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "verbs": [
+      {
+        "farsi": "می‌مانم",
+        "transliteration": "mi-manam",
+        "english": "I stay",
+        "id": "vocab_724",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌شویم",
+        "transliteration": "mi-shuyam",
+        "english": "I wash",
+        "id": "vocab_725",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌کنم",
+        "transliteration": "mi-konam",
+        "english": "I do",
+        "id": "vocab_726",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌پزم",
+        "transliteration": "mi-pazam",
+        "english": "I cook",
+        "id": "vocab_727",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دارم",
+        "transliteration": "daram",
+        "english": "I have",
+        "id": "vocab_728",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "آیا",
+        "transliteration": "aya",
+        "english": "question marker",
+        "id": "vocab_729",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بله",
+        "transliteration": "bale",
+        "english": "yes",
+        "id": "vocab_730",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیر",
+        "transliteration": "kheyr",
+        "english": "no",
+        "id": "vocab_731",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ها",
+        "transliteration": "ha",
+        "english": "plural suffix",
+        "id": "vocab_732",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "زود",
+        "transliteration": "zud",
+        "english": "early",
+        "id": "vocab_733",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سرانجام",
+        "transliteration": "saranjam",
+        "english": "finally",
+        "id": "vocab_734",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هم",
+        "transliteration": "ham",
+        "english": "also / either",
+        "id": "vocab_735",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "باز",
+      "transliteration": "baz",
+      "english": "open",
+      "id": "vocab_736",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "بسته",
+      "transliteration": "baste",
+      "english": "closed",
+      "id": "vocab_737",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "مهربان",
+      "transliteration": "mehraban",
+      "english": "kind",
+      "id": "vocab_738",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "کوچک",
+      "transliteration": "kuchak",
+      "english": "small",
+      "id": "vocab_739",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "قهوه‌ای",
+      "transliteration": "qahve'i",
+      "english": "brown",
+      "id": "vocab_740",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "خوشحال",
+      "transliteration": "khoshhal",
+      "english": "happy",
+      "id": "vocab_741",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "ناراحت",
+      "transliteration": "narahat",
+      "english": "upset / unhappy",
+      "id": "vocab_742",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "خسته",
+      "transliteration": "khaste",
+      "english": "tired",
+      "id": "vocab_743",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "گرسنه",
+      "transliteration": "gorosne",
+      "english": "hungry",
+      "id": "vocab_744",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "آماده",
+      "transliteration": "amade",
+      "english": "ready",
+      "id": "vocab_745",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "تمیز",
+      "transliteration": "tamiz",
+      "english": "clean",
+      "id": "vocab_746",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "مرتب",
+      "transliteration": "morattab",
+      "english": "tidy",
+      "id": "vocab_747",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "با سلیقه",
+      "transliteration": "ba saliqe",
+      "english": "having good taste, neat",
+      "id": "vocab_748",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "با حوصله",
+      "transliteration": "ba hosele",
+      "english": "patient",
+      "id": "vocab_749",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — صبح در خانه پرویز",
+      "title_english": "Reading Text — Morning at Parviz's House",
+      "sentences": [
+        {
+          "farsi": "صبح زود، پرویز به کارخانه می‌رود.",
+          "transliteration": "sobh-e zud, parviz be karkhane mi-ravad",
+          "english": "Early in the morning, Parviz goes to the factory.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "پس از او بچه‌ها به مدرسه می‌روند.",
+          "transliteration": "pas az u bachche-ha be madrese mi-ravand",
+          "english": "After him, the children go to school.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه به دبیرستان می‌رود.",
+          "transliteration": "kaveh be dabirestan mi-ravad",
+          "english": "Kaveh goes to high school.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله به دبستان می‌رود.",
+          "transliteration": "zhale be dabestan mi-ravad",
+          "english": "Zhale goes to primary school.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "پروین در خانه می‌ماند.",
+          "transliteration": "parvin dar khane mi-manad",
+          "english": "Parvin stays at home.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "او خیلی کار دارد.",
+          "transliteration": "u kheyli kar darad",
+          "english": "She has a lot of work.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "او ظرف‌های صبحانه را می‌شوید، اتاق را تمیز می‌کند، لوازم خانه را مرتب می‌کند و سرانجام در آشپزخانه ناهار می‌پزد.",
+          "transliteration": "u zarf-ha-ye sobhane ra mi-shuyad, otaq ra tamiz mi-konad, lavazem-e khane ra morattab mi-konad va saranjam dar ashpazkhane nahar mi-pazad",
+          "english": "She washes the breakfast dishes, cleans the room, tidies the household things and finally cooks lunch in the kitchen.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "پروین یک زن با سلیقه و با حوصله است.",
+          "transliteration": "parvin yek zan-e ba saliqe va ba hosele ast",
+          "english": "Parvin is a neat and patient woman.",
+          "id": "text_1_sent_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_2",
+      "title": "جملات دیکته — ه / ح",
+      "title_english": "Dictation sentences — the two letters for h",
+      "sentences": [
+        {
+          "farsi": "امروز صبح ژاله خوشحال است.",
+          "transliteration": "emruz sobh zhale khoshhal ast",
+          "english": "This morning Zhale is happy.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "او صبحانه می‌خورد و به مدرسه می‌رود.",
+          "transliteration": "u sobhane mi-khorad va be madrese mi-ravad",
+          "english": "She eats breakfast and goes to school.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "امروز ظهر کاوه ناراحت است.",
+          "transliteration": "emruz zohr kaveh narahat ast",
+          "english": "At noon today Kaveh is upset.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "او از مدرسه می‌آید.",
+          "transliteration": "u az madrese mi-ayad",
+          "english": "He comes from school.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او خسته و گرسنه است.",
+          "transliteration": "u khaste va gorosne ast",
+          "english": "He is tired and hungry.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "ولی مادر در خانه نیست و ناهار هم آماده نیست.",
+          "transliteration": "vali madar dar khane nist va nahar ham amade nist",
+          "english": "But Mother is not at home, and lunch is not ready either.",
+          "id": "text_2_sent_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Yes/no question",
+        "structure_farsi": "آیا + [subject] + [object] + [verb]؟",
+        "example_farsi": "آیا کاوه نامه می‌نویسد؟",
+        "example_english": "Is Kaveh writing a letter?"
+      },
+      {
+        "type": "Negative answer",
+        "structure_farsi": "خیر، + [subject] + [object] + نمی‌[verb]",
+        "example_farsi": "خیر، او نامه نمی‌نویسد.",
+        "example_english": "No, he is not writing a letter."
+      },
+      {
+        "type": "Plural noun",
+        "structure_farsi": "[noun] + ها",
+        "example_farsi": "کتاب‌ها",
+        "example_english": "books"
+      },
+      {
+        "type": "Plural with این",
+        "structure_farsi": "این + [noun] + ها",
+        "example_farsi": "این کتاب‌ها",
+        "example_english": "these books"
+      }
+    ],
+    "vocabulary_groups": {
+      "nouns_objects": [
+        "درخت",
+        "پنجره",
+        "در",
+        "شانه",
+        "ظرف",
+        "لوازم"
+      ],
+      "nouns_places": [
+        "دانشگاه",
+        "اداره",
+        "آشپزخانه",
+        "کارخانه",
+        "شهر"
+      ],
+      "nouns_people": [
+        "استاد",
+        "پرستار",
+        "کارگر",
+        "پستچی",
+        "کارخانه‌دار"
+      ],
+      "nouns_general": [
+        "صبح",
+        "صبحانه",
+        "ناهار",
+        "ظهر",
+        "کار",
+        "هوا",
+        "حوصله"
+      ],
+      "verbs": [
+        "می‌مانم",
+        "می‌شویم",
+        "می‌کنم",
+        "می‌پزم",
+        "دارم"
+      ],
+      "function_words": [
+        "آیا",
+        "بله",
+        "خیر",
+        "ها",
+        "زود",
+        "سرانجام",
+        "هم"
+      ],
+      "adjectives": [
+        "باز",
+        "بسته",
+        "مهربان",
+        "کوچک",
+        "قهوه‌ای",
+        "خوشحال",
+        "ناراحت",
+        "خسته",
+        "گرسنه",
+        "آماده",
+        "تمیز",
+        "مرتب",
+        "با سلیقه",
+        "با حوصله"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": "ه / ح",
+    "phoneme_note": "Two different Persian letters, ه and ح, are both pronounced h. The spelling of each word has to be learned.",
+    "sound_groups": [
+      {
+        "sound": "h",
+        "description": "written with ه",
+        "examples": [
+          {
+            "farsi": "ناهار",
+            "transliteration": "nahar",
+            "english": "lunch"
+          },
+          {
+            "farsi": "قهوه‌ای",
+            "transliteration": "qahve'i",
+            "english": "brown"
+          },
+          {
+            "farsi": "شهر",
+            "transliteration": "shahr",
+            "english": "city"
+          },
+          {
+            "farsi": "هوا",
+            "transliteration": "hava",
+            "english": "air / weather"
+          },
+          {
+            "farsi": "ظهر",
+            "transliteration": "zohr",
+            "english": "noon"
+          }
+        ]
+      },
+      {
+        "sound": "h",
+        "description": "written with ح",
+        "examples": [
+          {
+            "farsi": "حوصله",
+            "transliteration": "hosele",
+            "english": "patience"
+          },
+          {
+            "farsi": "صبح",
+            "transliteration": "sobh",
+            "english": "morning"
+          },
+          {
+            "farsi": "صبحانه",
+            "transliteration": "sobhane",
+            "english": "breakfast"
+          },
+          {
+            "farsi": "خوشحال",
+            "transliteration": "khoshhal",
+            "english": "happy"
+          },
+          {
+            "farsi": "ناراحت",
+            "transliteration": "narahat",
+            "english": "upset"
+          }
+        ]
+      }
+    ]
+  },
+  "named_characters": [
+    {
+      "name_farsi": "پرویز",
+      "name_transliteration": "parviz",
+      "gender": "male",
+      "role": "father; works at or goes to the factory"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "mother; stays at home"
+    },
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "high school student"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "primary school student"
+    },
+    {
+      "name_farsi": "بهروز",
+      "name_transliteration": "behruz",
+      "gender": "male",
+      "role": "appears in dialogues"
+    },
+    {
+      "name_farsi": "بهرام",
+      "name_transliteration": "bahram",
+      "gender": "male",
+      "role": "appears in dialogues"
+    },
+    {
+      "name_farsi": "مژگان",
+      "name_transliteration": "mozhgan",
+      "gender": "female",
+      "role": "appears in the substitution drill"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_701",
+      "question_farsi": "آیا شما نان می‌خرید؟ خیر، ما نان ___.",
+      "question_english": "No, we do not buy bread.",
+      "answer_farsi": "نمی‌خریم",
+      "answer_transliteration": "ne-mi-kharim",
+      "answer_english": "do not buy",
+      "options": [
+        "نمی‌خریم",
+        "می‌خریم",
+        "است",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_702",
+      "question_farsi": "ما گوشت ___.",
+      "question_english": "We buy meat.",
+      "answer_farsi": "می‌خریم",
+      "answer_transliteration": "mi-kharim",
+      "answer_english": "buy",
+      "options": [
+        "نمی‌خریم",
+        "می‌خریم",
+        "است",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_703",
+      "question_farsi": "آیا آنها انشا می‌نویسند؟ خیر، آنها انشا ___.",
+      "question_english": "No, they do not write a composition.",
+      "answer_farsi": "نمی‌نویسند",
+      "answer_transliteration": "ne-mi-nevisand",
+      "answer_english": "do not write",
+      "options": [
+        "می‌نویسند",
+        "است",
+        "نمی‌نویسند",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_704",
+      "question_farsi": "آنها دیکته ___.",
+      "question_english": "They write a dictation.",
+      "answer_farsi": "می‌نویسند",
+      "answer_transliteration": "mi-nevisand",
+      "answer_english": "write",
+      "options": [
+        "نمی‌نویسند",
+        "است",
+        "نیست",
+        "می‌نویسند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_705",
+      "question_farsi": "آیا شما از مدرسه می‌آیید؟ خیر، ما از مدرسه ___.",
+      "question_english": "No, we do not come from school.",
+      "answer_farsi": "نمی‌آییم",
+      "answer_transliteration": "ne-mi-ayim",
+      "answer_english": "do not come",
+      "options": [
+        "نمی‌آییم",
+        "می‌آییم",
+        "است",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_706",
+      "question_farsi": "ما از پارک ___.",
+      "question_english": "We come from the park.",
+      "answer_farsi": "می‌آییم",
+      "answer_transliteration": "mi-ayim",
+      "answer_english": "come",
+      "options": [
+        "نمی‌آییم",
+        "می‌آییم",
+        "است",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_707",
+      "question_farsi": "آیا آنها میوه می‌خرند؟ خیر، آنها میوه ___.",
+      "question_english": "No, they do not buy fruit.",
+      "answer_farsi": "نمی‌خرند",
+      "answer_transliteration": "ne-mi-kharand",
+      "answer_english": "do not buy",
+      "options": [
+        "می‌خرند",
+        "است",
+        "نمی‌خرند",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_708",
+      "question_farsi": "آنها سبزی ___.",
+      "question_english": "They buy greens.",
+      "answer_farsi": "می‌خرند",
+      "answer_transliteration": "mi-kharand",
+      "answer_english": "buy",
+      "options": [
+        "نمی‌خرند",
+        "است",
+        "نیست",
+        "می‌خرند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_709",
+      "question_farsi": "آیا کاوه از بیمارستان می‌آید؟ خیر، او از بیمارستان ___.",
+      "question_english": "No, he does not come from the hospital.",
+      "answer_farsi": "نمی‌آید",
+      "answer_transliteration": "ne-mi-ayad",
+      "answer_english": "does not come",
+      "options": [
+        "نمی‌آید",
+        "می‌آید",
+        "است",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_710",
+      "question_farsi": "او از جنگل ___.",
+      "question_english": "He comes from the forest.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "comes",
+      "options": [
+        "نمی‌آید",
+        "می‌آید",
+        "است",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_711",
+      "question_farsi": "آیا مادر به بازار می‌رود؟ خیر، او به بازار ___.",
+      "question_english": "No, she does not go to the bazaar.",
+      "answer_farsi": "نمی‌رود",
+      "answer_transliteration": "ne-mi-ravad",
+      "answer_english": "does not go",
+      "options": [
+        "می‌رود",
+        "است",
+        "نمی‌رود",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_712",
+      "question_farsi": "او به پارک ___.",
+      "question_english": "She goes to the park.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "نمی‌رود",
+        "است",
+        "نیست",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_713",
+      "question_farsi": "آیا تو آب می‌نوشی؟ خیر، من آب ___.",
+      "question_english": "No, I do not drink water.",
+      "answer_farsi": "نمی‌نوشم",
+      "answer_transliteration": "ne-mi-nusham",
+      "answer_english": "do not drink",
+      "options": [
+        "نمی‌نوشم",
+        "می‌نوشم",
+        "است",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_714",
+      "question_farsi": "من چای ___.",
+      "question_english": "I drink tea.",
+      "answer_farsi": "می‌نوشم",
+      "answer_transliteration": "mi-nusham",
+      "answer_english": "drink",
+      "options": [
+        "نمی‌نوشم",
+        "می‌نوشم",
+        "است",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_715",
+      "question_farsi": "آیا او گلابی می‌خورد؟ خیر، او گلابی ___.",
+      "question_english": "No, he or she does not eat a pear.",
+      "answer_farsi": "نمی‌خورد",
+      "answer_transliteration": "ne-mi-khorad",
+      "answer_english": "does not eat",
+      "options": [
+        "می‌خورد",
+        "است",
+        "نمی‌خورد",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_716",
+      "question_farsi": "او سیب ___.",
+      "question_english": "He or she eats an apple.",
+      "answer_farsi": "می‌خورد",
+      "answer_transliteration": "mi-khorad",
+      "answer_english": "eats",
+      "options": [
+        "نمی‌خورد",
+        "است",
+        "نیست",
+        "می‌خورد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_717",
+      "question_farsi": "آیا تو پلیس را می‌بینی؟ خیر، من پلیس را ___.",
+      "question_english": "No, I do not see the police officer.",
+      "answer_farsi": "نمی‌بینم",
+      "answer_transliteration": "ne-mi-binam",
+      "answer_english": "do not see",
+      "options": [
+        "نمی‌بینم",
+        "می‌بینم",
+        "است",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_718",
+      "question_farsi": "من پزشک را ___.",
+      "question_english": "I see the doctor.",
+      "answer_farsi": "می‌بینم",
+      "answer_transliteration": "mi-binam",
+      "answer_english": "see",
+      "options": [
+        "نمی‌بینم",
+        "می‌بینم",
+        "است",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_719",
+      "question_farsi": "آیا شما به خانه می‌روید؟ خیر، ما به خانه ___.",
+      "question_english": "No, we do not go home.",
+      "answer_farsi": "نمی‌رویم",
+      "answer_transliteration": "ne-mi-ravim",
+      "answer_english": "do not go",
+      "options": [
+        "می‌رویم",
+        "است",
+        "نمی‌رویم",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_720",
+      "question_farsi": "ما به پارک ___.",
+      "question_english": "We go to the park.",
+      "answer_farsi": "می‌رویم",
+      "answer_transliteration": "mi-ravim",
+      "answer_english": "go",
+      "options": [
+        "نمی‌رویم",
+        "است",
+        "نیست",
+        "می‌رویم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_721",
+      "question_farsi": "من مقداری میوه می‌خرم. / من مقداری میوه ___.",
+      "question_english": "I do not buy some fruit.",
+      "answer_farsi": "نمی‌خرم",
+      "answer_transliteration": "ne-mi-kharam",
+      "answer_english": "do not buy",
+      "options": [
+        "نمی‌خرم",
+        "می‌خرم",
+        "نمی‌خری",
+        "نیستم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_722",
+      "question_farsi": "دانش‌آموز به مدرسه می‌رود. / دانش‌آموز به مدرسه ___.",
+      "question_english": "The pupil does not go to school.",
+      "answer_farsi": "نمی‌رود",
+      "answer_transliteration": "ne-mi-ravad",
+      "answer_english": "does not go",
+      "options": [
+        "می‌رود",
+        "نمی‌رود",
+        "نمی‌روند",
+        "نیست"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_723",
+      "question_farsi": "پزشک بیمار را نمی‌بیند. / پزشک بیمار را ___.",
+      "question_english": "The doctor sees the patient.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "نمی‌بیند",
+        "می‌بینند",
+        "می‌بیند",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_724",
+      "question_farsi": "آموزگار در کلاس نیست. / آموزگار در کلاس ___.",
+      "question_english": "The teacher is in the classroom.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "نیست",
+        "هستند",
+        "نیستند",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_725",
+      "question_farsi": "ما چای می‌نوشیم. / ما چای ___.",
+      "question_english": "We do not drink tea.",
+      "answer_farsi": "نمی‌نوشیم",
+      "answer_transliteration": "ne-mi-nushim",
+      "answer_english": "do not drink",
+      "options": [
+        "نمی‌نوشیم",
+        "می‌نوشیم",
+        "نمی‌نوشند",
+        "نیستیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_726",
+      "question_farsi": "شما در مدرسه هستید. / شما در مدرسه ___.",
+      "question_english": "You are not at school.",
+      "answer_farsi": "نیستید",
+      "answer_transliteration": "nistid",
+      "answer_english": "are not",
+      "options": [
+        "هستید",
+        "نیستید",
+        "نیست",
+        "نیستیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_727",
+      "question_farsi": "پرویز و کاوه در کارخانه نیستند. / پرویز و کاوه در کارخانه ___.",
+      "question_english": "Parviz and Kaveh are at the factory.",
+      "answer_farsi": "هستند",
+      "answer_transliteration": "hastand",
+      "answer_english": "are",
+      "options": [
+        "نیستند",
+        "است",
+        "هستند",
+        "هستید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_728",
+      "question_farsi": "ما به پارک نمی‌رویم. / ما به پارک ___.",
+      "question_english": "We go to the park.",
+      "answer_farsi": "می‌رویم",
+      "answer_transliteration": "mi-ravim",
+      "answer_english": "go",
+      "options": [
+        "نمی‌رویم",
+        "می‌روند",
+        "هستیم",
+        "می‌رویم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_729",
+      "question_farsi": "آنها سیب می‌خورند. / آنها سیب ___.",
+      "question_english": "They do not eat apples.",
+      "answer_farsi": "نمی‌خورند",
+      "answer_transliteration": "ne-mi-khorand",
+      "answer_english": "do not eat",
+      "options": [
+        "نمی‌خورند",
+        "می‌خورند",
+        "نمی‌خورد",
+        "نیستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_701",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "مرد سیب می‌خرد.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "مردها سیب می‌خرد."
+        },
+        {
+          "farsi": "مرد سیب‌ها می‌خرند."
+        },
+        {
+          "farsi": "مردها سیب می‌خرند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_702",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "لیوان روی میز است.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "لیوان‌ها روی میز هستند."
+        },
+        {
+          "farsi": "لیوان‌ها روی میز است."
+        },
+        {
+          "farsi": "لیوان روی میزها هستند."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_703",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پزشک نامه می‌نویسد.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "پزشک‌ها نامه می‌نویسد."
+        },
+        {
+          "farsi": "پزشک‌ها نامه می‌نویسند."
+        },
+        {
+          "farsi": "پزشک نامه‌ها می‌نویسند."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_704",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دانش‌آموز آموزگار را نمی‌بیند.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "دانش‌آموزها آموزگار را نمی‌بیند."
+        },
+        {
+          "farsi": "دانش‌آموزها آموزگار را می‌بینند."
+        },
+        {
+          "farsi": "دانش‌آموزها آموزگار را نمی‌بینند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_705",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "بیمار در بیمارستان است.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "بیمارها در بیمارستان هستند."
+        },
+        {
+          "farsi": "بیمارها در بیمارستان است."
+        },
+        {
+          "farsi": "بیمار در بیمارستان‌ها هستند."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_706",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "در بسته است.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "درها بسته است."
+        },
+        {
+          "farsi": "درها بسته هستند."
+        },
+        {
+          "farsi": "درها باز هستند."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_707",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پرستار مهربان است.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "پرستارها مهربان است."
+        },
+        {
+          "farsi": "پرستار مهربان‌ها هستند."
+        },
+        {
+          "farsi": "پرستارها مهربان هستند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_708",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "کارگر در خیابان نیست.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "کارگرها در خیابان نیستند."
+        },
+        {
+          "farsi": "کارگرها در خیابان نیست."
+        },
+        {
+          "farsi": "کارگرها در خیابان هستند."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_709",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پستچی از پارک می‌آید.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "پستچی‌ها از پارک می‌آید."
+        },
+        {
+          "farsi": "پستچی‌ها از پارک می‌آیند."
+        },
+        {
+          "farsi": "پستچی از پارک‌ها می‌آیند."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_710",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پسر در جنگل است.",
+        "english": "Which is the correct plural-subject form of this sentence?"
+      },
+      "options": [
+        {
+          "farsi": "پسرها در جنگل است."
+        },
+        {
+          "farsi": "پسر در جنگل‌ها هستند."
+        },
+        {
+          "farsi": "پسرها در جنگل هستند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_711",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does آیا do at the start of a sentence?"
+      },
+      "options": [
+        {
+          "english": "Makes it negative"
+        },
+        {
+          "english": "Turns it into a yes/no question"
+        },
+        {
+          "english": "Makes it plural"
+        },
+        {
+          "english": "Puts it in the past"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_712",
+      "difficulty": "easy",
+      "question": {
+        "english": "What is the plural of درخت?"
+      },
+      "options": [
+        {
+          "farsi": "درخت‌ها"
+        },
+        {
+          "farsi": "درختی"
+        },
+        {
+          "farsi": "این درخت"
+        },
+        {
+          "farsi": "درخت را"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_701",
+      "instruction": "Match each adjective to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "باز",
+          "english": "open"
+        },
+        {
+          "farsi": "بسته",
+          "english": "closed"
+        },
+        {
+          "farsi": "خوشحال",
+          "english": "happy"
+        },
+        {
+          "farsi": "ناراحت",
+          "english": "upset"
+        },
+        {
+          "farsi": "خسته",
+          "english": "tired"
+        },
+        {
+          "farsi": "گرسنه",
+          "english": "hungry"
+        },
+        {
+          "farsi": "تمیز",
+          "english": "clean"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_702",
+      "instruction": "Match each verb to what Parvin does.",
+      "pairs": [
+        {
+          "farsi": "می‌ماند",
+          "english": "stays"
+        },
+        {
+          "farsi": "می‌شوید",
+          "english": "washes"
+        },
+        {
+          "farsi": "می‌پزد",
+          "english": "cooks"
+        },
+        {
+          "farsi": "تمیز می‌کند",
+          "english": "cleans"
+        },
+        {
+          "farsi": "مرتب می‌کند",
+          "english": "tidies"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_701",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "می‌نویسد",
+        "آیا",
+        "نامه",
+        "کاوه"
+      ],
+      "correct_sentence_farsi": "آیا کاوه نامه می‌نویسد؟",
+      "correct_sentence_english": "Is Kaveh writing a letter?",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_702",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "نمی‌خریم",
+        "ما",
+        "نان"
+      ],
+      "correct_sentence_farsi": "ما نان نمی‌خریم.",
+      "correct_sentence_english": "We do not buy bread.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_703",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستند",
+        "میز",
+        "کتاب‌ها",
+        "روی",
+        "این"
+      ],
+      "correct_sentence_farsi": "این کتاب‌ها روی میز هستند.",
+      "correct_sentence_english": "These books are on the table.",
+      "difficulty": "medium"
+    }
+  ]
+}

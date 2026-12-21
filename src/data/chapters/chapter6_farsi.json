@@ -1,0 +1,3143 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_6",
+  "chapter": 6,
+  "title": "درس ششم",
+  "title_transliteration": "dars-e sheshom",
+  "title_english": "Lesson Six",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — Present tense: X می‌نویسد (X writes)",
+      "farsi": "[subject] [object] می‌نویس + [ending].",
+      "transliteration": "[subject] [object] mi-nevis-[ending]",
+      "english": "___ writes / is writing ___.",
+      "grammar_note": "The present tense is می (mi-) + present stem + personal ending: -am, -i, -ad, -im, -id, -and. The verb comes at the end of the sentence and agrees with the subject.",
+      "conjugation_table": [
+        {
+          "pronoun_farsi": "من",
+          "pronoun_transliteration": "man",
+          "verb_farsi": "می‌نویسم",
+          "transliteration": "mi-nevisam",
+          "ending": "-am",
+          "english": "I"
+        },
+        {
+          "pronoun_farsi": "تو",
+          "pronoun_transliteration": "to",
+          "verb_farsi": "می‌نویسی",
+          "transliteration": "mi-nevisi",
+          "ending": "-i",
+          "english": "you (informal)"
+        },
+        {
+          "pronoun_farsi": "او",
+          "pronoun_transliteration": "u",
+          "verb_farsi": "می‌نویسد",
+          "transliteration": "mi-nevisad",
+          "ending": "-ad",
+          "english": "he/she"
+        },
+        {
+          "pronoun_farsi": "ما",
+          "pronoun_transliteration": "ma",
+          "verb_farsi": "می‌نویسیم",
+          "transliteration": "mi-nevisim",
+          "ending": "-im",
+          "english": "we"
+        },
+        {
+          "pronoun_farsi": "شما",
+          "pronoun_transliteration": "shoma",
+          "verb_farsi": "می‌نویسید",
+          "transliteration": "mi-nevisid",
+          "ending": "-id",
+          "english": "you (formal/plural)"
+        },
+        {
+          "pronoun_farsi": "آنها",
+          "pronoun_transliteration": "anha",
+          "verb_farsi": "می‌نویسند",
+          "transliteration": "mi-nevisand",
+          "ending": "-and",
+          "english": "they"
+        }
+      ],
+      "examples": [
+        {
+          "farsi": "من نامه می‌نویسم.",
+          "transliteration": "man name mi-nevisam",
+          "english": "I write a letter.",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "تو املا می‌نویسی.",
+          "transliteration": "to emla mi-nevisi",
+          "english": "You write a dictation.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "او انشا می‌نویسد.",
+          "transliteration": "u ensha mi-nevisad",
+          "english": "He or she writes a composition.",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "ما دیکته می‌نویسیم.",
+          "transliteration": "ma dikte mi-nevisim",
+          "english": "We write a dictation.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما نامه می‌نویسید.",
+          "transliteration": "shoma name mi-nevisid",
+          "english": "You write a letter.",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها انشا می‌نویسند.",
+          "transliteration": "anha ensha mi-nevisand",
+          "english": "They write a composition.",
+          "id": "pattern_1_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — Definite object with را: X را می‌بیند (X sees Y)",
+      "farsi": "[subject] [object] را می‌بین + [ending].",
+      "transliteration": "[subject] [object] ra mi-bin-[ending]",
+      "english": "___ sees ___.",
+      "grammar_note": "را (ra) follows a definite, specific direct object. It is an object marker, not a separate word for 'the'.",
+      "conjugation_table": [
+        {
+          "pronoun_farsi": "من",
+          "pronoun_transliteration": "man",
+          "verb_farsi": "می‌بینم",
+          "transliteration": "mi-binam",
+          "ending": "-am",
+          "english": "I"
+        },
+        {
+          "pronoun_farsi": "تو",
+          "pronoun_transliteration": "to",
+          "verb_farsi": "می‌بینی",
+          "transliteration": "mi-bini",
+          "ending": "-i",
+          "english": "you (informal)"
+        },
+        {
+          "pronoun_farsi": "او",
+          "pronoun_transliteration": "u",
+          "verb_farsi": "می‌بیند",
+          "transliteration": "mi-binad",
+          "ending": "-ad",
+          "english": "he/she"
+        },
+        {
+          "pronoun_farsi": "ما",
+          "pronoun_transliteration": "ma",
+          "verb_farsi": "می‌بینیم",
+          "transliteration": "mi-binim",
+          "ending": "-im",
+          "english": "we"
+        },
+        {
+          "pronoun_farsi": "شما",
+          "pronoun_transliteration": "shoma",
+          "verb_farsi": "می‌بینید",
+          "transliteration": "mi-binid",
+          "ending": "-id",
+          "english": "you (formal/plural)"
+        },
+        {
+          "pronoun_farsi": "آنها",
+          "pronoun_transliteration": "anha",
+          "verb_farsi": "می‌بینند",
+          "transliteration": "mi-binand",
+          "ending": "-and",
+          "english": "they"
+        }
+      ],
+      "examples": [
+        {
+          "farsi": "من کاوه را می‌بینم.",
+          "transliteration": "man kaveh ra mi-binam",
+          "english": "I see Kaveh.",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "تو کلید اتاق را می‌بینی.",
+          "transliteration": "to kelid-e otaq ra mi-bini",
+          "english": "You see the room key.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "او مدرسه را می‌بیند.",
+          "transliteration": "u madrese ra mi-binad",
+          "english": "He or she sees the school.",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "ما آموزگار را می‌بینیم.",
+          "transliteration": "ma amuzegar ra mi-binim",
+          "english": "We see the teacher.",
+          "id": "pattern_2_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما آن مرد را می‌بینید.",
+          "transliteration": "shoma an mard ra mi-binid",
+          "english": "You see that man.",
+          "id": "pattern_2_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها آقای مدیر را می‌بینند.",
+          "transliteration": "anha aqa-ye modir ra mi-binand",
+          "english": "They see the principal.",
+          "id": "pattern_2_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — به + place + می‌رود (X goes to Y)",
+      "farsi": "[subject] به [place] می‌رو + [ending].",
+      "transliteration": "[subject] be [place] mi-rav-[ending]",
+      "english": "___ goes to ___.",
+      "grammar_note": "به (be) = to. Present stem of رفتن (raftan, to go) is رو (rav).",
+      "conjugation_table": [
+        {
+          "pronoun_farsi": "من",
+          "pronoun_transliteration": "man",
+          "verb_farsi": "می‌روم",
+          "transliteration": "mi-ravam",
+          "ending": "-am",
+          "english": "I"
+        },
+        {
+          "pronoun_farsi": "تو",
+          "pronoun_transliteration": "to",
+          "verb_farsi": "می‌روی",
+          "transliteration": "mi-ravi",
+          "ending": "-i",
+          "english": "you (informal)"
+        },
+        {
+          "pronoun_farsi": "او",
+          "pronoun_transliteration": "u",
+          "verb_farsi": "می‌رود",
+          "transliteration": "mi-ravad",
+          "ending": "-ad",
+          "english": "he/she"
+        },
+        {
+          "pronoun_farsi": "ما",
+          "pronoun_transliteration": "ma",
+          "verb_farsi": "می‌رویم",
+          "transliteration": "mi-ravim",
+          "ending": "-im",
+          "english": "we"
+        },
+        {
+          "pronoun_farsi": "شما",
+          "pronoun_transliteration": "shoma",
+          "verb_farsi": "می‌روید",
+          "transliteration": "mi-ravid",
+          "ending": "-id",
+          "english": "you (formal/plural)"
+        },
+        {
+          "pronoun_farsi": "آنها",
+          "pronoun_transliteration": "anha",
+          "verb_farsi": "می‌روند",
+          "transliteration": "mi-ravand",
+          "ending": "-and",
+          "english": "they"
+        }
+      ],
+      "examples": [
+        {
+          "farsi": "من به کتابخانه می‌روم.",
+          "transliteration": "man be ketabkhane mi-ravam",
+          "english": "I go to the library.",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "تو به پارک می‌روی.",
+          "transliteration": "to be park mi-ravi",
+          "english": "You go to the park.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "او به مدرسه می‌رود.",
+          "transliteration": "u be madrese mi-ravad",
+          "english": "He or she goes to school.",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "ما به خانه می‌رویم.",
+          "transliteration": "ma be khane mi-ravim",
+          "english": "We go home.",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما به جنگل می‌روید.",
+          "transliteration": "shoma be jangal mi-ravid",
+          "english": "You go to the forest.",
+          "id": "pattern_3_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها به بیمارستان می‌روند.",
+          "transliteration": "anha be bimarestan mi-ravand",
+          "english": "They go to the hospital.",
+          "id": "pattern_3_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — از + place + می‌آید (X comes from Y)",
+      "farsi": "[subject] از [place] می‌آ + [ending].",
+      "transliteration": "[subject] az [place] mi-a-[ending]",
+      "english": "___ comes from ___.",
+      "grammar_note": "از (az) = from. Present stem of آمدن (amadan, to come) is آ (a). A y sound is inserted before the ending (mi-a-y-am).",
+      "conjugation_table": [
+        {
+          "pronoun_farsi": "من",
+          "pronoun_transliteration": "man",
+          "verb_farsi": "می‌آیم",
+          "transliteration": "mi-ayam",
+          "ending": "-am",
+          "english": "I"
+        },
+        {
+          "pronoun_farsi": "تو",
+          "pronoun_transliteration": "to",
+          "verb_farsi": "می‌آیی",
+          "transliteration": "mi-ayi",
+          "ending": "-i",
+          "english": "you (informal)"
+        },
+        {
+          "pronoun_farsi": "او",
+          "pronoun_transliteration": "u",
+          "verb_farsi": "می‌آید",
+          "transliteration": "mi-ayad",
+          "ending": "-ad",
+          "english": "he/she"
+        },
+        {
+          "pronoun_farsi": "ما",
+          "pronoun_transliteration": "ma",
+          "verb_farsi": "می‌آییم",
+          "transliteration": "mi-ayim",
+          "ending": "-im",
+          "english": "we"
+        },
+        {
+          "pronoun_farsi": "شما",
+          "pronoun_transliteration": "shoma",
+          "verb_farsi": "می‌آیید",
+          "transliteration": "mi-ayid",
+          "ending": "-id",
+          "english": "you (formal/plural)"
+        },
+        {
+          "pronoun_farsi": "آنها",
+          "pronoun_transliteration": "anha",
+          "verb_farsi": "می‌آیند",
+          "transliteration": "mi-ayand",
+          "ending": "-and",
+          "english": "they"
+        }
+      ],
+      "examples": [
+        {
+          "farsi": "من از پارک می‌آیم.",
+          "transliteration": "man az park mi-ayam",
+          "english": "I come from the park.",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "تو از کتابخانه می‌آیی.",
+          "transliteration": "to az ketabkhane mi-ayi",
+          "english": "You come from the library.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "او از جنگل می‌آید.",
+          "transliteration": "u az jangal mi-ayad",
+          "english": "He or she comes from the forest.",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "ما از مدرسه می‌آییم.",
+          "transliteration": "ma az madrese mi-ayim",
+          "english": "We come from school.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما از خانه می‌آیید.",
+          "transliteration": "shoma az khane mi-ayid",
+          "english": "You come from home.",
+          "id": "pattern_4_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها از بازار می‌آیند.",
+          "transliteration": "anha az bazar mi-ayand",
+          "english": "They come from the bazaar.",
+          "id": "pattern_4_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — Daily-action verbs: buy, eat, drink, say",
+      "farsi": "[subject] [object] می‌خرد / می‌خورد / می‌نوشد.",
+      "transliteration": "[subject] [object] mi-kharad / mi-khorad / mi-nushad",
+      "english": "___ buys / eats / drinks ___.",
+      "grammar_note": "The same mi- + stem + ending pattern applies: خر (khar, buy), خور (khor, eat), نوش (nush, drink), گو (gu, say; گوی before a vowel).",
+      "examples": [
+        {
+          "farsi": "او نان و گوشت می‌خرد.",
+          "transliteration": "u nan va gusht mi-kharad",
+          "english": "She buys bread and meat.",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "بچه میوه می‌خورد.",
+          "transliteration": "bachche mive mi-khorad",
+          "english": "The child eats fruit.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "سارا آب می‌نوشد.",
+          "transliteration": "sara ab mi-nushad",
+          "english": "Sara drinks water.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "سارا می‌گوید: «سلام مامان.»",
+          "transliteration": "sara mi-guyad: salam maman",
+          "english": "Sara says, \"Hello, Mum.\"",
+          "id": "pattern_5_ex_4",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "vocabulary": {
+    "nouns_school": [
+      {
+        "farsi": "نامه",
+        "transliteration": "name",
+        "english": "letter",
+        "id": "vocab_601",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "انشا",
+        "transliteration": "ensha",
+        "english": "composition / essay",
+        "id": "vocab_602",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "املا",
+        "transliteration": "emla",
+        "english": "dictation / spelling",
+        "id": "vocab_603",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دیکته",
+        "transliteration": "dikte",
+        "english": "dictation",
+        "id": "vocab_604",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دفتر",
+        "transliteration": "daftar",
+        "english": "notebook",
+        "id": "vocab_605",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from earlier lessons"
+      },
+      {
+        "farsi": "مداد",
+        "transliteration": "medad",
+        "english": "pencil",
+        "id": "vocab_606",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from earlier lessons"
+      },
+      {
+        "farsi": "کلید",
+        "transliteration": "kelid",
+        "english": "key",
+        "id": "vocab_607",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "توپ",
+        "transliteration": "tup",
+        "english": "ball",
+        "id": "vocab_608",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_places": [
+      {
+        "farsi": "بازار",
+        "transliteration": "bazar",
+        "english": "bazaar / market",
+        "id": "vocab_609",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پارک",
+        "transliteration": "park",
+        "english": "park",
+        "id": "vocab_610",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "جنگل",
+        "transliteration": "jangal",
+        "english": "forest",
+        "id": "vocab_611",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیابان",
+        "transliteration": "khiyaban",
+        "english": "street",
+        "id": "vocab_612",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کتابخانه",
+        "transliteration": "ketabkhane",
+        "english": "library",
+        "id": "vocab_613",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بیمارستان",
+        "transliteration": "bimarestan",
+        "english": "hospital",
+        "id": "vocab_614",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کارخانه",
+        "transliteration": "karkhane",
+        "english": "factory",
+        "id": "vocab_615",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مدرسه",
+        "transliteration": "madrese",
+        "english": "school",
+        "id": "vocab_616",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from earlier lessons"
+      },
+      {
+        "farsi": "خانه",
+        "transliteration": "khane",
+        "english": "house / home",
+        "id": "vocab_617",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from earlier lessons"
+      },
+      {
+        "farsi": "تپه",
+        "transliteration": "tappe",
+        "english": "hill",
+        "id": "vocab_618",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دره",
+        "transliteration": "darre",
+        "english": "valley",
+        "id": "vocab_619",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_food": [
+      {
+        "farsi": "نان",
+        "transliteration": "nan",
+        "english": "bread",
+        "id": "vocab_620",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گوشت",
+        "transliteration": "gusht",
+        "english": "meat",
+        "id": "vocab_621",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "میوه",
+        "transliteration": "mive",
+        "english": "fruit",
+        "id": "vocab_622",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سیب",
+        "transliteration": "sib",
+        "english": "apple",
+        "id": "vocab_623",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیار",
+        "transliteration": "khiyar",
+        "english": "cucumber",
+        "id": "vocab_624",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گیلاس",
+        "transliteration": "gilas",
+        "english": "cherry",
+        "id": "vocab_625",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گلابی",
+        "transliteration": "golabi",
+        "english": "pear",
+        "id": "vocab_626",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سبزی",
+        "transliteration": "sabzi",
+        "english": "greens / vegetables / herbs",
+        "id": "vocab_627",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ناهار",
+        "transliteration": "nahar",
+        "english": "lunch",
+        "id": "vocab_628",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آب",
+        "transliteration": "ab",
+        "english": "water",
+        "id": "vocab_629",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چای",
+        "transliteration": "chay",
+        "english": "tea",
+        "id": "vocab_630",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "استکان",
+        "transliteration": "estekan",
+        "english": "small tea glass",
+        "id": "vocab_631",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "لیوان",
+        "transliteration": "livan",
+        "english": "drinking glass",
+        "id": "vocab_632",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مزه",
+        "transliteration": "mazze",
+        "english": "taste / flavour",
+        "id": "vocab_633",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_people": [
+      {
+        "farsi": "بچه",
+        "transliteration": "bachche",
+        "english": "child",
+        "id": "vocab_634",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مامان",
+        "transliteration": "maman",
+        "english": "mum",
+        "id": "vocab_635",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مدیر",
+        "transliteration": "modir",
+        "english": "principal / manager",
+        "id": "vocab_636",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ناظم",
+        "transliteration": "nazem",
+        "english": "school supervisor",
+        "id": "vocab_637",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پلیس",
+        "transliteration": "polis",
+        "english": "police / police officer",
+        "id": "vocab_638",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پزشک",
+        "transliteration": "pezeshk",
+        "english": "doctor",
+        "id": "vocab_639",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بیمار",
+        "transliteration": "bimar",
+        "english": "patient",
+        "id": "vocab_640",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دانشجو",
+        "transliteration": "daneshju",
+        "english": "university student",
+        "id": "vocab_641",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "verbs": [
+      {
+        "farsi": "می‌نویسم",
+        "transliteration": "mi-nevisam",
+        "english": "I write",
+        "id": "vocab_642",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌بینم",
+        "transliteration": "mi-binam",
+        "english": "I see",
+        "id": "vocab_643",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌روم",
+        "transliteration": "mi-ravam",
+        "english": "I go",
+        "id": "vocab_644",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌آیم",
+        "transliteration": "mi-ayam",
+        "english": "I come",
+        "id": "vocab_645",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌خرم",
+        "transliteration": "mi-kharam",
+        "english": "I buy",
+        "id": "vocab_646",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌خورم",
+        "transliteration": "mi-khoram",
+        "english": "I eat",
+        "id": "vocab_647",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌نوشم",
+        "transliteration": "mi-nusham",
+        "english": "I drink",
+        "id": "vocab_648",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌گویم",
+        "transliteration": "mi-guyam",
+        "english": "I say",
+        "id": "vocab_649",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "را",
+        "transliteration": "ra",
+        "english": "definite direct-object marker",
+        "id": "vocab_650",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "به",
+        "transliteration": "be",
+        "english": "to",
+        "id": "vocab_651",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "از",
+        "transliteration": "az",
+        "english": "from",
+        "id": "vocab_652",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "همچنین",
+        "transliteration": "hamchenin",
+        "english": "also",
+        "id": "vocab_653",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مقداری",
+        "transliteration": "meqdari",
+        "english": "some / a quantity of",
+        "id": "vocab_654",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "امروز",
+        "transliteration": "emruz",
+        "english": "today",
+        "id": "vocab_655",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پس از",
+        "transliteration": "pas az",
+        "english": "after",
+        "id": "vocab_656",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ولی",
+        "transliteration": "vali",
+        "english": "but",
+        "id": "vocab_657",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نزدیک",
+        "transliteration": "nazdik",
+        "english": "near",
+        "id": "vocab_658",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "الآن",
+        "transliteration": "al'an",
+        "english": "now",
+        "id": "vocab_659",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیلی",
+        "transliteration": "kheyli",
+        "english": "very / a lot",
+        "id": "vocab_660",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "time_words": [
+      {
+        "farsi": "ظهر",
+        "transliteration": "zohr",
+        "english": "noon",
+        "id": "vocab_661",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "expressions": [
+      {
+        "farsi": "سلام",
+        "transliteration": "salam",
+        "english": "hello",
+        "id": "vocab_662",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خسته نباشید",
+        "transliteration": "khaste nabashid",
+        "english": "greeting to someone who has been working or out (lit. may you not be tired)",
+        "id": "vocab_663",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "خوب",
+      "transliteration": "khub",
+      "english": "good",
+      "id": "vocab_664",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "تلخ",
+      "transliteration": "talkh",
+      "english": "bitter",
+      "id": "vocab_665",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "بلند",
+      "transliteration": "boland",
+      "english": "tall / high / long",
+      "id": "vocab_666",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy",
+      "note": "Review from earlier lessons"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — مادر سارا در بازار",
+      "title_english": "Reading Text — Sara's Mother at the Bazaar",
+      "sentences": [
+        {
+          "farsi": "امروز مادر سارا به بازار می‌رود.",
+          "transliteration": "emruz madar-e sara be bazar mi-ravad",
+          "english": "Today Sara's mother goes to the bazaar.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "او نان و گوشت می‌خرد.",
+          "transliteration": "u nan va gusht mi-kharad",
+          "english": "She buys bread and meat.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "مادر سارا میوه می‌خرد.",
+          "transliteration": "madar-e sara mive mi-kharad",
+          "english": "Sara's mother buys fruit.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "او سیب، خیار، گیلاس و گلابی می‌خرد.",
+          "transliteration": "u sib, khiyar, gilas va golabi mi-kharad",
+          "english": "She buys apples, cucumbers, cherries and pears.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او همچنین مقداری سبزی می‌خرد.",
+          "transliteration": "u hamchenin meqdari sabzi mi-kharad",
+          "english": "She also buys some greens.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "نزدیک ظهر، مادر سارا از بازار می‌آید.",
+          "transliteration": "nazdik-e zohr, madar-e sara az bazar mi-ayad",
+          "english": "Near noon, Sara's mother comes back from the bazaar.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "او در خیابان سارا را می‌بیند.",
+          "transliteration": "u dar khiyaban sara ra mi-binad",
+          "english": "She sees Sara in the street.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "سارا از مدرسه می‌آید.",
+          "transliteration": "sara az madrese mi-ayad",
+          "english": "Sara is coming from school.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "سارا می‌گوید: «سلام مامان، خسته نباشید.»",
+          "transliteration": "sara mi-guyad: salam maman, khaste nabashid",
+          "english": "Sara says, \"Hello Mum, you must be tired.\"",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "الآن ظهر است.",
+          "transliteration": "al'an zohr ast",
+          "english": "It is noon now.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "مادر و سارا در خانه هستند.",
+          "transliteration": "madar va sara dar khane hastand",
+          "english": "Mother and Sara are at home.",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "آنها ناهار می‌خورند.",
+          "transliteration": "anha nahar mi-khorand",
+          "english": "They eat lunch.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "سارا آب می‌نوشد.",
+          "transliteration": "sara ab mi-nushad",
+          "english": "Sara drinks water.",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "پس از ناهار، سارا میوه می‌خورد، ولی مادر چای می‌نوشد.",
+          "transliteration": "pas az nahar, sara mive mi-khorad, vali madar chay mi-nushad",
+          "english": "After lunch Sara eats fruit, but Mother drinks tea.",
+          "id": "text_1_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "مادر می‌گوید: «پس از ناهار یک استکان چای خیلی مزه دارد.»",
+          "transliteration": "madar mi-guyad: pas az nahar yek estekan chay kheyli mazze darad",
+          "english": "Mother says, \"After lunch, a glass of tea tastes very good.\"",
+          "id": "text_1_sent_15",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_2",
+      "title": "جملات دیکته — تشدید",
+      "title_english": "Dictation sentences — Tashdid",
+      "sentences": [
+        {
+          "farsi": "بچه میوه می‌خورد.",
+          "transliteration": "bachche mive mi-khorad",
+          "english": "The child eats fruit.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه بچه پرویز است.",
+          "transliteration": "kaveh bachche-ye parviz ast",
+          "english": "Kaveh is Parviz's child.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "مزه گیلاس خوب است.",
+          "transliteration": "mazze-ye gilas khub ast",
+          "english": "The taste of cherry is good.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "مزه چای تلخ است.",
+          "transliteration": "mazze-ye chay talkh ast",
+          "english": "The taste of tea is bitter.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "این تپه بلند است.",
+          "transliteration": "in tappe boland ast",
+          "english": "This hill is high.",
+          "id": "text_2_sent_5",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Present tense",
+        "structure_farsi": "[subject] + [object] + می + [stem] + [ending]",
+        "example_farsi": "من نامه می‌نویسم.",
+        "example_english": "I write a letter."
+      },
+      {
+        "type": "Definite object with را",
+        "structure_farsi": "[subject] + [object] + را + [verb]",
+        "example_farsi": "من پلیس را می‌بینم.",
+        "example_english": "I see the police officer."
+      },
+      {
+        "type": "Going to a place",
+        "structure_farsi": "[subject] + به + [place] + می‌رود",
+        "example_farsi": "او به بازار می‌رود.",
+        "example_english": "He or she goes to the bazaar."
+      },
+      {
+        "type": "Coming from a place",
+        "structure_farsi": "[subject] + از + [place] + می‌آید",
+        "example_farsi": "او از بازار می‌آید.",
+        "example_english": "He or she comes from the bazaar."
+      }
+    ],
+    "vocabulary_groups": {
+      "nouns_school": [
+        "نامه",
+        "انشا",
+        "املا",
+        "دیکته",
+        "دفتر",
+        "مداد",
+        "کلید",
+        "توپ"
+      ],
+      "nouns_places": [
+        "بازار",
+        "پارک",
+        "جنگل",
+        "خیابان",
+        "کتابخانه",
+        "بیمارستان",
+        "کارخانه",
+        "مدرسه",
+        "خانه",
+        "تپه",
+        "دره"
+      ],
+      "nouns_food": [
+        "نان",
+        "گوشت",
+        "میوه",
+        "سیب",
+        "خیار",
+        "گیلاس",
+        "گلابی",
+        "سبزی",
+        "ناهار",
+        "آب",
+        "چای",
+        "استکان",
+        "لیوان",
+        "مزه"
+      ],
+      "nouns_people": [
+        "بچه",
+        "مامان",
+        "مدیر",
+        "ناظم",
+        "پلیس",
+        "پزشک",
+        "بیمار",
+        "دانشجو"
+      ],
+      "verbs": [
+        "می‌نویسم",
+        "می‌بینم",
+        "می‌روم",
+        "می‌آیم",
+        "می‌خرم",
+        "می‌خورم",
+        "می‌نوشم",
+        "می‌گویم"
+      ],
+      "function_words": [
+        "را",
+        "به",
+        "از",
+        "همچنین",
+        "مقداری",
+        "امروز",
+        "پس از",
+        "ولی",
+        "نزدیک",
+        "الآن",
+        "خیلی"
+      ],
+      "time_words": [
+        "ظهر"
+      ],
+      "expressions": [
+        "سلام",
+        "خسته نباشید"
+      ],
+      "adjectives": [
+        "خوب",
+        "تلخ",
+        "بلند"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": "ّ",
+    "phoneme_note": "Tashdid (ّ) marks a doubled consonant: the letter is written once and pronounced twice.",
+    "sound_groups": [
+      {
+        "sound": "doubled consonant",
+        "description": "consonant held or repeated (tashdid)",
+        "examples": [
+          {
+            "farsi": "مزّه",
+            "transliteration": "mazze",
+            "english": "taste"
+          },
+          {
+            "farsi": "بچّه",
+            "transliteration": "bachche",
+            "english": "child"
+          },
+          {
+            "farsi": "اوّل",
+            "transliteration": "avval",
+            "english": "first"
+          },
+          {
+            "farsi": "تپّه",
+            "transliteration": "tappe",
+            "english": "hill"
+          },
+          {
+            "farsi": "درّه",
+            "transliteration": "darre",
+            "english": "valley"
+          }
+        ]
+      }
+    ]
+  },
+  "named_characters": [
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "schoolgirl in the reading text"
+    },
+    {
+      "name_farsi": "مادر سارا",
+      "name_transliteration": "madar-e sara",
+      "gender": "female",
+      "role": "Sara's mother, who shops at the bazaar"
+    },
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "appears in exercises; Parviz's child"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "appears in exercises"
+    },
+    {
+      "name_farsi": "پرویز",
+      "name_transliteration": "parviz",
+      "gender": "male",
+      "role": "Kaveh's father"
+    },
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "appears in exercises"
+    },
+    {
+      "name_farsi": "بهرام",
+      "name_transliteration": "bahram",
+      "gender": "male",
+      "role": "appears in exercises"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "appears in exercises"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_601",
+      "question_farsi": "کاوه و ژاله نامه ___.",
+      "question_english": "Kaveh and Zhale write a letter.",
+      "answer_farsi": "می‌نویسند",
+      "answer_transliteration": "mi-nevisand",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسند",
+        "می‌نویسم",
+        "می‌نویسد",
+        "می‌نویسیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_602",
+      "question_farsi": "کاوه نامه ___.",
+      "question_english": "Kaveh writes a letter.",
+      "answer_farsi": "می‌نویسد",
+      "answer_transliteration": "mi-nevisad",
+      "answer_english": "writes",
+      "options": [
+        "می‌نویسم",
+        "می‌نویسد",
+        "می‌نویسیم",
+        "می‌نویسند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_603",
+      "question_farsi": "تو نامه ___.",
+      "question_english": "You write a letter.",
+      "answer_farsi": "می‌نویسی",
+      "answer_transliteration": "mi-nevisi",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسید",
+        "می‌نویسند",
+        "می‌نویسی",
+        "می‌نویسد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_604",
+      "question_farsi": "آنها نامه ___.",
+      "question_english": "They write a letter.",
+      "answer_farsi": "می‌نویسند",
+      "answer_transliteration": "mi-nevisand",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسم",
+        "می‌نویسد",
+        "می‌نویسیم",
+        "می‌نویسند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_605",
+      "question_farsi": "ما نامه ___.",
+      "question_english": "We write a letter.",
+      "answer_farsi": "می‌نویسیم",
+      "answer_transliteration": "mi-nevisim",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسیم",
+        "می‌نویسید",
+        "می‌نویسم",
+        "می‌نویسی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_606",
+      "question_farsi": "شما نامه ___.",
+      "question_english": "You (formal/plural) write a letter.",
+      "answer_farsi": "می‌نویسید",
+      "answer_transliteration": "mi-nevisid",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسد",
+        "می‌نویسید",
+        "می‌نویسند",
+        "می‌نویسی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_607",
+      "question_farsi": "آقای مدیر نامه ___.",
+      "question_english": "The principal writes a letter.",
+      "answer_farsi": "می‌نویسد",
+      "answer_transliteration": "mi-nevisad",
+      "answer_english": "writes",
+      "options": [
+        "می‌نویسند",
+        "می‌نویسم",
+        "می‌نویسد",
+        "می‌نویسیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_608",
+      "question_farsi": "دانشجو نامه ___.",
+      "question_english": "The student writes a letter.",
+      "answer_farsi": "می‌نویسد",
+      "answer_transliteration": "mi-nevisad",
+      "answer_english": "writes",
+      "options": [
+        "می‌نویسیم",
+        "می‌نویسند",
+        "می‌نویسم",
+        "می‌نویسد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_609",
+      "question_farsi": "من نامه ___.",
+      "question_english": "I write a letter.",
+      "answer_farsi": "می‌نویسم",
+      "answer_transliteration": "mi-nevisam",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسم",
+        "می‌نویسی",
+        "می‌نویسیم",
+        "می‌نویسید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_610",
+      "question_farsi": "پزشک و بیمار نامه ___.",
+      "question_english": "The doctor and the patient write a letter.",
+      "answer_farsi": "می‌نویسند",
+      "answer_transliteration": "mi-nevisand",
+      "answer_english": "write",
+      "options": [
+        "می‌نویسیم",
+        "می‌نویسند",
+        "می‌نویسم",
+        "می‌نویسد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_611",
+      "question_farsi": "کاوه و ژاله کلید را ___.",
+      "question_english": "Kaveh and Zhale see the key.",
+      "answer_farsi": "می‌بینند",
+      "answer_transliteration": "mi-binand",
+      "answer_english": "see",
+      "options": [
+        "می‌بیند",
+        "می‌بینیم",
+        "می‌بینند",
+        "می‌بینم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_612",
+      "question_farsi": "ژاله کلید را ___.",
+      "question_english": "Zhale sees the key.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "می‌بینیم",
+        "می‌بینند",
+        "می‌بینم",
+        "می‌بیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_613",
+      "question_farsi": "تو کلید را ___.",
+      "question_english": "You see the key.",
+      "answer_farsi": "می‌بینی",
+      "answer_transliteration": "mi-bini",
+      "answer_english": "see",
+      "options": [
+        "می‌بینی",
+        "می‌بیند",
+        "می‌بینید",
+        "می‌بینند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_614",
+      "question_farsi": "آنها کلید را ___.",
+      "question_english": "They see the key.",
+      "answer_farsi": "می‌بینند",
+      "answer_transliteration": "mi-binand",
+      "answer_english": "see",
+      "options": [
+        "می‌بینیم",
+        "می‌بینند",
+        "می‌بینم",
+        "می‌بیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_615",
+      "question_farsi": "ما کلید را ___.",
+      "question_english": "We see the key.",
+      "answer_farsi": "می‌بینیم",
+      "answer_transliteration": "mi-binim",
+      "answer_english": "see",
+      "options": [
+        "می‌بینم",
+        "می‌بینی",
+        "می‌بینیم",
+        "می‌بینید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_616",
+      "question_farsi": "شما کلید را ___.",
+      "question_english": "You (formal/plural) see the key.",
+      "answer_farsi": "می‌بینید",
+      "answer_transliteration": "mi-binid",
+      "answer_english": "see",
+      "options": [
+        "می‌بینند",
+        "می‌بینی",
+        "می‌بیند",
+        "می‌بینید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_617",
+      "question_farsi": "آقای مدیر کلید را ___.",
+      "question_english": "The principal sees the key.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "می‌بیند",
+        "می‌بینیم",
+        "می‌بینند",
+        "می‌بینم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_618",
+      "question_farsi": "مادر کلید را ___.",
+      "question_english": "Mother sees the key.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "می‌بینم",
+        "می‌بیند",
+        "می‌بینیم",
+        "می‌بینند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_619",
+      "question_farsi": "من کلید را ___.",
+      "question_english": "I see the key.",
+      "answer_farsi": "می‌بینم",
+      "answer_transliteration": "mi-binam",
+      "answer_english": "see",
+      "options": [
+        "می‌بینیم",
+        "می‌بینید",
+        "می‌بینم",
+        "می‌بینی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_620",
+      "question_farsi": "پلیس کلید را ___.",
+      "question_english": "The police officer sees the key.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "می‌بینیم",
+        "می‌بینند",
+        "می‌بینم",
+        "می‌بیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_621",
+      "question_farsi": "کاوه و ژاله به خانه ___.",
+      "question_english": "Kaveh and Zhale go home.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "go",
+      "options": [
+        "می‌روند",
+        "می‌روم",
+        "می‌رود",
+        "می‌رویم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_622",
+      "question_farsi": "کاوه به خانه ___.",
+      "question_english": "Kaveh goes home.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌روم",
+        "می‌رود",
+        "می‌رویم",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_623",
+      "question_farsi": "تو به خانه ___.",
+      "question_english": "You go home.",
+      "answer_farsi": "می‌روی",
+      "answer_transliteration": "mi-ravi",
+      "answer_english": "go",
+      "options": [
+        "می‌روید",
+        "می‌روند",
+        "می‌روی",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_624",
+      "question_farsi": "آنها به خانه ___.",
+      "question_english": "They go home.",
+      "answer_farsi": "می‌روند",
+      "answer_transliteration": "mi-ravand",
+      "answer_english": "go",
+      "options": [
+        "می‌روم",
+        "می‌رود",
+        "می‌رویم",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_625",
+      "question_farsi": "ما به خانه ___.",
+      "question_english": "We go home.",
+      "answer_farsi": "می‌رویم",
+      "answer_transliteration": "mi-ravim",
+      "answer_english": "go",
+      "options": [
+        "می‌رویم",
+        "می‌روید",
+        "می‌روم",
+        "می‌روی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_626",
+      "question_farsi": "شما به خانه ___.",
+      "question_english": "You (formal/plural) go home.",
+      "answer_farsi": "می‌روید",
+      "answer_transliteration": "mi-ravid",
+      "answer_english": "go",
+      "options": [
+        "می‌رود",
+        "می‌روید",
+        "می‌روند",
+        "می‌روی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_627",
+      "question_farsi": "آقای مدیر به خانه ___.",
+      "question_english": "The principal goes home.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌روند",
+        "می‌روم",
+        "می‌رود",
+        "می‌رویم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_628",
+      "question_farsi": "دانشجو به خانه ___.",
+      "question_english": "The student goes home.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌رویم",
+        "می‌روند",
+        "می‌روم",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_629",
+      "question_farsi": "من به خانه ___.",
+      "question_english": "I go home.",
+      "answer_farsi": "می‌روم",
+      "answer_transliteration": "mi-ravam",
+      "answer_english": "go",
+      "options": [
+        "می‌روم",
+        "می‌روی",
+        "می‌رویم",
+        "می‌روید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_630",
+      "question_farsi": "آن زن به خانه ___.",
+      "question_english": "That woman goes home.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌روم",
+        "می‌رود",
+        "می‌رویم",
+        "می‌روند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_631",
+      "question_farsi": "کاوه و ژاله از مدرسه ___.",
+      "question_english": "Kaveh and Zhale come from school.",
+      "answer_farsi": "می‌آیند",
+      "answer_transliteration": "mi-ayand",
+      "answer_english": "come",
+      "options": [
+        "می‌آید",
+        "می‌آییم",
+        "می‌آیند",
+        "می‌آیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_632",
+      "question_farsi": "کاوه از مدرسه ___.",
+      "question_english": "Kaveh comes from school.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "comes",
+      "options": [
+        "می‌آییم",
+        "می‌آیند",
+        "می‌آیم",
+        "می‌آید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_633",
+      "question_farsi": "تو از مدرسه ___.",
+      "question_english": "You come from school.",
+      "answer_farsi": "می‌آیی",
+      "answer_transliteration": "mi-ayi",
+      "answer_english": "come",
+      "options": [
+        "می‌آیی",
+        "می‌آید",
+        "می‌آیید",
+        "می‌آیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_634",
+      "question_farsi": "آنها از مدرسه ___.",
+      "question_english": "They come from school.",
+      "answer_farsi": "می‌آیند",
+      "answer_transliteration": "mi-ayand",
+      "answer_english": "come",
+      "options": [
+        "می‌آییم",
+        "می‌آیند",
+        "می‌آیم",
+        "می‌آید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_635",
+      "question_farsi": "ما از مدرسه ___.",
+      "question_english": "We come from school.",
+      "answer_farsi": "می‌آییم",
+      "answer_transliteration": "mi-ayim",
+      "answer_english": "come",
+      "options": [
+        "می‌آیم",
+        "می‌آیی",
+        "می‌آییم",
+        "می‌آیید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_636",
+      "question_farsi": "شما از مدرسه ___.",
+      "question_english": "You (formal/plural) come from school.",
+      "answer_farsi": "می‌آیید",
+      "answer_transliteration": "mi-ayid",
+      "answer_english": "come",
+      "options": [
+        "می‌آیند",
+        "می‌آیی",
+        "می‌آید",
+        "می‌آیید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_637",
+      "question_farsi": "آقای مدیر از مدرسه ___.",
+      "question_english": "The principal comes from school.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "comes",
+      "options": [
+        "می‌آید",
+        "می‌آییم",
+        "می‌آیند",
+        "می‌آیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_638",
+      "question_farsi": "دانش‌آموز از مدرسه ___.",
+      "question_english": "The pupil comes from school.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "comes",
+      "options": [
+        "می‌آیم",
+        "می‌آید",
+        "می‌آییم",
+        "می‌آیند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_639",
+      "question_farsi": "من از مدرسه ___.",
+      "question_english": "I come from school.",
+      "answer_farsi": "می‌آیم",
+      "answer_transliteration": "mi-ayam",
+      "answer_english": "come",
+      "options": [
+        "می‌آییم",
+        "می‌آیید",
+        "می‌آیم",
+        "می‌آیی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_640",
+      "question_farsi": "آن پسر از مدرسه ___.",
+      "question_english": "That boy comes from school.",
+      "answer_farsi": "می‌آید",
+      "answer_transliteration": "mi-ayad",
+      "answer_english": "comes",
+      "options": [
+        "می‌آییم",
+        "می‌آیند",
+        "می‌آیم",
+        "می‌آید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_641",
+      "question_farsi": "آقای ناظم یک نامه ___.",
+      "question_english": "The supervisor writes a letter.",
+      "answer_farsi": "می‌نویسد",
+      "answer_transliteration": "mi-nevisad",
+      "answer_english": "writes",
+      "options": [
+        "می‌رود",
+        "می‌نویسد",
+        "می‌نوشد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_642",
+      "question_farsi": "تو یک توپ ___.",
+      "question_english": "You buy a ball.",
+      "answer_farsi": "می‌خری",
+      "answer_transliteration": "mi-khari",
+      "answer_english": "buy",
+      "options": [
+        "می‌خری",
+        "می‌خوری",
+        "می‌آیی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_643",
+      "question_farsi": "این زن به بازار ___.",
+      "question_english": "This woman goes to the bazaar.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌نوشد",
+        "می‌آید",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_644",
+      "question_farsi": "آنها آب ___.",
+      "question_english": "They drink water.",
+      "answer_farsi": "می‌نوشند",
+      "answer_transliteration": "mi-nushand",
+      "answer_english": "drink",
+      "options": [
+        "می‌نوشند",
+        "می‌روند",
+        "می‌گویند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_645",
+      "question_farsi": "دارا بهرام را ___.",
+      "question_english": "Dara sees Bahram.",
+      "answer_farsi": "می‌بیند",
+      "answer_transliteration": "mi-binad",
+      "answer_english": "sees",
+      "options": [
+        "می‌رود",
+        "می‌بیند",
+        "می‌خورد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_646",
+      "question_farsi": "شما از پارک ___.",
+      "question_english": "You come from the park.",
+      "answer_farsi": "می‌آیید",
+      "answer_transliteration": "mi-ayid",
+      "answer_english": "come",
+      "options": [
+        "می‌آیید",
+        "می‌خورید",
+        "می‌بینید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_647",
+      "question_farsi": "دانش‌آموز به مدرسه ___.",
+      "question_english": "The pupil goes to school.",
+      "answer_farsi": "می‌رود",
+      "answer_transliteration": "mi-ravad",
+      "answer_english": "goes",
+      "options": [
+        "می‌گوید",
+        "می‌نوشد",
+        "می‌رود"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_648",
+      "question_farsi": "مادر یک استکان چای ___.",
+      "question_english": "Mother drinks a glass of tea.",
+      "answer_farsi": "می‌نوشد",
+      "answer_transliteration": "mi-nushad",
+      "answer_english": "drinks",
+      "options": [
+        "می‌نویسد",
+        "می‌نوشد",
+        "می‌گوید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_649",
+      "question_farsi": "من میوه ___.",
+      "question_english": "I eat fruit.",
+      "answer_farsi": "می‌خورم",
+      "answer_transliteration": "mi-khoram",
+      "answer_english": "eat",
+      "options": [
+        "می‌خورم",
+        "می‌روم",
+        "می‌آیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_650",
+      "question_farsi": "ما شما را ___.",
+      "question_english": "We see you.",
+      "answer_farsi": "می‌بینیم",
+      "answer_transliteration": "mi-binim",
+      "answer_english": "see",
+      "options": [
+        "می‌نویسیم",
+        "می‌گوییم",
+        "می‌بینیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_601",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "شما انشا می‌نویسند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسند"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسید"
+        },
+        {
+          "farsi": "می‌نویسی"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_602",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دانش‌آموز انشا می‌نویسم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسی"
+        },
+        {
+          "farsi": "می‌نویسیم"
+        },
+        {
+          "farsi": "می‌نویسد"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_603",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها انشا می‌نویسی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسند"
+        },
+        {
+          "farsi": "می‌نویسی"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسد"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_604",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "تو انشا می‌نویسید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسید"
+        },
+        {
+          "farsi": "می‌نویسی"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسد"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_605",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دارا و سارا انشا می‌نویسیم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسیم"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسند"
+        },
+        {
+          "farsi": "می‌نویسی"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_606",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "ما انشا می‌نویسید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسید"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسی"
+        },
+        {
+          "farsi": "می‌نویسیم"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_607",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "من انشا می‌نویسی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسی"
+        },
+        {
+          "farsi": "می‌نویسد"
+        },
+        {
+          "farsi": "می‌نویسیم"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_608",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پرویز انشا می‌نویسند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌نویسند"
+        },
+        {
+          "farsi": "می‌نویسد"
+        },
+        {
+          "farsi": "می‌نویسم"
+        },
+        {
+          "farsi": "می‌نویسی"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_609",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "شما دفتر را می‌بینند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینند"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینید"
+        },
+        {
+          "farsi": "می‌بینی"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_610",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دانش‌آموز دفتر را می‌بینم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بینیم"
+        },
+        {
+          "farsi": "می‌بیند"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_611",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها دفتر را می‌بینی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینند"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بیند"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_612",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "تو دفتر را می‌بینید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینید"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بیند"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_613",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "سارا دفتر را می‌بینم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بیند"
+        },
+        {
+          "farsi": "می‌بینیم"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_614",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "ما دفتر را می‌بینید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینید"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بینیم"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_615",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "من دفتر را می‌بینی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بیند"
+        },
+        {
+          "farsi": "می‌بینیم"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_616",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "او دفتر را می‌بینند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بینند"
+        },
+        {
+          "farsi": "می‌بیند"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_617",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "تو دفتر را می‌بیند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌بیند"
+        },
+        {
+          "farsi": "می‌بینم"
+        },
+        {
+          "farsi": "می‌بینی"
+        },
+        {
+          "farsi": "می‌بینیم"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_618",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "شما به جنگل می‌روند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روند"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌روید"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_619",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آن مرد به جنگل می‌روم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌رود"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌رویم"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_620",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها به جنگل می‌روی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌روند"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌رود"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_621",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "تو به جنگل می‌روید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روید"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌رود"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_622",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دارا و سارا به جنگل می‌رویم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌رویم"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌روند"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_623",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "ما به جنگل می‌روید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌رویم"
+        },
+        {
+          "farsi": "می‌روید"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌روی"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_624",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "من به جنگل می‌روی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روی"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌رود"
+        },
+        {
+          "farsi": "می‌رویم"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_625",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "پرویز به جنگل می‌روند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روند"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌رود"
+        },
+        {
+          "farsi": "می‌روی"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_626",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "شما از پارک می‌آیند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آیند"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آیید"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_627",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دانش‌آموز از پارک می‌آیم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آید"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آییم"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_628",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها از پارک می‌آیی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آیند"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آید"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_629",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "تو از پارک می‌آیید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آیید"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آید"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_630",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "دارا و سارا از پارک می‌آییم.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آییم"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آیند"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_631",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "ما از پارک می‌آیید.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آییم"
+        },
+        {
+          "farsi": "می‌آیید"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آیی"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_632",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "من از پارک می‌آیی.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌آیی"
+        },
+        {
+          "farsi": "می‌آیم"
+        },
+        {
+          "farsi": "می‌آید"
+        },
+        {
+          "farsi": "می‌آییم"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_633",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "او از پارک می‌روند.",
+        "english": "Choose the correct verb for this sentence."
+      },
+      "options": [
+        {
+          "farsi": "می‌روند"
+        },
+        {
+          "farsi": "می‌روم"
+        },
+        {
+          "farsi": "می‌رود"
+        },
+        {
+          "farsi": "می‌روی"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_601",
+      "instruction": "Match the Persian verb to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "می‌نویسم",
+          "english": "I write"
+        },
+        {
+          "farsi": "می‌بینم",
+          "english": "I see"
+        },
+        {
+          "farsi": "می‌روم",
+          "english": "I go"
+        },
+        {
+          "farsi": "می‌آیم",
+          "english": "I come"
+        },
+        {
+          "farsi": "می‌خرم",
+          "english": "I buy"
+        },
+        {
+          "farsi": "می‌خورم",
+          "english": "I eat"
+        },
+        {
+          "farsi": "می‌نوشم",
+          "english": "I drink"
+        },
+        {
+          "farsi": "می‌گویم",
+          "english": "I say"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_602",
+      "instruction": "Match the food word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "نان",
+          "english": "bread"
+        },
+        {
+          "farsi": "گوشت",
+          "english": "meat"
+        },
+        {
+          "farsi": "سیب",
+          "english": "apple"
+        },
+        {
+          "farsi": "خیار",
+          "english": "cucumber"
+        },
+        {
+          "farsi": "گیلاس",
+          "english": "cherry"
+        },
+        {
+          "farsi": "گلابی",
+          "english": "pear"
+        },
+        {
+          "farsi": "سبزی",
+          "english": "greens"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_601",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "می‌نویسم",
+        "نامه",
+        "من"
+      ],
+      "correct_sentence_farsi": "من نامه می‌نویسم.",
+      "correct_sentence_english": "I write a letter.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_602",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "را",
+        "می‌بیند",
+        "او",
+        "مدرسه"
+      ],
+      "correct_sentence_farsi": "او مدرسه را می‌بیند.",
+      "correct_sentence_english": "He or she sees the school.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_603",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "می‌رویم",
+        "بازار",
+        "ما",
+        "به"
+      ],
+      "correct_sentence_farsi": "ما به بازار می‌رویم.",
+      "correct_sentence_english": "We go to the bazaar.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_604",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "مدرسه",
+        "می‌آیند",
+        "آنها",
+        "از"
+      ],
+      "correct_sentence_farsi": "آنها از مدرسه می‌آیند.",
+      "correct_sentence_english": "They come from school.",
+      "difficulty": "medium"
+    }
+  ]
+}
