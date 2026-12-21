@@ -48,6 +48,7 @@ export default function ReadingPage() {
     const clean = farsiWord.replace(/[.،؟!]/g, '').trim();
     const allVocab = [
       ...(chapter.vocabulary?.nouns_objects || []),
+      ...(chapter.vocabulary?.nouns_general || []),
       ...(chapter.vocabulary?.nouns_school || []),
       ...(chapter.vocabulary?.nouns_food || []),
       ...(chapter.vocabulary?.nouns_people || []),

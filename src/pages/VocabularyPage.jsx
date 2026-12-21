@@ -9,6 +9,7 @@ import './VocabularyPage.css';
 
 const categoryLabels = {
   nouns_objects: 'Object',
+  nouns_general: 'General',
   nouns_school: 'School',
   nouns_food: 'Food & Drink',
   nouns_people: 'Person',

@@ -1,0 +1,2214 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_8",
+  "chapter": 8,
+  "title": "درس هشتم",
+  "title_transliteration": "dars-e hashtom",
+  "title_english": "Lesson Eight",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — Ordinal numbers",
+      "farsi": "[noun]-ِ [ordinal]",
+      "transliteration": "[noun]-e [ordinal]",
+      "english": "the ___th ___",
+      "grammar_note": "Most ordinals are the number + -om, and follow the noun with ezafe: درس چهارم (dars-e chaharom). اول (first) is irregular; دو → دوم and سه → سوم take a doubled v.",
+      "examples": [
+        {
+          "farsi": "درس اول",
+          "transliteration": "dars-e avval",
+          "english": "the first lesson",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "درس دوم",
+          "transliteration": "dars-e dovvom",
+          "english": "the second lesson",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "درس سوم",
+          "transliteration": "dars-e sevvom",
+          "english": "the third lesson",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "درس چهارم",
+          "transliteration": "dars-e chaharom",
+          "english": "the fourth lesson",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "درس دهم",
+          "transliteration": "dars-e dahom",
+          "english": "the tenth lesson",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy",
+      "number_table": [
+        {
+          "cardinal_farsi": "یک",
+          "farsi": "اول",
+          "transliteration": "avval",
+          "english": "first"
+        },
+        {
+          "cardinal_farsi": "دو",
+          "farsi": "دوم",
+          "transliteration": "dovvom",
+          "english": "second"
+        },
+        {
+          "cardinal_farsi": "سه",
+          "farsi": "سوم",
+          "transliteration": "sevvom",
+          "english": "third"
+        },
+        {
+          "cardinal_farsi": "چهار",
+          "farsi": "چهارم",
+          "transliteration": "chaharom",
+          "english": "fourth"
+        },
+        {
+          "cardinal_farsi": "پنج",
+          "farsi": "پنجم",
+          "transliteration": "panjom",
+          "english": "fifth"
+        },
+        {
+          "cardinal_farsi": "شش",
+          "farsi": "ششم",
+          "transliteration": "sheshom",
+          "english": "sixth"
+        },
+        {
+          "cardinal_farsi": "هفت",
+          "farsi": "هفتم",
+          "transliteration": "haftom",
+          "english": "seventh"
+        },
+        {
+          "cardinal_farsi": "هشت",
+          "farsi": "هشتم",
+          "transliteration": "hashtom",
+          "english": "eighth"
+        },
+        {
+          "cardinal_farsi": "نه",
+          "farsi": "نهم",
+          "transliteration": "nohom",
+          "english": "ninth"
+        },
+        {
+          "cardinal_farsi": "ده",
+          "farsi": "دهم",
+          "transliteration": "dahom",
+          "english": "tenth"
+        }
+      ]
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — Asking 'which number?' with چندم",
+      "farsi": "[subject] [noun]-ِ چندم ...؟",
+      "transliteration": "[subject] [noun]-e chandom ...?",
+      "english": "Which ___ (by number) ...?",
+      "grammar_note": "چندم (chandom) asks for an ordinal answer. It takes the same place as the ordinal in the reply.",
+      "examples": [
+        {
+          "farsi": "سارا کلاس چندم است؟",
+          "transliteration": "sara kelas-e chandom ast",
+          "english": "Which grade is Sara in?",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "سارا کلاس دوم است.",
+          "transliteration": "sara kelas-e dovvom ast",
+          "english": "Sara is in the second grade.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه نفر چندم است؟",
+          "transliteration": "kaveh nafar-e chandom ast",
+          "english": "What place is Kaveh in the line?",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه نفر سوم است.",
+          "transliteration": "kaveh nafar-e sevvom ast",
+          "english": "Kaveh is the third person.",
+          "id": "pattern_2_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "دارا درس چندم را می‌خواند؟",
+          "transliteration": "dara dars-e chandom ra mi-khanad",
+          "english": "Which lesson is Dara reading?",
+          "id": "pattern_2_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "دارا درس هفتم را می‌خواند.",
+          "transliteration": "dara dars-e haftom ra mi-khanad",
+          "english": "Dara is reading lesson seven.",
+          "id": "pattern_2_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — Describing colour and size, with a negative answer",
+      "farsi": "آیا X [adjective] است؟ خیر، X [adjective] نیست.",
+      "transliteration": "aya X [adjective] ast? kheyr, X [adjective] nist",
+      "english": "Is X ___? No, X is not ___.",
+      "grammar_note": "نیست (nist) is the negative of است. The correct description usually follows the negative answer.",
+      "examples": [
+        {
+          "farsi": "پیراهن سوم سبز است.",
+          "transliteration": "pirahan-e sevvom sabz ast",
+          "english": "The third shirt is green.",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آیا پیراهن اول بزرگ است؟",
+          "transliteration": "aya pirahan-e avval bozorg ast",
+          "english": "Is the first shirt big?",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، پیراهن اول بزرگ نیست.",
+          "transliteration": "kheyr, pirahan-e avval bozorg nist",
+          "english": "No, the first shirt is not big.",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "پیراهن اول کوچک است.",
+          "transliteration": "pirahan-e avval kuchak ast",
+          "english": "The first shirt is small.",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — اینها / آنها هستند (These are / Those are)",
+      "farsi": "این [noun] است. → اینها [noun] هستند.",
+      "transliteration": "in [noun] ast → inha [noun] hastand",
+      "english": "This is a ___. → These are ___s.",
+      "grammar_note": "When اینها (these) or آنها (those / they) stands alone as the subject, the noun after it stays singular: اینها کتاب هستند. When این / آن is directly before the noun, the noun takes ها: این کتاب‌ها.",
+      "examples": [
+        {
+          "farsi": "این کتاب است.",
+          "transliteration": "in ketab ast",
+          "english": "This is a book.",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "اینها کتاب هستند.",
+          "transliteration": "inha ketab hastand",
+          "english": "These are books.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "آن مداد است.",
+          "transliteration": "an medad ast",
+          "english": "That is a pencil.",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آنها مداد هستند.",
+          "transliteration": "anha medad hastand",
+          "english": "Those are pencils.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "اینها توپ هستند.",
+          "transliteration": "inha tup hastand",
+          "english": "These are balls.",
+          "id": "pattern_4_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "اینها دختر هستند.",
+          "transliteration": "inha dokhtar hastand",
+          "english": "These are girls.",
+          "id": "pattern_4_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — Belonging with مالِ",
+      "farsi": "[noun] مالِ [owner] است.",
+      "transliteration": "[noun] mal-e [owner] ast",
+      "english": "___ belongs to ___.",
+      "grammar_note": "مالِ (mal-e) means 'belonging to'. It is also used for who wrote a poem.",
+      "examples": [
+        {
+          "farsi": "این عروسک مال ژاله است.",
+          "transliteration": "in arusak mal-e zhale ast",
+          "english": "This doll is Zhale's.",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "شعر اول مال سعدی است.",
+          "transliteration": "she'r-e avval mal-e sa'di ast",
+          "english": "The first poem is by Saadi.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "شعر دوم مال حافظ است.",
+          "transliteration": "she'r-e dovvom mal-e hafez ast",
+          "english": "The second poem is by Hafez.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_6",
+      "label": "Pattern 6 — دوست دارد (likes / loves)",
+      "farsi": "[subject] [object] را دوست دار + [ending].",
+      "transliteration": "[subject] [object] ra dust dar-[ending]",
+      "english": "___ likes ___.",
+      "grammar_note": "دوست داشتن (dust dashtan) means to like or love. داشتن does not take می in the present tense: دوست دارم, دوست دارد.",
+      "examples": [
+        {
+          "farsi": "کاوه درس فارسی را خیلی دوست دارد.",
+          "transliteration": "kaveh dars-e farsi ra kheyli dust darad",
+          "english": "Kaveh likes the Persian lesson very much.",
+          "id": "pattern_6_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله حیوان‌ها را دوست دارد.",
+          "transliteration": "zhale heyvan-ha ra dust darad",
+          "english": "Zhale likes animals.",
+          "id": "pattern_6_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "مردم ایران دیوان حافظ را دوست دارند.",
+          "transliteration": "mardom-e iran divan-e hafez ra dust darand",
+          "english": "The people of Iran love the Divan of Hafez.",
+          "id": "pattern_6_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "vocabulary": {
+    "ordinals": [
+      {
+        "farsi": "اول",
+        "transliteration": "avval",
+        "english": "first",
+        "id": "vocab_801",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دوم",
+        "transliteration": "dovvom",
+        "english": "second",
+        "id": "vocab_802",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سوم",
+        "transliteration": "sevvom",
+        "english": "third",
+        "id": "vocab_803",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چهارم",
+        "transliteration": "chaharom",
+        "english": "fourth",
+        "id": "vocab_804",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پنجم",
+        "transliteration": "panjom",
+        "english": "fifth",
+        "id": "vocab_805",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ششم",
+        "transliteration": "sheshom",
+        "english": "sixth",
+        "id": "vocab_806",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هفتم",
+        "transliteration": "haftom",
+        "english": "seventh",
+        "id": "vocab_807",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هشتم",
+        "transliteration": "hashtom",
+        "english": "eighth",
+        "id": "vocab_808",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نهم",
+        "transliteration": "nohom",
+        "english": "ninth",
+        "id": "vocab_809",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دهم",
+        "transliteration": "dahom",
+        "english": "tenth",
+        "id": "vocab_810",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_animals": [
+      {
+        "farsi": "حیوان",
+        "transliteration": "heyvan",
+        "english": "animal",
+        "id": "vocab_811",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خرگوش",
+        "transliteration": "khargush",
+        "english": "rabbit",
+        "id": "vocab_812",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "روباه",
+        "transliteration": "rubah",
+        "english": "fox",
+        "id": "vocab_813",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شیر",
+        "transliteration": "shir",
+        "english": "lion",
+        "id": "vocab_814",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گرگ",
+        "transliteration": "gorg",
+        "english": "wolf",
+        "id": "vocab_815",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فیل",
+        "transliteration": "fil",
+        "english": "elephant",
+        "id": "vocab_816",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ماهی",
+        "transliteration": "mahi",
+        "english": "fish",
+        "id": "vocab_817",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "گنجشک",
+        "transliteration": "gonjeshk",
+        "english": "sparrow",
+        "id": "vocab_818",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کبوتر",
+        "transliteration": "kabutar",
+        "english": "pigeon / dove",
+        "id": "vocab_819",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "عقاب",
+        "transliteration": "oqab",
+        "english": "eagle",
+        "id": "vocab_820",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_objects": [
+      {
+        "farsi": "پیراهن",
+        "transliteration": "pirahan",
+        "english": "shirt",
+        "id": "vocab_821",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "عروسک",
+        "transliteration": "arusak",
+        "english": "doll",
+        "id": "vocab_822",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "جعبه",
+        "transliteration": "ja'be",
+        "english": "box",
+        "id": "vocab_823",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "عکس",
+        "transliteration": "aks",
+        "english": "photo / picture",
+        "id": "vocab_824",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دیوار",
+        "transliteration": "divar",
+        "english": "wall",
+        "id": "vocab_825",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آلبوم",
+        "transliteration": "albom",
+        "english": "album",
+        "id": "vocab_826",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شمع",
+        "transliteration": "sham'",
+        "english": "candle",
+        "id": "vocab_827",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "عسل",
+        "transliteration": "asal",
+        "english": "honey",
+        "id": "vocab_828",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نعناع",
+        "transliteration": "na'na'",
+        "english": "mint",
+        "id": "vocab_829",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مایع",
+        "transliteration": "maye'",
+        "english": "liquid",
+        "id": "vocab_830",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_people": [
+      {
+        "farsi": "نفر",
+        "transliteration": "nafar",
+        "english": "person",
+        "id": "vocab_831",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "معلم",
+        "transliteration": "mo'allem",
+        "english": "teacher",
+        "id": "vocab_832",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سرباز",
+        "transliteration": "sarbaz",
+        "english": "soldier",
+        "id": "vocab_833",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شاعر",
+        "transliteration": "sha'er",
+        "english": "poet",
+        "id": "vocab_834",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مردم",
+        "transliteration": "mardom",
+        "english": "people",
+        "id": "vocab_835",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_school_and_culture": [
+      {
+        "farsi": "درس",
+        "transliteration": "dars",
+        "english": "lesson",
+        "id": "vocab_836",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "زنگ",
+        "transliteration": "zang",
+        "english": "bell / class period",
+        "id": "vocab_837",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فارسی",
+        "transliteration": "farsi",
+        "english": "Persian",
+        "id": "vocab_838",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نقاشی",
+        "transliteration": "naqqashi",
+        "english": "drawing / painting",
+        "id": "vocab_839",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شعر",
+        "transliteration": "she'r",
+        "english": "poem / poetry",
+        "id": "vocab_840",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "حکایت",
+        "transliteration": "hekayat",
+        "english": "tale",
+        "id": "vocab_841",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دیوان",
+        "transliteration": "divan",
+        "english": "collected poems",
+        "id": "vocab_842",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شکل",
+        "transliteration": "shekl",
+        "english": "picture / shape",
+        "id": "vocab_843",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دنیا",
+        "transliteration": "donya",
+        "english": "world",
+        "id": "vocab_844",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دفاع",
+        "transliteration": "defa'",
+        "english": "defence",
+        "id": "vocab_845",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "جمعه",
+        "transliteration": "jom'e",
+        "english": "Friday",
+        "id": "vocab_846",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "verbs": [
+      {
+        "farsi": "می‌خوانم",
+        "transliteration": "mi-khanam",
+        "english": "I read",
+        "id": "vocab_847",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "می‌کشم",
+        "transliteration": "mi-kesham",
+        "english": "I draw",
+        "id": "vocab_848",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دوست دارم",
+        "transliteration": "dust daram",
+        "english": "I like / love",
+        "id": "vocab_849",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "وجود دارد",
+        "transliteration": "vojud darad",
+        "english": "there is / exists",
+        "id": "vocab_850",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "چندم",
+        "transliteration": "chandom",
+        "english": "which (in number order)",
+        "id": "vocab_851",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "اینها",
+        "transliteration": "inha",
+        "english": "these",
+        "id": "vocab_852",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آنها",
+        "transliteration": "anha",
+        "english": "those / they",
+        "id": "vocab_853",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مال",
+        "transliteration": "mal",
+        "english": "belonging to",
+        "id": "vocab_854",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "همه",
+        "transliteration": "hame",
+        "english": "all",
+        "id": "vocab_855",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "انواع",
+        "transliteration": "anva'",
+        "english": "kinds / types",
+        "id": "vocab_856",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سراسر",
+        "transliteration": "sarasar",
+        "english": "all over / throughout",
+        "id": "vocab_857",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "سبز",
+      "transliteration": "sabz",
+      "english": "green",
+      "id": "vocab_858",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "سیاه",
+      "transliteration": "siyah",
+      "english": "black",
+      "id": "vocab_859",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "قهوه‌ای",
+      "transliteration": "qahve'i",
+      "english": "brown",
+      "id": "vocab_860",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "سفید",
+      "transliteration": "sefid",
+      "english": "white",
+      "id": "vocab_861",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "آبی",
+      "transliteration": "abi",
+      "english": "blue",
+      "id": "vocab_862",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "قرمز",
+      "transliteration": "qermez",
+      "english": "red",
+      "id": "vocab_863",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "نارنجی",
+      "transliteration": "narenji",
+      "english": "orange",
+      "id": "vocab_864",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "زرد",
+      "transliteration": "zard",
+      "english": "yellow",
+      "id": "vocab_865",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "بزرگ",
+      "transliteration": "bozorg",
+      "english": "big",
+      "id": "vocab_866",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "کوچک",
+      "transliteration": "kuchak",
+      "english": "small",
+      "id": "vocab_867",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "شجاع",
+      "transliteration": "shoja'",
+      "english": "brave",
+      "id": "vocab_868",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "نیرومند",
+      "transliteration": "nirumand",
+      "english": "strong",
+      "id": "vocab_869",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "معروف",
+      "transliteration": "ma'ruf",
+      "english": "famous",
+      "id": "vocab_870",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "پر",
+      "transliteration": "por",
+      "english": "full",
+      "id": "vocab_871",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "زیبا",
+      "transliteration": "ziba",
+      "english": "beautiful",
+      "id": "vocab_872",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "قشنگ",
+      "transliteration": "qashang",
+      "english": "pretty",
+      "id": "vocab_873",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "عاشق",
+      "transliteration": "asheq",
+      "english": "in love with",
+      "id": "vocab_874",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — کاوه، سعدی و حافظ",
+      "title_english": "Reading Text — Kaveh, Saadi and Hafez",
+      "sentences": [
+        {
+          "farsi": "کاوه صبح زود به مدرسه می‌رود.",
+          "transliteration": "kaveh sobh-e zud be madrese mi-ravad",
+          "english": "Kaveh goes to school early in the morning.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "زنگ اول، زنگ فارسی است.",
+          "transliteration": "zang-e avval, zang-e farsi ast",
+          "english": "The first period is Persian.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه درس فارسی را خیلی دوست دارد.",
+          "transliteration": "kaveh dars-e farsi ra kheyli dust darad",
+          "english": "Kaveh likes the Persian lesson very much.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "امروز، معلم فارسی دو تا شعر می‌خواند.",
+          "transliteration": "emruz, mo'allem-e farsi do ta she'r mi-khanad",
+          "english": "Today the Persian teacher reads two poems.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "شعر اول، مال سعدی است.",
+          "transliteration": "she'r-e avval, mal-e sa'di ast",
+          "english": "The first poem is by Saadi.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "شعر دوم، مال حافظ است.",
+          "transliteration": "she'r-e dovvom, mal-e hafez ast",
+          "english": "The second poem is by Hafez.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "سعدی و حافظ، شاعرهای بزرگ ایران هستند.",
+          "transliteration": "sa'di va hafez, sha'er-ha-ye bozorg-e iran hastand",
+          "english": "Saadi and Hafez are great poets of Iran.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "آنها در سراسر دنیا خیلی معروف هستند.",
+          "transliteration": "anha dar sarasar-e donya kheyli ma'ruf hastand",
+          "english": "They are very famous all over the world.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "سعدی دو کتاب دارد.",
+          "transliteration": "sa'di do ketab darad",
+          "english": "Saadi has two books.",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "اسم کتاب‌های او گلستان و بوستان است.",
+          "transliteration": "esm-e ketab-ha-ye u golestan va bustan ast",
+          "english": "His books are called Golestan and Bustan.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "گلستان پر از حکایت است.",
+          "transliteration": "golestan por az hekayat ast",
+          "english": "The Golestan is full of tales.",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "بوستان پر از شعر است.",
+          "transliteration": "bustan por az she'r ast",
+          "english": "The Bustan is full of poetry.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "کتاب حافظ دیوان است.",
+          "transliteration": "ketab-e hafez divan ast",
+          "english": "Hafez's book is the Divan.",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "همه مردم ایران دیوان حافظ را دوست دارند.",
+          "transliteration": "hame-ye mardom-e iran divan-e hafez ra dust darand",
+          "english": "All the people of Iran love the Divan of Hafez.",
+          "id": "text_1_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "دیوان حافظ، در خانه همه مردم ایران وجود دارد.",
+          "transliteration": "divan-e hafez, dar khane-ye hame-ye mardom-e iran vojud darad",
+          "english": "The Divan of Hafez is found in the home of every Iranian.",
+          "id": "text_1_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه می‌گوید: «من عاشق سعدی و حافظ هستم.»",
+          "transliteration": "kaveh mi-guyad: man asheq-e sa'di va hafez hastam",
+          "english": "Kaveh says, \"I love Saadi and Hafez.\"",
+          "id": "text_1_sent_16",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_2",
+      "title": "متن — ژاله در زنگ نقاشی",
+      "title_english": "Reading Text — Zhale in Drawing Class",
+      "sentences": [
+        {
+          "farsi": "ژاله در کلاس است.",
+          "transliteration": "zhale dar kelas ast",
+          "english": "Zhale is in class.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "الآن زنگ اول است.",
+          "transliteration": "al'an zang-e avval ast",
+          "english": "It is now the first period.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "زنگ اول، زنگ نقاشی است.",
+          "transliteration": "zang-e avval, zang-e naqqashi ast",
+          "english": "The first period is drawing.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله حیوان‌ها را دوست دارد.",
+          "transliteration": "zhale heyvan-ha ra dust darad",
+          "english": "Zhale likes animals.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او یک آلبوم دارد.",
+          "transliteration": "u yek albom darad",
+          "english": "She has an album.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "در آلبوم او عکس خرگوش، روباه، شیر، گرگ، فیل، انواع ماهی‌ها، گنجشک، کبوتر و عقاب وجود دارد.",
+          "transliteration": "dar albom-e u aks-e khargush, rubah, shir, gorg, fil, anva'-e mahi-ha, gonjeshk, kabutar va oqab vojud darad",
+          "english": "Her album has pictures of a rabbit, fox, lion, wolf, elephant, various fish, a sparrow, a pigeon and an eagle.",
+          "id": "text_2_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله در دفتر نقاشی یک عقاب می‌کشد.",
+          "transliteration": "zhale dar daftar-e naqqashi yek oqab mi-keshad",
+          "english": "Zhale draws an eagle in her drawing book.",
+          "id": "text_2_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "او زیر شکل عقاب می‌نویسد: «عقاب بزرگ من».",
+          "transliteration": "u zir-e shekl-e oqab mi-nevisad: oqab-e bozorg-e man",
+          "english": "Under the picture of the eagle she writes, \"My big eagle\".",
+          "id": "text_2_sent_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "text_3",
+      "title": "جملات دیکته — ع",
+      "title_english": "Dictation sentences — the letter ع",
+      "sentences": [
+        {
+          "farsi": "این عروسک، مال ژاله است.",
+          "transliteration": "in arusak, mal-e zhale ast",
+          "english": "This doll is Zhale's.",
+          "id": "text_3_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "عروسک ژاله زیبا و قشنگ است.",
+          "transliteration": "arusak-e zhale ziba va qashang ast",
+          "english": "Zhale's doll is beautiful and pretty.",
+          "id": "text_3_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "عروسک ژاله در جعبه است.",
+          "transliteration": "arusak-e zhale dar ja'be ast",
+          "english": "Zhale's doll is in the box.",
+          "id": "text_3_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "این، عکس کاوه است.",
+          "transliteration": "in, aks-e kaveh ast",
+          "english": "This is Kaveh's picture.",
+          "id": "text_3_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "عکس کاوه روی دیوار است.",
+          "transliteration": "aks-e kaveh ru-ye divar ast",
+          "english": "Kaveh's picture is on the wall.",
+          "id": "text_3_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "این مرد، سرباز است.",
+          "transliteration": "in mard, sarbaz ast",
+          "english": "This man is a soldier.",
+          "id": "text_3_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "او یک سرباز شجاع و نیرومند است.",
+          "transliteration": "u yek sarbaz-e shoja' va nirumand ast",
+          "english": "He is a brave and strong soldier.",
+          "id": "text_3_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "معلم فارسی در کلاس است.",
+          "transliteration": "mo'allem-e farsi dar kelas ast",
+          "english": "The Persian teacher is in the classroom.",
+          "id": "text_3_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "او شعر می‌خواند.",
+          "transliteration": "u she'r mi-khanad",
+          "english": "She reads poetry.",
+          "id": "text_3_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "معلم فارسی شعر سعدی را می‌خواند.",
+          "transliteration": "mo'allem-e farsi she'r-e sa'di ra mi-khanad",
+          "english": "The Persian teacher reads Saadi's poem.",
+          "id": "text_3_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "سعدی شاعر بزرگ ایران است.",
+          "transliteration": "sa'di sha'er-e bozorg-e iran ast",
+          "english": "Saadi is a great poet of Iran.",
+          "id": "text_3_sent_11",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Ordinal after noun",
+        "structure_farsi": "[noun]-ِ [ordinal]",
+        "example_farsi": "درس هشتم",
+        "example_english": "lesson eight"
+      },
+      {
+        "type": "Question with چندم",
+        "structure_farsi": "[subject] + [noun]-ِ چندم + است؟",
+        "example_farsi": "کاوه نفر چندم است؟",
+        "example_english": "What place is Kaveh?"
+      },
+      {
+        "type": "Plural with این / آن",
+        "structure_farsi": "این / آن + [noun] + ها",
+        "example_farsi": "این کتاب‌ها",
+        "example_english": "these books"
+      },
+      {
+        "type": "These / those are",
+        "structure_farsi": "اینها / آنها + [noun] + هستند",
+        "example_farsi": "اینها کتاب هستند.",
+        "example_english": "These are books."
+      }
+    ],
+    "vocabulary_groups": {
+      "ordinals": [
+        "اول",
+        "دوم",
+        "سوم",
+        "چهارم",
+        "پنجم",
+        "ششم",
+        "هفتم",
+        "هشتم",
+        "نهم",
+        "دهم"
+      ],
+      "nouns_animals": [
+        "حیوان",
+        "خرگوش",
+        "روباه",
+        "شیر",
+        "گرگ",
+        "فیل",
+        "ماهی",
+        "گنجشک",
+        "کبوتر",
+        "عقاب"
+      ],
+      "nouns_objects": [
+        "پیراهن",
+        "عروسک",
+        "جعبه",
+        "عکس",
+        "دیوار",
+        "آلبوم",
+        "شمع",
+        "عسل",
+        "نعناع",
+        "مایع"
+      ],
+      "nouns_people": [
+        "نفر",
+        "معلم",
+        "سرباز",
+        "شاعر",
+        "مردم"
+      ],
+      "nouns_school_and_culture": [
+        "درس",
+        "زنگ",
+        "فارسی",
+        "نقاشی",
+        "شعر",
+        "حکایت",
+        "دیوان",
+        "شکل",
+        "دنیا",
+        "دفاع",
+        "جمعه"
+      ],
+      "verbs": [
+        "می‌خوانم",
+        "می‌کشم",
+        "دوست دارم",
+        "وجود دارد"
+      ],
+      "function_words": [
+        "چندم",
+        "اینها",
+        "آنها",
+        "مال",
+        "همه",
+        "انواع",
+        "سراسر"
+      ],
+      "colours": [
+        "سبز",
+        "سیاه",
+        "قهوه‌ای",
+        "سفید",
+        "آبی",
+        "قرمز",
+        "نارنجی",
+        "زرد"
+      ],
+      "adjectives": [
+        "بزرگ",
+        "کوچک",
+        "شجاع",
+        "نیرومند",
+        "معروف",
+        "پر",
+        "زیبا",
+        "قشنگ",
+        "عاشق"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": "ع",
+    "phoneme_note": "ع is pronounced as a glottal stop. Its shape changes with its position in the word: initial عـ, medial ـعـ, final ـع, and separate ع.",
+    "sound_groups": [
+      {
+        "sound": "'",
+        "description": "initial form عـ",
+        "examples": [
+          {
+            "farsi": "عروسک",
+            "transliteration": "arusak",
+            "english": "doll"
+          },
+          {
+            "farsi": "عسل",
+            "transliteration": "asal",
+            "english": "honey"
+          },
+          {
+            "farsi": "عقاب",
+            "transliteration": "oqab",
+            "english": "eagle"
+          },
+          {
+            "farsi": "عکس",
+            "transliteration": "aks",
+            "english": "photo"
+          },
+          {
+            "farsi": "شاعر",
+            "transliteration": "sha'er",
+            "english": "poet"
+          }
+        ]
+      },
+      {
+        "sound": "'",
+        "description": "separate form ع",
+        "examples": [
+          {
+            "farsi": "دفاع",
+            "transliteration": "defa'",
+            "english": "defence"
+          },
+          {
+            "farsi": "نعناع",
+            "transliteration": "na'na'",
+            "english": "mint"
+          },
+          {
+            "farsi": "شجاع",
+            "transliteration": "shoja'",
+            "english": "brave"
+          }
+        ]
+      },
+      {
+        "sound": "'",
+        "description": "medial form ـعـ",
+        "examples": [
+          {
+            "farsi": "جعبه",
+            "transliteration": "ja'be",
+            "english": "box"
+          },
+          {
+            "farsi": "معلم",
+            "transliteration": "mo'allem",
+            "english": "teacher"
+          },
+          {
+            "farsi": "جمعه",
+            "transliteration": "jom'e",
+            "english": "Friday"
+          },
+          {
+            "farsi": "شعر",
+            "transliteration": "she'r",
+            "english": "poem"
+          }
+        ]
+      },
+      {
+        "sound": "'",
+        "description": "final joined form ـع",
+        "examples": [
+          {
+            "farsi": "شمع",
+            "transliteration": "sham'",
+            "english": "candle"
+          },
+          {
+            "farsi": "مایع",
+            "transliteration": "maye'",
+            "english": "liquid"
+          }
+        ]
+      }
+    ]
+  },
+  "named_characters": [
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "student who loves Persian poetry"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "second-grade pupil who likes animals and drawing"
+    },
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "second-grade pupil"
+    },
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "student reading lesson seven"
+    },
+    {
+      "name_farsi": "سعدی",
+      "name_transliteration": "sa'di",
+      "gender": "male",
+      "role": "classical Persian poet, author of Golestan and Bustan"
+    },
+    {
+      "name_farsi": "حافظ",
+      "name_transliteration": "hafez",
+      "gender": "male",
+      "role": "classical Persian poet, known for his Divan"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_801",
+      "question_farsi": "آیا پیراهن چهارم سفید است؟ خیر، پیراهن چهارم سفید نیست. پیراهن چهارم ___ است.",
+      "question_english": "Is the fourth shirt white? No. The fourth shirt is ___.",
+      "answer_farsi": "سیاه",
+      "answer_transliteration": "siyah",
+      "answer_english": "black",
+      "options": [
+        "سیاه",
+        "آبی",
+        "نارنجی",
+        "کوچک"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_802",
+      "question_farsi": "آیا پیراهن نهم سبز است؟ خیر، پیراهن نهم سبز نیست. پیراهن نهم ___ است.",
+      "question_english": "Is the ninth shirt green? No. The ninth shirt is ___.",
+      "answer_farsi": "نارنجی",
+      "answer_transliteration": "narenji",
+      "answer_english": "orange",
+      "options": [
+        "بزرگ",
+        "نارنجی",
+        "قهوه‌ای",
+        "آبی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_803",
+      "question_farsi": "آیا پیراهن هفتم قرمز است؟ خیر، پیراهن هفتم قرمز نیست. پیراهن هفتم ___ است.",
+      "question_english": "Is the seventh shirt red? No. The seventh shirt is ___.",
+      "answer_farsi": "آبی",
+      "answer_transliteration": "abi",
+      "answer_english": "blue",
+      "options": [
+        "زرد",
+        "بزرگ",
+        "آبی",
+        "سیاه"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_804",
+      "question_farsi": "آیا پیراهن دوم کوچک است؟ خیر، پیراهن دوم کوچک نیست. پیراهن دوم ___ است.",
+      "question_english": "Is the second shirt small? No. The second shirt is ___.",
+      "answer_farsi": "بزرگ",
+      "answer_transliteration": "bozorg",
+      "answer_english": "big",
+      "options": [
+        "قهوه‌ای",
+        "آبی",
+        "نارنجی",
+        "بزرگ"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_805",
+      "question_farsi": "آیا پیراهن دهم سیاه است؟ خیر، پیراهن دهم سیاه نیست. پیراهن دهم ___ است.",
+      "question_english": "Is the tenth shirt black? No. The tenth shirt is ___.",
+      "answer_farsi": "زرد",
+      "answer_transliteration": "zard",
+      "answer_english": "yellow",
+      "options": [
+        "زرد",
+        "سبز",
+        "سفید",
+        "قرمز"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_806",
+      "question_farsi": "آیا پیراهن ششم سبز است؟ خیر، پیراهن ششم سبز نیست. پیراهن ششم ___ است.",
+      "question_english": "Is the sixth shirt green? No. The sixth shirt is ___.",
+      "answer_farsi": "سفید",
+      "answer_transliteration": "sefid",
+      "answer_english": "white",
+      "options": [
+        "نارنجی",
+        "سفید",
+        "کوچک",
+        "سیاه"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_807",
+      "question_farsi": "آیا پیراهن سوم زرد است؟ خیر، پیراهن سوم زرد نیست. پیراهن سوم ___ است.",
+      "question_english": "Is the third shirt yellow? No. The third shirt is ___.",
+      "answer_farsi": "سبز",
+      "answer_transliteration": "sabz",
+      "answer_english": "green",
+      "options": [
+        "قهوه‌ای",
+        "آبی",
+        "سبز",
+        "نارنجی"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_808",
+      "question_farsi": "آیا پیراهن چهارم نارنجی است؟ خیر، پیراهن چهارم نارنجی نیست. پیراهن چهارم ___ است.",
+      "question_english": "Is the fourth shirt orange? No. The fourth shirt is ___.",
+      "answer_farsi": "سیاه",
+      "answer_transliteration": "siyah",
+      "answer_english": "black",
+      "options": [
+        "سفید",
+        "قرمز",
+        "کوچک",
+        "سیاه"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_809",
+      "question_farsi": "آیا پیراهن هشتم قهوه‌ای است؟ خیر، پیراهن هشتم قهوه‌ای نیست. پیراهن هشتم ___ است.",
+      "question_english": "Is the eighth shirt brown? No. The eighth shirt is ___.",
+      "answer_farsi": "قرمز",
+      "answer_transliteration": "qermez",
+      "answer_english": "red",
+      "options": [
+        "قرمز",
+        "کوچک",
+        "سبز",
+        "سفید"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_810",
+      "question_farsi": "سارا کلاس ___ است.",
+      "question_english": "Sara is in the second grade.",
+      "answer_farsi": "دوم",
+      "answer_transliteration": "dovvom",
+      "answer_english": "second",
+      "options": [
+        "اول",
+        "دوم",
+        "سوم",
+        "پنجم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_811",
+      "question_farsi": "کاوه نفر ___ است.",
+      "question_english": "Kaveh is the third person.",
+      "answer_farsi": "سوم",
+      "answer_transliteration": "sevvom",
+      "answer_english": "third",
+      "options": [
+        "دوم",
+        "پنجم",
+        "سوم",
+        "اول"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_812",
+      "question_farsi": "دارا درس ___ را می‌خواند.",
+      "question_english": "Dara is reading lesson seven.",
+      "answer_farsi": "هفتم",
+      "answer_transliteration": "haftom",
+      "answer_english": "seventh",
+      "options": [
+        "هشتم",
+        "نهم",
+        "ششم",
+        "هفتم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_813",
+      "question_farsi": "ما درس ___ را می‌خوانیم.",
+      "question_english": "We are reading lesson eight.",
+      "answer_farsi": "هشتم",
+      "answer_transliteration": "hashtom",
+      "answer_english": "eighth",
+      "options": [
+        "هشتم",
+        "دهم",
+        "هفتم",
+        "نهم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_814",
+      "question_farsi": "آنها کتاب ___ را می‌خوانند.",
+      "question_english": "They are reading the first book.",
+      "answer_farsi": "اول",
+      "answer_transliteration": "avval",
+      "answer_english": "first",
+      "options": [
+        "دوم",
+        "اول",
+        "سوم",
+        "چهارم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_815",
+      "question_farsi": "اینها کتاب ___.",
+      "question_english": "These are books.",
+      "answer_farsi": "هستند",
+      "answer_transliteration": "hastand",
+      "answer_english": "are",
+      "options": [
+        "است",
+        "نیست",
+        "هستند",
+        "دارد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_816",
+      "question_farsi": "آن مداد ___.",
+      "question_english": "That is a pencil.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "هستند",
+        "هستیم",
+        "دارند",
+        "است"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_801",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "اینها دفتر هستند.",
+        "english": "The picture shows several notebooks. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "اینها دفتر است."
+        },
+        {
+          "farsi": "اینها دفتر هستند."
+        },
+        {
+          "farsi": "اینها دفترها هستند."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_802",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "اینها لیوان‌ها هستند.",
+        "english": "The picture shows several glasses. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "اینها لیوان‌ها هستند."
+        },
+        {
+          "farsi": "اینها لیوان است."
+        },
+        {
+          "farsi": "اینها لیوان هستند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_803",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آن زن است.",
+        "english": "The picture shows one woman. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "آن زن است."
+        },
+        {
+          "farsi": "آن زن هستند."
+        },
+        {
+          "farsi": "آن زنها است."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_804",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها زن‌ها هستند.",
+        "english": "The picture shows several women. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "آنها زن‌ها هستند."
+        },
+        {
+          "farsi": "آنها زن هستند."
+        },
+        {
+          "farsi": "آنها زن است."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_805",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "این میزها هستند.",
+        "english": "The picture shows one table. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "این میزها هستند."
+        },
+        {
+          "farsi": "این میز هستند."
+        },
+        {
+          "farsi": "این میز است."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_806",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها میز هستند.",
+        "english": "The picture shows one table. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "آن میز است."
+        },
+        {
+          "farsi": "آنها میز هستند."
+        },
+        {
+          "farsi": "آن میز هستند."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_807",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آن نان است.",
+        "english": "The picture shows one loaf of bread. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "آن نان هستند."
+        },
+        {
+          "farsi": "آن نان است."
+        },
+        {
+          "farsi": "آن نانها است."
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_808",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "آنها نان‌ها هستند.",
+        "english": "The picture shows several loaves. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "آنها نان‌ها هستند."
+        },
+        {
+          "farsi": "آنها نان است."
+        },
+        {
+          "farsi": "آنها نان هستند."
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_809",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "اینها دانش‌آموز هستند.",
+        "english": "The picture shows several pupils. Which sentence is correct?"
+      },
+      "options": [
+        {
+          "farsi": "اینها دانش‌آموز هستند."
+        },
+        {
+          "farsi": "اینها دانش‌آموز است."
+        },
+        {
+          "farsi": "اینها دانش‌آموزها هستند."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_810",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does چندم ask for?"
+      },
+      "options": [
+        {
+          "english": "A colour"
+        },
+        {
+          "english": "A position in number order"
+        },
+        {
+          "english": "A place"
+        },
+        {
+          "english": "A person's name"
+        }
+      ],
+      "correct_index": 1
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_811",
+      "difficulty": "easy",
+      "question": {
+        "english": "Who wrote Golestan and Bustan?"
+      },
+      "options": [
+        {
+          "farsi": "حافظ"
+        },
+        {
+          "farsi": "کاوه"
+        },
+        {
+          "farsi": "سعدی"
+        },
+        {
+          "farsi": "دارا"
+        }
+      ],
+      "correct_index": 2
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_801",
+      "instruction": "Match the colour to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "سبز",
+          "english": "green"
+        },
+        {
+          "farsi": "سیاه",
+          "english": "black"
+        },
+        {
+          "farsi": "قهوه‌ای",
+          "english": "brown"
+        },
+        {
+          "farsi": "سفید",
+          "english": "white"
+        },
+        {
+          "farsi": "آبی",
+          "english": "blue"
+        },
+        {
+          "farsi": "قرمز",
+          "english": "red"
+        },
+        {
+          "farsi": "نارنجی",
+          "english": "orange"
+        },
+        {
+          "farsi": "زرد",
+          "english": "yellow"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_802",
+      "instruction": "Match the animal to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "خرگوش",
+          "english": "rabbit"
+        },
+        {
+          "farsi": "روباه",
+          "english": "fox"
+        },
+        {
+          "farsi": "شیر",
+          "english": "lion"
+        },
+        {
+          "farsi": "گرگ",
+          "english": "wolf"
+        },
+        {
+          "farsi": "فیل",
+          "english": "elephant"
+        },
+        {
+          "farsi": "ماهی",
+          "english": "fish"
+        },
+        {
+          "farsi": "گنجشک",
+          "english": "sparrow"
+        },
+        {
+          "farsi": "کبوتر",
+          "english": "pigeon / dove"
+        },
+        {
+          "farsi": "عقاب",
+          "english": "eagle"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_803",
+      "instruction": "Match the ordinal to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "اول",
+          "english": "first"
+        },
+        {
+          "farsi": "دوم",
+          "english": "second"
+        },
+        {
+          "farsi": "سوم",
+          "english": "third"
+        },
+        {
+          "farsi": "چهارم",
+          "english": "fourth"
+        },
+        {
+          "farsi": "پنجم",
+          "english": "fifth"
+        },
+        {
+          "farsi": "ششم",
+          "english": "sixth"
+        },
+        {
+          "farsi": "هفتم",
+          "english": "seventh"
+        },
+        {
+          "farsi": "هشتم",
+          "english": "eighth"
+        },
+        {
+          "farsi": "نهم",
+          "english": "ninth"
+        },
+        {
+          "farsi": "دهم",
+          "english": "tenth"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_801",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "است",
+        "چندم",
+        "کلاس",
+        "سارا"
+      ],
+      "correct_sentence_farsi": "سارا کلاس چندم است؟",
+      "correct_sentence_english": "Which grade is Sara in?",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_802",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستند",
+        "کتاب",
+        "اینها"
+      ],
+      "correct_sentence_farsi": "اینها کتاب هستند.",
+      "correct_sentence_english": "These are books.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_803",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "را",
+        "می‌خوانیم",
+        "ما",
+        "هشتم",
+        "درس"
+      ],
+      "correct_sentence_farsi": "ما درس هشتم را می‌خوانیم.",
+      "correct_sentence_english": "We are reading lesson eight.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_804",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "ژاله",
+        "است",
+        "عروسک",
+        "مال",
+        "این"
+      ],
+      "correct_sentence_farsi": "این عروسک مال ژاله است.",
+      "correct_sentence_english": "This doll is Zhale's.",
+      "difficulty": "medium"
+    }
+  ]
+}
