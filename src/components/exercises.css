@@ -5,12 +5,19 @@
 .exercise-card {
   background: white;
   border-radius: 20px;
-  padding: 28px;
+  padding: 20px 16px;
   box-shadow: 0 4px 20px rgba(0,0,0,0.06);
   border: 2px solid var(--color-border);
   transition: border-color 0.3s, box-shadow 0.3s;
-  max-width: 600px;
+  width: 100%;
+  max-width: 640px;
   margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .exercise-card {
+    padding: 28px;
+  }
 }
 
 .exercise-card--correct {
@@ -76,8 +83,8 @@
 
 .word-chip {
   font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.1rem;
-  padding: 8px 20px;
+  font-size: 1.05rem;
+  padding: 8px 14px;
   border-radius: 12px;
   border: 2px solid var(--color-border);
   background: var(--color-surface);
@@ -85,6 +92,13 @@
   transition: all 0.2s;
   color: var(--color-text);
   font-weight: 500;
+}
+
+@media (min-width: 640px) {
+  .word-chip {
+    font-size: 1.1rem;
+    padding: 8px 20px;
+  }
 }
 
 .word-chip:hover {
@@ -260,8 +274,14 @@
 .matching-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 10px;
   margin-bottom: 16px;
+}
+
+@media (min-width: 640px) {
+  .matching-grid {
+    gap: 16px;
+  }
 }
 
 .matching-column {
@@ -282,16 +302,25 @@
 }
 
 .matching-item {
-  padding: 12px;
+  padding: 10px 8px;
   border: 2px solid var(--color-border);
   border-radius: 12px;
   background: white;
   cursor: pointer;
   transition: all 0.2s;
-  font-size: 1rem;
+  font-size: 0.92rem;
   font-family: 'Vazirmatn', 'Inter', sans-serif;
   font-weight: 500;
   position: relative;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .matching-item {
+    padding: 12px;
+    font-size: 1rem;
+  }
 }
 
 .matching-item:hover:not(:disabled) {

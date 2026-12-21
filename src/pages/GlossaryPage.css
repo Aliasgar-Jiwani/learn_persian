@@ -2,9 +2,9 @@
 
 .glossary-page {
   min-height: 100vh;
-  max-width: 900px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 20px 16px 100px;
+  padding: 20px 16px 104px;
 }
 
 .glossary-header {
@@ -154,14 +154,30 @@
 /* Alphabet Filter */
 .glossary-letters {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
   gap: 6px;
+  padding-bottom: 4px;
+}
+
+.glossary-letters::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .glossary-letters {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
 }
 
 .glossary-letter-btn {
-  min-width: 34px;
-  height: 34px;
-  padding: 0 8px;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 10px;
+  flex-shrink: 0;
   border-radius: 10px;
   border: 1px solid var(--color-border);
   background: white;
@@ -223,9 +239,16 @@
 }
 
 .glossary-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 10px;
+}
+
+@media (min-width: 900px) {
+  .glossary-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
 }
 
 .glossary-card {
@@ -233,6 +256,8 @@
   border-radius: var(--radius-lg);
   border: 1.5px solid var(--color-border);
   background: rgba(255, 255, 255, 0.88);
+  content-visibility: auto;
+  contain-intrinsic-size: 0 88px;
 }
 
 .glossary-card__main {

@@ -1,17 +1,28 @@
 import { useState, useCallback, useRef, useEffect } from 'react';
-import audioMap from '../data/audioMap.json';
 
 /**
  * useSpeech — plays pre-recorded Persian audio files.
  *
  * Strategy:
- *  1. Look up the text in audioMap.json → play the matching MP3.
+ *  1. Lazy-load audioMap.json once (keeps initial JS bundle small).
  *  2. Cache Audio objects in memory so repeated plays are instant.
  *  3. Fallback: browser SpeechSynthesis (only if a Persian voice exists).
  */
 
-// In-memory cache: audio URL → Audio element (avoids re-fetching)
 const audioCache = new Map();
+let audioMapCache = null;
+let audioMapPromise = null;
+
+function loadAudioMap() {
+  if (audioMapCache) return Promise.resolve(audioMapCache);
+  if (!audioMapPromise) {
+    audioMapPromise = import('../data/audioMap.json').then(mod => {
+      audioMapCache = mod.default || mod;
+      return audioMapCache;
+    });
+  }
+  return audioMapPromise;
+}
 
 function getCachedAudio(url) {
   if (audioCache.has(url)) return audioCache.get(url);
@@ -24,8 +35,9 @@ export function useSpeech() {
   const [isSpeaking, setIsSpeaking] = useState(false);
   const audioRef = useRef(null);
 
-  // Cleanup on unmount
+  // Preload audioMap in background once a page with audio mounts
   useEffect(() => {
+    loadAudioMap().catch(() => {});
     return () => {
       if (audioRef.current) {
         audioRef.current.pause();
@@ -35,63 +47,18 @@ export function useSpeech() {
     };
   }, []);
 
-  const speak = useCallback((text, lang = 'fa-IR') => {
-    // Stop any current playback first
-    if (audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-    }
-    if (window.speechSynthesis?.speaking) {
-      window.speechSynthesis.cancel();
-    }
-
-    // --- Strategy 1: Pre-recorded audio from audioMap ---
-    const audioPath = audioMap[text];
-    if (audioPath) {
-      const basePath = import.meta.env.BASE_URL;
-      const fullPath = audioPath.startsWith('/')
-        ? `${basePath}${audioPath.slice(1)}`
-        : `${basePath}${audioPath}`;
-        
-      const audio = getCachedAudio(fullPath);
-      audioRef.current = audio;
-
-      // Reset to beginning in case it was played before
-      audio.currentTime = 0;
-
-      audio.onplay = () => setIsSpeaking(true);
-      audio.onended = () => setIsSpeaking(false);
-      audio.onerror = () => {
-        console.warn(`Failed to play pre-recorded audio for: "${text}"`);
-        setIsSpeaking(false);
-        // Try fallback
-        tryBrowserSpeech(text, lang);
-      };
-
-      audio.play().catch(() => {
-        tryBrowserSpeech(text, lang);
-      });
-      return;
-    }
-
-    // --- Strategy 2: Browser SpeechSynthesis fallback ---
-    tryBrowserSpeech(text, lang);
-  }, []);
-
-  function tryBrowserSpeech(text, lang) {
+  const tryBrowserSpeech = useCallback((text, lang) => {
     if (!window.speechSynthesis) {
-      console.warn('TTS: No audio source available for:', text);
       setIsSpeaking(false);
       return;
     }
 
     const voices = window.speechSynthesis.getVoices();
-    let voice =
+    const voice =
       voices.find(v => v.lang.startsWith('fa')) ||
       voices.find(v => v.lang.startsWith('ar'));
 
     if (!voice) {
-      console.warn('TTS: No pre-recorded audio and no Persian voice for:', text);
       setIsSpeaking(false);
       return;
     }
@@ -108,7 +75,45 @@ export function useSpeech() {
     utterance.onerror = () => setIsSpeaking(false);
 
     window.speechSynthesis.speak(utterance);
-  }
+  }, []);
+
+  const speak = useCallback(async (text, lang = 'fa-IR') => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+    }
+    if (window.speechSynthesis?.speaking) {
+      window.speechSynthesis.cancel();
+    }
+
+    const map = await loadAudioMap().catch(() => null);
+    const audioPath = map?.[text];
+
+    if (audioPath) {
+      const basePath = import.meta.env.BASE_URL;
+      const fullPath = audioPath.startsWith('/')
+        ? `${basePath}${audioPath.slice(1)}`
+        : `${basePath}${audioPath}`;
+
+      const audio = getCachedAudio(fullPath);
+      audioRef.current = audio;
+      audio.currentTime = 0;
+
+      audio.onplay = () => setIsSpeaking(true);
+      audio.onended = () => setIsSpeaking(false);
+      audio.onerror = () => {
+        setIsSpeaking(false);
+        tryBrowserSpeech(text, lang);
+      };
+
+      audio.play().catch(() => {
+        tryBrowserSpeech(text, lang);
+      });
+      return;
+    }
+
+    tryBrowserSpeech(text, lang);
+  }, [tryBrowserSpeech]);
 
   const stop = useCallback(() => {
     if (audioRef.current) {

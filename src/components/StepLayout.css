@@ -6,6 +6,8 @@
   left: 0;
   right: 0;
   bottom: 0;
+  height: 100vh;
+  height: 100dvh;
   z-index: 200; /* Must be higher than BottomNav (100) */
   display: flex;
   flex-direction: column;
@@ -17,10 +19,12 @@
 .step-layout__header {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 16px 20px;
+  gap: 14px;
+  padding: max(12px, env(safe-area-inset-top)) 16px 12px;
   background: white;
+  border-bottom: 1px solid var(--color-border);
   z-index: 10;
+  flex-shrink: 0;
 }
 
 .step-layout__close-btn {
@@ -72,7 +76,8 @@
   min-height: 0; /* Critical for flexbox scrolling to work and not push the footer */
   overflow-y: auto;
   overflow-x: hidden;
-  padding: 24px 20px;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -81,11 +86,22 @@
 
 .step-layout__content-inner {
   width: 100%;
-  max-width: 600px;
+  max-width: 720px;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  animation: stepFadeIn 0.3s ease-out;
+  gap: 20px;
+  animation: stepFadeIn 0.25s ease-out;
+}
+
+@media (min-width: 768px) {
+  .step-layout__content {
+    padding: 32px 24px;
+  }
+
+  .step-layout__content-inner {
+    max-width: 820px;
+    gap: 24px;
+  }
 }
 
 @keyframes stepFadeIn {

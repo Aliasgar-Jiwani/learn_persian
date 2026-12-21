@@ -125,12 +125,43 @@
 
 /* Section Grid */
 .section-grid {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: var(--space-md);
-  padding: 60px 24px 24px; /* Top padding to account for the overlapping progress bar */
-  max-width: 700px;
+  padding: 60px 16px 24px; /* Top padding to account for the overlapping progress bar */
+  max-width: 900px;
   margin: 0 auto;
+}
+
+@media (min-width: 680px) {
+  .section-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 68px 24px 32px;
+  }
+
+  .section-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 420px) {
+  .chapter-home__header {
+    padding: 28px 16px 56px;
+  }
+
+  .chapter-home__farsi {
+    font-size: 2.3rem;
+  }
+
+  .section-card {
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .section-card__icon-wrap {
+    width: 48px;
+    height: 48px;
+  }
 }
 
 .section-card {

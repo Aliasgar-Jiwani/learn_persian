@@ -1,9 +1,14 @@
 import { Link } from 'react-router-dom';
 import { chapters } from '../data/chapters';
-import supplementary from '../data/chapters/supplementary_farsi.json';
 import { useProgress } from '../hooks/useProgress';
 import { ChevronRight, CheckCircle2, BookOpen, BookMarked } from 'lucide-react';
 import './Home.css';
+
+const GLOSSARY_META = {
+  title: 'ضمیمه',
+  title_english: 'Appendix (Supplementary Glossary)',
+  entry_count: 426,
+};
 
 function ChapterCard({ chapter }) {
   const { progress, getCompletionPercent } = useProgress(chapter.id);
@@ -81,7 +86,7 @@ export default function Home() {
               </div>
               <div className="home-header__stat-divider" />
               <div className="home-header__stat">
-                <span className="home-header__stat-num">{supplementary.entry_count}</span>
+                <span className="home-header__stat-num">{GLOSSARY_META.entry_count}</span>
                 <span className="home-header__stat-label">Glossary Words</span>
               </div>
             </div>
@@ -112,11 +117,11 @@ export default function Home() {
                 <BookMarked size={22} />
               </div>
               <div className="chapter-card__info">
-                <div className="chapter-card__farsi" dir="rtl">{supplementary.title}</div>
+                <div className="chapter-card__farsi" dir="rtl">{GLOSSARY_META.title}</div>
                 <div className="chapter-card__meta">
-                  <span className="chapter-card__english">{supplementary.title_english}</span>
+                  <span className="chapter-card__english">{GLOSSARY_META.title_english}</span>
                   <span className="chapter-card__dot">·</span>
-                  <span className="chapter-card__translit">{supplementary.entry_count} entries</span>
+                  <span className="chapter-card__translit">{GLOSSARY_META.entry_count} entries</span>
                 </div>
               </div>
               <div className="chapter-card__arrow">

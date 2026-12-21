@@ -1,4 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
+import { getChapter } from '../data/chapters';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
 import ProgressBar from '../components/ProgressBar';
@@ -15,10 +16,11 @@ const sections = [
 
 export default function ChapterHome() {
   const { id } = useParams();
+  const chapterMeta = getChapter(id);
   const chapter = useChapter(id);
   const { progress, getCompletionPercent } = useProgress(id);
 
-  if (!chapter) {
+  if (!chapterMeta) {
     return (
       <div className="chapter-home__error animate-fade-in">
         <h2>Chapter not found</h2>
@@ -28,6 +30,10 @@ export default function ChapterHome() {
         </Link>
       </div>
     );
+  }
+
+  if (!chapter) {
+    return <div className="page-loading">Loading...</div>;
   }
 
   const percent = getCompletionPercent();

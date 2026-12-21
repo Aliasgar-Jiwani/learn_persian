@@ -1,7 +1,8 @@
-import { useState, useMemo } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useState, useMemo, useEffect } from 'react';
+import { useParams } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
+import { loadPreviousChapterWords } from '../data/chapters';
 import VocabCard from '../components/VocabCard';
 import StepLayout from '../components/StepLayout';
 import { CheckCircle } from 'lucide-react';
@@ -44,39 +45,30 @@ const categoryLabels = {
   adjectives: 'Adjective'
 };
 
-import { chapters } from '../data/chapters';
-
 export default function VocabularyPage() {
   const { id } = useParams();
   const chapter = useChapter(id);
   const { markComplete } = useProgress(id);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
+  const [prevWordsState, setPrevWordsState] = useState({ id: null, words: null });
+  const previousWords = prevWordsState.id === id ? prevWordsState.words : null;
+
+  useEffect(() => {
+    let cancelled = false;
+    loadPreviousChapterWords(id).then(words => {
+      if (!cancelled) setPrevWordsState({ id, words });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [id]);
 
   const steps = useMemo(() => {
-    if (!chapter) return [];
-    
-    // Collect Farsi words from all previous chapters
-    const previousWords = new Set();
-    const currentIdx = chapters.findIndex(c => c.id === id);
-    if (currentIdx > 0) {
-      for (let i = 0; i < currentIdx; i++) {
-        const prevCh = chapters[i].data;
-        if (prevCh.vocabulary) {
-          Object.values(prevCh.vocabulary).forEach(group => {
-            if (Array.isArray(group)) {
-              group.forEach(item => previousWords.add(item.farsi));
-            }
-          });
-        }
-        if (prevCh.adjectives) {
-          prevCh.adjectives.forEach(item => previousWords.add(item.farsi));
-        }
-      }
-    }
+    if (!chapter || !previousWords) return [];
 
     const flat = [];
-    
+
     // Add vocabulary
     if (chapter.vocabulary) {
       Object.keys(chapter.vocabulary).forEach(key => {
@@ -90,7 +82,7 @@ export default function VocabularyPage() {
         }
       });
     }
-    
+
     // Add adjectives
     if (chapter.adjectives) {
       chapter.adjectives.forEach(item => {
@@ -99,11 +91,11 @@ export default function VocabularyPage() {
         }
       });
     }
-    
-    return flat;
-  }, [chapter]);
 
-  if (!chapter) return <div className="page-loading">Loading...</div>;
+    return flat;
+  }, [chapter, previousWords]);
+
+  if (!chapter || !previousWords) return <div className="page-loading">Loading...</div>;
 
   const currentStep = steps[currentIndex];
 

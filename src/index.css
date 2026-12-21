@@ -2,7 +2,7 @@
    LEARN PERSIAN — PREMIUM DESIGN SYSTEM
    ====================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+/* Fonts loaded via non-blocking <link> in index.html for faster first paint */
 
 /* ── CSS Custom Properties ── */
 :root {
@@ -65,6 +65,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html {
@@ -192,13 +193,13 @@ a:focus-visible {
 /* ── Mobile-first responsive helpers ── */
 @media (min-width: 768px) {
   html {
-    font-size: 17px;
+    font-size: 16.5px;
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   html {
-    font-size: 18px;
+    font-size: 17px;
   }
 }
 
@@ -293,11 +294,28 @@ a:focus-visible {
   background: white;
   width: 100%;
   max-width: 600px;
+  max-height: 85vh;
+  max-height: 85dvh;
+  overflow-y: auto;
   border-radius: 24px 24px 0 0;
-  padding: 32px 24px;
-  padding-bottom: max(32px, env(safe-area-inset-bottom));
+  padding: 28px 20px;
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
   animation: slideUpModal 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
+}
+
+@media (min-width: 640px) {
+  .modal-overlay {
+    align-items: center;
+    padding: 24px;
+  }
+
+  .modal-content {
+    border-radius: 24px;
+    padding: 32px 28px;
+    max-height: 80vh;
+    box-shadow: var(--shadow-xl);
+  }
 }
 
 .modal-close {

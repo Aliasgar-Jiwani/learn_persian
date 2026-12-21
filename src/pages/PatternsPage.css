@@ -48,17 +48,18 @@
   background: white;
   border: 2px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: 16px 24px;
+  padding: 14px 16px;
   width: 100%;
   box-shadow: var(--shadow-sm);
 }
 
 .pattern-step__farsi {
   font-family: var(--font-farsi);
-  font-size: 1.6rem;
+  font-size: clamp(1.25rem, 4.8vw, 1.6rem);
   font-weight: 700;
   color: var(--color-text);
   margin-bottom: 4px;
+  overflow-wrap: break-word;
 }
 
 .pattern-step__english {
@@ -141,10 +142,10 @@
 
 .example-duo__farsi {
   font-family: var(--font-farsi);
-  font-size: 2rem;
+  font-size: clamp(1.45rem, 5.5vw, 2rem);
   font-weight: 700;
   color: var(--color-text);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .example-duo__translit {

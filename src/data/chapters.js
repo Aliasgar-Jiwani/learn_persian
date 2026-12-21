@@ -1,14 +1,3 @@
-import chapter1 from './chapters/chapter1_farsi.json';
-import chapter2 from './chapters/chapter2_farsi.json';
-import chapter3 from './chapters/chapter3_farsi.json';
-import chapter4 from './chapters/chapter4_farsi.json';
-import chapter5 from './chapters/chapter5_farsi.json';
-import chapter6 from './chapters/chapter6_farsi.json';
-import chapter7 from './chapters/chapter7_farsi.json';
-import chapter8 from './chapters/chapter8_farsi.json';
-import chapter9 from './chapters/chapter9_farsi.json';
-import chapter10 from './chapters/chapter10_farsi.json';
-
 export const chapters = [
   {
     id: 'lesson_1',
@@ -16,7 +5,7 @@ export const chapters = [
     title: 'Lesson One',
     farsi: 'درس اول',
     transliteration: 'dars-e avval',
-    data: chapter1
+    load: () => import('./chapters/chapter1_farsi.json'),
   },
   {
     id: 'lesson_2',
@@ -24,7 +13,7 @@ export const chapters = [
     title: 'Lesson Two',
     farsi: 'درس دوم',
     transliteration: 'dars-e dovvom',
-    data: chapter2
+    load: () => import('./chapters/chapter2_farsi.json'),
   },
   {
     id: 'lesson_3',
@@ -32,7 +21,7 @@ export const chapters = [
     title: 'Lesson Three',
     farsi: 'درس سوم',
     transliteration: 'dars-e sevvom',
-    data: chapter3
+    load: () => import('./chapters/chapter3_farsi.json'),
   },
   {
     id: 'lesson_4',
@@ -40,7 +29,7 @@ export const chapters = [
     title: 'Lesson Four',
     farsi: 'درس چهارم',
     transliteration: 'dars-e chaharom',
-    data: chapter4
+    load: () => import('./chapters/chapter4_farsi.json'),
   },
   {
     id: 'lesson_5',
@@ -48,7 +37,7 @@ export const chapters = [
     title: 'Lesson Five',
     farsi: 'درس پنجم',
     transliteration: 'dars-e panjom',
-    data: chapter5
+    load: () => import('./chapters/chapter5_farsi.json'),
   },
   {
     id: 'lesson_6',
@@ -56,7 +45,7 @@ export const chapters = [
     title: 'Lesson Six',
     farsi: 'درس ششم',
     transliteration: 'dars-e sheshom',
-    data: chapter6
+    load: () => import('./chapters/chapter6_farsi.json'),
   },
   {
     id: 'lesson_7',
@@ -64,7 +53,7 @@ export const chapters = [
     title: 'Lesson Seven',
     farsi: 'درس هفتم',
     transliteration: 'dars-e haftom',
-    data: chapter7
+    load: () => import('./chapters/chapter7_farsi.json'),
   },
   {
     id: 'lesson_8',
@@ -72,7 +61,7 @@ export const chapters = [
     title: 'Lesson Eight',
     farsi: 'درس هشتم',
     transliteration: 'dars-e hashtom',
-    data: chapter8
+    load: () => import('./chapters/chapter8_farsi.json'),
   },
   {
     id: 'lesson_9',
@@ -80,7 +69,7 @@ export const chapters = [
     title: 'Lesson Nine',
     farsi: 'درس نهم',
     transliteration: 'dars-e nohom',
-    data: chapter9
+    load: () => import('./chapters/chapter9_farsi.json'),
   },
   {
     id: 'lesson_10',
@@ -88,10 +77,51 @@ export const chapters = [
     title: 'Lesson Ten',
     farsi: 'درس دهم',
     transliteration: 'dars-e dahom',
-    data: chapter10
-  }
+    load: () => import('./chapters/chapter10_farsi.json'),
+  },
 ];
+
+const chapterCache = new Map();
 
 export function getChapter(id) {
   return chapters.find(ch => ch.id === id);
+}
+
+export function getCachedChapterData(id) {
+  return chapterCache.get(id) || null;
+}
+
+export async function loadChapterData(id) {
+  if (chapterCache.has(id)) return chapterCache.get(id);
+  const meta = getChapter(id);
+  if (!meta) return null;
+  const mod = await meta.load();
+  const data = mod.default || mod;
+  chapterCache.set(id, data);
+  return data;
+}
+
+export async function loadPreviousChapterWords(id) {
+  const currentIdx = chapters.findIndex(c => c.id === id);
+  const words = new Set();
+  if (currentIdx <= 0) return words;
+
+  const prevData = await Promise.all(
+    chapters.slice(0, currentIdx).map(c => loadChapterData(c.id))
+  );
+
+  for (const prevCh of prevData) {
+    if (!prevCh) continue;
+    if (prevCh.vocabulary) {
+      Object.values(prevCh.vocabulary).forEach(group => {
+        if (Array.isArray(group)) {
+          group.forEach(item => words.add(item.farsi));
+        }
+      });
+    }
+    if (prevCh.adjectives) {
+      prevCh.adjectives.forEach(item => words.add(item.farsi));
+    }
+  }
+  return words;
 }

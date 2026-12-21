@@ -12,15 +12,15 @@
 
 .app__main {
   flex: 1;
-  padding-bottom: 90px; /* Space for the new floating BottomNav */
-  max-width: 1200px;
+  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  max-width: 1400px;
   width: 100%;
   margin: 0 auto;
 }
 
 @media (min-width: 768px) {
   .app__main {
-    padding-bottom: 40px; /* Adjust if BottomNav is still present, or remove if sidebar */
+    padding-bottom: 96px; /* Space for floating pill nav */
   }
 }
 
