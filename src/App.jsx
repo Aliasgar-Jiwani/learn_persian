@@ -11,6 +11,7 @@ const PatternsPage = React.lazy(() => import('./pages/PatternsPage'));
 const ReadingPage = React.lazy(() => import('./pages/ReadingPage'));
 const ExercisesPage = React.lazy(() => import('./pages/ExercisesPage'));
 const SummaryPage = React.lazy(() => import('./pages/SummaryPage'));
+const GlossaryPage = React.lazy(() => import('./pages/GlossaryPage'));
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
               <Route path="/chapter/:id/reading" element={<ReadingPage />} />
               <Route path="/chapter/:id/exercises" element={<ExercisesPage />} />
               <Route path="/chapter/:id/summary" element={<SummaryPage />} />
+              <Route path="/glossary" element={<GlossaryPage />} />
             </Routes>
           </Suspense>
         </main>

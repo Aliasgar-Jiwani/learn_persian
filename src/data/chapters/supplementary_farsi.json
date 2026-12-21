@@ -1,0 +1,5073 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "source": "دوره آموزش زبان فارسی — ضمیمه (Appendix), pp. 205–224",
+    "created_at": "2026-12",
+    "status": "draft-review"
+  },
+  "section_id": "supplementary_appendix",
+  "title": "ضمیمه",
+  "title_transliteration": "zamime",
+  "title_english": "Appendix (Supplementary Glossary)",
+  "description": "English–Phonetic–Persian glossary, arranged in Persian alphabetical order. Verbs list the infinitive plus present and past stems.",
+  "columns": {
+    "english": "انگلیسی",
+    "phonetic_book": "آوانگاشت",
+    "farsi": "فارسی"
+  },
+  "entry_count": 426,
+  "verb_count": 27,
+  "entries": [
+    {
+      "id": "supp_001",
+      "farsi": "آب",
+      "transliteration": "ab",
+      "phonetic_book": "[ab]",
+      "english": "water",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_002",
+      "farsi": "آبی",
+      "transliteration": "abi",
+      "phonetic_book": "[abi]",
+      "english": "blue",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_003",
+      "farsi": "آخر",
+      "transliteration": "akhar",
+      "phonetic_book": "[axær]",
+      "english": "last",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_004",
+      "farsi": "آسمان",
+      "transliteration": "aseman",
+      "phonetic_book": "[aseman]",
+      "english": "sky",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_005",
+      "farsi": "آسمانی",
+      "transliteration": "asemani",
+      "phonetic_book": "[asemani]",
+      "english": "celestial",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_006",
+      "farsi": "آشپزخانه",
+      "transliteration": "ashpazkhane",
+      "phonetic_book": "[aʃpæzxane]",
+      "english": "kitchen",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_007",
+      "farsi": "آفریقایی",
+      "transliteration": "afriqaji",
+      "phonetic_book": "[afriqaji]",
+      "english": "African",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_008",
+      "farsi": "آقا",
+      "transliteration": "aqa",
+      "phonetic_book": "[aqa]",
+      "english": "sir",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_009",
+      "farsi": "آلبوم",
+      "transliteration": "albom",
+      "phonetic_book": "[albom]",
+      "english": "album",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_010",
+      "farsi": "آماده",
+      "transliteration": "amade",
+      "phonetic_book": "[amade]",
+      "english": "ready (-made)",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_011",
+      "farsi": "آمدن",
+      "transliteration": "amadan",
+      "phonetic_book": "[amædæn]",
+      "english": "come (to)",
+      "page": 205,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "آی",
+          "transliteration": "aj",
+          "phonetic_book": "[aj]"
+        },
+        "past": {
+          "farsi": "آمد",
+          "transliteration": "amad",
+          "phonetic_book": "[amæd]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_012",
+      "farsi": "آموزگار",
+      "transliteration": "amuzegar",
+      "phonetic_book": "[amuzegar]",
+      "english": "teacher",
+      "page": 205,
+      "type": "word",
+      "note": "elementary-school teacher (cf. دبیر, high-school teacher)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_013",
+      "farsi": "آن",
+      "transliteration": "an",
+      "phonetic_book": "[an]",
+      "english": "that",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_014",
+      "farsi": "آنجا",
+      "transliteration": "anja",
+      "phonetic_book": "[andʒa]",
+      "english": "there",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_015",
+      "farsi": "آنها (ضمیر اشاره)",
+      "transliteration": "anha",
+      "phonetic_book": "[anha]",
+      "english": "those",
+      "page": 205,
+      "type": "word",
+      "note": "demonstrative pronoun",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_016",
+      "farsi": "آنها",
+      "transliteration": "anha",
+      "phonetic_book": "[anha]",
+      "english": "they",
+      "page": 205,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_017",
+      "farsi": "آوردن",
+      "transliteration": "avardan",
+      "phonetic_book": "[aværdæn]",
+      "english": "bring (to)",
+      "page": 206,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "آور",
+          "transliteration": "avar",
+          "phonetic_book": "[avær]"
+        },
+        "past": {
+          "farsi": "آورد",
+          "transliteration": "avard",
+          "phonetic_book": "[aværd]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_018",
+      "farsi": "آیا",
+      "transliteration": "aja",
+      "phonetic_book": "[aja]",
+      "english": "(interrogative particle)",
+      "page": 206,
+      "type": "word",
+      "note": "Yes/no question particle; no English gloss printed in the source (added)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_019",
+      "farsi": "ابر",
+      "transliteration": "abr",
+      "phonetic_book": "[æbr]",
+      "english": "cloud",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_020",
+      "farsi": "ابرو",
+      "transliteration": "abru",
+      "phonetic_book": "[æbru]",
+      "english": "eyebrow",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_021",
+      "farsi": "اتاق",
+      "transliteration": "otaq",
+      "phonetic_book": "[otaq]",
+      "english": "room",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_022",
+      "farsi": "اداره",
+      "transliteration": "edare",
+      "phonetic_book": "[edare]",
+      "english": "administration",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_023",
+      "farsi": "از",
+      "transliteration": "az",
+      "phonetic_book": "[æz]",
+      "english": "from, of",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_024",
+      "farsi": "استاد",
+      "transliteration": "ostad",
+      "phonetic_book": "[ostad]",
+      "english": "professor",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_025",
+      "farsi": "استکان",
+      "transliteration": "estekan",
+      "phonetic_book": "[estekan]",
+      "english": "cup",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_026",
+      "farsi": "استوا",
+      "transliteration": "esteva",
+      "phonetic_book": "[esteva]",
+      "english": "equator",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_027",
+      "farsi": "اسم",
+      "transliteration": "esm",
+      "phonetic_book": "[esm]",
+      "english": "name",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_028",
+      "farsi": "اسم تو چیست؟",
+      "transliteration": "esm-e to chist",
+      "phonetic_book": "[esm-e to tʃist]",
+      "english": "What is your name?",
+      "page": 206,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_029",
+      "farsi": "اضافه کنید",
+      "transliteration": "ezafe konid",
+      "phonetic_book": "[ezafe konid]",
+      "english": "Add.",
+      "page": 206,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_030",
+      "farsi": "اعداد",
+      "transliteration": "'adad",
+      "phonetic_book": "[ʔædad]",
+      "english": "numbers",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_031",
+      "farsi": "الآن",
+      "transliteration": "al'an",
+      "phonetic_book": "[alʔan]",
+      "english": "now, just",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_032",
+      "farsi": "الگو",
+      "transliteration": "olgu",
+      "phonetic_book": "[olgu]",
+      "english": "pattern",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_033",
+      "farsi": "امروز",
+      "transliteration": "emruz",
+      "phonetic_book": "[emruz]",
+      "english": "today",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_034",
+      "farsi": "امشب",
+      "transliteration": "emshab",
+      "phonetic_book": "[emʃæb]",
+      "english": "tonight",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_035",
+      "farsi": "امید",
+      "transliteration": "omid",
+      "phonetic_book": "[omid]",
+      "english": "hope",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_036",
+      "farsi": "انتخاب",
+      "transliteration": "entekhab",
+      "phonetic_book": "[entexab]",
+      "english": "choice",
+      "page": 206,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_037",
+      "farsi": "انتخاب کنید",
+      "transliteration": "entekhab konid",
+      "phonetic_book": "[entexab konid]",
+      "english": "Choose.",
+      "page": 206,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_038",
+      "farsi": "انداختن",
+      "transliteration": "andakhtan",
+      "phonetic_book": "[ændaxtæn]",
+      "english": "throw (to)",
+      "page": 206,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "انداز",
+          "transliteration": "andaz",
+          "phonetic_book": "[ændaz]"
+        },
+        "past": {
+          "farsi": "انداخت",
+          "transliteration": "andakht",
+          "phonetic_book": "[ændaxt]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_039",
+      "farsi": "انشا",
+      "transliteration": "ensha",
+      "phonetic_book": "[enʃa]",
+      "english": "composition / writing",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_040",
+      "farsi": "انواع",
+      "transliteration": "anva'",
+      "phonetic_book": "[ænvaʔ]",
+      "english": "kinds, sorts",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_041",
+      "farsi": "او",
+      "transliteration": "u",
+      "phonetic_book": "[u]",
+      "english": "he, she",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_042",
+      "farsi": "اوّل",
+      "transliteration": "avval",
+      "phonetic_book": "[ævvæl]",
+      "english": "first",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_043",
+      "farsi": "این",
+      "transliteration": "in",
+      "phonetic_book": "[in]",
+      "english": "this",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_044",
+      "farsi": "این/آن چیست؟",
+      "transliteration": "in/an chist",
+      "phonetic_book": "[in/an tʃist]",
+      "english": "What is this / that?",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_045",
+      "farsi": "این/آن کیست؟",
+      "transliteration": "in/an kist",
+      "phonetic_book": "[in/an kist]",
+      "english": "Who is he?",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_046",
+      "farsi": "اینجا",
+      "transliteration": "inja",
+      "phonetic_book": "[indʒa]",
+      "english": "here",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_047",
+      "farsi": "اینجا کجاست؟",
+      "transliteration": "inja kojast",
+      "phonetic_book": "[indʒa kodʒast]",
+      "english": "Where is here?",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_048",
+      "farsi": "اینها",
+      "transliteration": "inha",
+      "phonetic_book": "[inha]",
+      "english": "these",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_049",
+      "farsi": "با",
+      "transliteration": "ba",
+      "phonetic_book": "[ba]",
+      "english": "with",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_050",
+      "farsi": "با‌حوصله",
+      "transliteration": "ba hosele",
+      "phonetic_book": "[ba hosele]",
+      "english": "patient",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_051",
+      "farsi": "باران",
+      "transliteration": "baran",
+      "phonetic_book": "[baran]",
+      "english": "rain",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_052",
+      "farsi": "باریدن",
+      "transliteration": "baridan",
+      "phonetic_book": "[baridæn]",
+      "english": "rain (to)",
+      "page": 207,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "بار",
+          "transliteration": "bar",
+          "phonetic_book": "[bar]"
+        },
+        "past": {
+          "farsi": "بارید",
+          "transliteration": "barid",
+          "phonetic_book": "[barid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_053",
+      "farsi": "باز",
+      "transliteration": "baz",
+      "phonetic_book": "[baz]",
+      "english": "open",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_054",
+      "farsi": "بازار",
+      "transliteration": "bazar",
+      "phonetic_book": "[bazar]",
+      "english": "market",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_055",
+      "farsi": "بازرگان",
+      "transliteration": "bazargan",
+      "phonetic_book": "[bazærgan]",
+      "english": "merchant",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_056",
+      "farsi": "با‌سلیقه",
+      "transliteration": "ba saliqe",
+      "phonetic_book": "[ba sæliqe]",
+      "english": "good taste",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_057",
+      "farsi": "با شور و شادمانی",
+      "transliteration": "ba shur va shademani",
+      "phonetic_book": "[ba ʃur væ ʃademani]",
+      "english": "with joy",
+      "page": 207,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_058",
+      "farsi": "بچه",
+      "transliteration": "bachche",
+      "phonetic_book": "[bætʃtʃe]",
+      "english": "child",
+      "page": 207,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_059",
+      "farsi": "بخاری",
+      "transliteration": "bokhari",
+      "phonetic_book": "[boxari]",
+      "english": "fireplace",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_060",
+      "farsi": "بخوانید",
+      "transliteration": "bekhanid",
+      "phonetic_book": "[bexanid]",
+      "english": "Read.",
+      "page": 208,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_061",
+      "farsi": "بسته",
+      "transliteration": "baste",
+      "phonetic_book": "[bæste]",
+      "english": "closed",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_062",
+      "farsi": "بزرگ",
+      "transliteration": "bozorg",
+      "phonetic_book": "[bozorg]",
+      "english": "big",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_063",
+      "farsi": "بعد",
+      "transliteration": "ba'd",
+      "phonetic_book": "[bæʔd]",
+      "english": "after",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_064",
+      "farsi": "بگذارید",
+      "transliteration": "begozarid",
+      "phonetic_book": "[begozarid]",
+      "english": "Put.",
+      "page": 208,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_065",
+      "farsi": "بلند",
+      "transliteration": "boland",
+      "phonetic_book": "[bolænd]",
+      "english": "tall",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_066",
+      "farsi": "بله",
+      "transliteration": "bale",
+      "phonetic_book": "[bæle]",
+      "english": "yes",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_067",
+      "farsi": "بودن",
+      "transliteration": "budan",
+      "phonetic_book": "[budæn]",
+      "english": "be (to)",
+      "page": 208,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "هست",
+          "transliteration": "hast",
+          "phonetic_book": "[hæst]"
+        },
+        "past": {
+          "farsi": "بود",
+          "transliteration": "bud",
+          "phonetic_book": "[bud]"
+        }
+      },
+      "note": "Source text prints the past stem with a misprint; corrected to بود to match the phonetic",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_068",
+      "farsi": "به",
+      "transliteration": "be",
+      "phonetic_book": "[be]",
+      "english": "to",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_069",
+      "farsi": "بهار",
+      "transliteration": "bahar",
+      "phonetic_book": "[bæhar]",
+      "english": "spring",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_070",
+      "farsi": "به‌نظر من",
+      "transliteration": "be nazar-e man",
+      "phonetic_book": "[be næzær-e mæn]",
+      "english": "in my opinion, I consider",
+      "page": 208,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_071",
+      "farsi": "بیرون",
+      "transliteration": "birun",
+      "phonetic_book": "[birun]",
+      "english": "out, outside",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_072",
+      "farsi": "بیمار",
+      "transliteration": "bimar",
+      "phonetic_book": "[bimar]",
+      "english": "sick, ill",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_073",
+      "farsi": "بیمارستان",
+      "transliteration": "bimarestan",
+      "phonetic_book": "[bimarestan]",
+      "english": "hospital",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_074",
+      "farsi": "بینی",
+      "transliteration": "bini",
+      "phonetic_book": "[bini]",
+      "english": "nose",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_075",
+      "farsi": "پا",
+      "transliteration": "pa",
+      "phonetic_book": "[pa]",
+      "english": "leg",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_076",
+      "farsi": "پارسال",
+      "transliteration": "parsal",
+      "phonetic_book": "[parsal]",
+      "english": "last year",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_077",
+      "farsi": "پارک",
+      "transliteration": "park",
+      "phonetic_book": "[park]",
+      "english": "park",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_078",
+      "farsi": "پاک",
+      "transliteration": "pak",
+      "phonetic_book": "[pak]",
+      "english": "clean",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_079",
+      "farsi": "پاییز",
+      "transliteration": "pajiz",
+      "phonetic_book": "[pajiz]",
+      "english": "autumn",
+      "page": 208,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_080",
+      "farsi": "پدر",
+      "transliteration": "pedar",
+      "phonetic_book": "[pedær]",
+      "english": "father",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_081",
+      "farsi": "پدربزرگ",
+      "transliteration": "pedarbozorg",
+      "phonetic_book": "[pedærbozorg]",
+      "english": "grandfather",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_082",
+      "farsi": "پُر",
+      "transliteration": "por",
+      "phonetic_book": "[por]",
+      "english": "full",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_083",
+      "farsi": "پرستار",
+      "transliteration": "parastar",
+      "phonetic_book": "[pæræstar]",
+      "english": "nurse",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_084",
+      "farsi": "پُرشور",
+      "transliteration": "por shur",
+      "phonetic_book": "[por ʃur]",
+      "english": "energetic",
+      "page": 209,
+      "type": "word",
+      "note": "English gloss is misaligned in the source layout; assigned here",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_085",
+      "farsi": "پُر کنید",
+      "transliteration": "por konid",
+      "phonetic_book": "[por konid]",
+      "english": "Fill.",
+      "page": 209,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_086",
+      "farsi": "پزشک",
+      "transliteration": "pezeshk",
+      "phonetic_book": "[pezeʃk]",
+      "english": "physician",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_087",
+      "farsi": "پس از",
+      "transliteration": "pas az",
+      "phonetic_book": "[pæs æz]",
+      "english": "after",
+      "page": 209,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_088",
+      "farsi": "پستچی",
+      "transliteration": "post-chi",
+      "phonetic_book": "[post-tʃi]",
+      "english": "postman",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_089",
+      "farsi": "پس حالا",
+      "transliteration": "pas hala",
+      "phonetic_book": "[pæs hala]",
+      "english": "then",
+      "page": 209,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_090",
+      "farsi": "پسر",
+      "transliteration": "pesar",
+      "phonetic_book": "[pesær]",
+      "english": "boy",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_091",
+      "farsi": "پلیس",
+      "transliteration": "polis",
+      "phonetic_book": "[polis]",
+      "english": "policeman",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_092",
+      "farsi": "پنج",
+      "transliteration": "panj",
+      "phonetic_book": "[pændʒ]",
+      "english": "five",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_093",
+      "farsi": "پنجره",
+      "transliteration": "panjere",
+      "phonetic_book": "[pændʒere]",
+      "english": "window",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_094",
+      "farsi": "پنج‌شنبه",
+      "transliteration": "panj-shanbe",
+      "phonetic_book": "[pændʒ-ʃænbe]",
+      "english": "Thursday",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_095",
+      "farsi": "پنجم",
+      "transliteration": "panjom",
+      "phonetic_book": "[pændʒom]",
+      "english": "fifth",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_096",
+      "farsi": "پوشیدن",
+      "transliteration": "pushidan",
+      "phonetic_book": "[puʃidæn]",
+      "english": "wear (to)",
+      "page": 209,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "پوش",
+          "transliteration": "push",
+          "phonetic_book": "[puʃ]"
+        },
+        "past": {
+          "farsi": "پوشید",
+          "transliteration": "pushid",
+          "phonetic_book": "[puʃid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_097",
+      "farsi": "پهن",
+      "transliteration": "pahn",
+      "phonetic_book": "[pæhn]",
+      "english": "broad",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_098",
+      "farsi": "پیدا",
+      "transliteration": "pejda",
+      "phonetic_book": "[pejda]",
+      "english": "visible, apparent",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_099",
+      "farsi": "پیدا شد",
+      "transliteration": "pejda shod",
+      "phonetic_book": "[pejda ʃod]",
+      "english": "appear (to)",
+      "page": 209,
+      "type": "phrase",
+      "note": "Literally \"became visible / appeared\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_100",
+      "farsi": "پیر",
+      "transliteration": "pir",
+      "phonetic_book": "[pir]",
+      "english": "old",
+      "page": 209,
+      "type": "word",
+      "note": "Of people",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_101",
+      "farsi": "پیراهن",
+      "transliteration": "pirahan",
+      "phonetic_book": "[pirahæn]",
+      "english": "shirt",
+      "page": 209,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_102",
+      "farsi": "پیوستن",
+      "transliteration": "pejvastan",
+      "phonetic_book": "[pejvæstæn]",
+      "english": "join (to)",
+      "page": 210,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "پیوند",
+          "transliteration": "pejvand",
+          "phonetic_book": "[pejvænd]"
+        },
+        "past": {
+          "farsi": "پیوست",
+          "transliteration": "pejvast",
+          "phonetic_book": "[pejvæst]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_103",
+      "farsi": "تابان",
+      "transliteration": "taban",
+      "phonetic_book": "[taban]",
+      "english": "brilliant",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_104",
+      "farsi": "تابستان",
+      "transliteration": "tabestan",
+      "phonetic_book": "[tabestan]",
+      "english": "summer",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_105",
+      "farsi": "تاریک",
+      "transliteration": "tarik",
+      "phonetic_book": "[tarik]",
+      "english": "dark",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_106",
+      "farsi": "تپّه",
+      "transliteration": "tappe",
+      "phonetic_book": "[tæppe]",
+      "english": "hill",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_107",
+      "farsi": "تخت‌خواب",
+      "transliteration": "takht-e khab",
+      "phonetic_book": "[tæxt-e xab]",
+      "english": "bed",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_108",
+      "farsi": "تشنه",
+      "transliteration": "teshne",
+      "phonetic_book": "[teʃne]",
+      "english": "thirsty",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_109",
+      "farsi": "تصحیح کنید",
+      "transliteration": "tashih konid",
+      "phonetic_book": "[tæshih konid]",
+      "english": "Correct.",
+      "page": 210,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_110",
+      "farsi": "تصویر",
+      "transliteration": "tasvir",
+      "phonetic_book": "[tæsvir]",
+      "english": "portrait",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_111",
+      "farsi": "تعداد",
+      "transliteration": "te'dad",
+      "phonetic_book": "[teʔdad]",
+      "english": "number",
+      "page": 210,
+      "type": "word",
+      "note": "Count / quantity",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_112",
+      "farsi": "تمام کنید",
+      "transliteration": "tamam konid",
+      "phonetic_book": "[tæmam konid]",
+      "english": "Finish.",
+      "page": 210,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_113",
+      "farsi": "تمرین",
+      "transliteration": "tamrin",
+      "phonetic_book": "[tæmrin]",
+      "english": "exercise",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_114",
+      "farsi": "تمیز",
+      "transliteration": "tamiz",
+      "phonetic_book": "[tæmiz]",
+      "english": "clean",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_115",
+      "farsi": "تو",
+      "transliteration": "to",
+      "phonetic_book": "[to]",
+      "english": "you",
+      "page": 210,
+      "type": "word",
+      "note": "Informal singular",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_116",
+      "farsi": "توجه",
+      "transliteration": "tavajjoh",
+      "phonetic_book": "[tævædʒdʒoh]",
+      "english": "attention",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_117",
+      "farsi": "توجه کنید",
+      "transliteration": "tavajjoh konid",
+      "phonetic_book": "[tævædʒdʒoh konid]",
+      "english": "Pay attention.",
+      "page": 210,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_118",
+      "farsi": "تو چکاره هستی؟",
+      "transliteration": "to chekare hasti",
+      "phonetic_book": "[to tʃekare hæsti]",
+      "english": "Who are you?",
+      "page": 210,
+      "type": "phrase",
+      "note": "Literally \"What do you do (occupation)?\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_119",
+      "farsi": "تولّد",
+      "transliteration": "tavallod",
+      "phonetic_book": "[tævællod]",
+      "english": "birth",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_120",
+      "farsi": "جا",
+      "transliteration": "ja",
+      "phonetic_book": "[dʒa]",
+      "english": "place",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_121",
+      "farsi": "جالب",
+      "transliteration": "jaleb",
+      "phonetic_book": "[dʒaleb]",
+      "english": "interesting",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_122",
+      "farsi": "جایگاه",
+      "transliteration": "jajgah",
+      "phonetic_book": "[dʒajgah]",
+      "english": "position",
+      "page": 210,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_123",
+      "farsi": "جایگزین کنید",
+      "transliteration": "jajgozin konid",
+      "phonetic_book": "[dʒajgozin konid]",
+      "english": "Substitute.",
+      "page": 210,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_124",
+      "farsi": "جعبه",
+      "transliteration": "ja'be",
+      "phonetic_book": "[dʒæʔbe]",
+      "english": "box",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_125",
+      "farsi": "جلو",
+      "transliteration": "jelow",
+      "phonetic_book": "[dʒelow]",
+      "english": "front",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_126",
+      "farsi": "جمعه",
+      "transliteration": "jom'e",
+      "phonetic_book": "[dʒomʔe]",
+      "english": "Friday",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_127",
+      "farsi": "جنگل",
+      "transliteration": "jangal",
+      "phonetic_book": "[dʒængæl]",
+      "english": "forest",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_128",
+      "farsi": "جواب",
+      "transliteration": "javab",
+      "phonetic_book": "[dʒævab]",
+      "english": "answer",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_129",
+      "farsi": "جواب دهید",
+      "transliteration": "javab dahid",
+      "phonetic_book": "[dʒævab dæhid]",
+      "english": "Answer.",
+      "page": 211,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_130",
+      "farsi": "جوان",
+      "transliteration": "javan",
+      "phonetic_book": "[dʒævan]",
+      "english": "young",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_131",
+      "farsi": "جوراب",
+      "transliteration": "jurab",
+      "phonetic_book": "[dʒurab]",
+      "english": "a pair of socks, stockings",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_132",
+      "farsi": "چادر",
+      "transliteration": "chador",
+      "phonetic_book": "[tʃador]",
+      "english": "veil",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_133",
+      "farsi": "چانه",
+      "transliteration": "chane",
+      "phonetic_book": "[tʃane]",
+      "english": "chin",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_134",
+      "farsi": "چای",
+      "transliteration": "chaj",
+      "phonetic_book": "[tʃaj]",
+      "english": "tea",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_135",
+      "farsi": "چشم",
+      "transliteration": "cheshm",
+      "phonetic_book": "[tʃeʃm]",
+      "english": "eye",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_136",
+      "farsi": "چند تا",
+      "transliteration": "chand ta",
+      "phonetic_book": "[tʃænd ta]",
+      "english": "some",
+      "page": 211,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_137",
+      "farsi": "چند تا؟",
+      "transliteration": "chand ta",
+      "phonetic_book": "[tʃænd ta]",
+      "english": "how many?",
+      "page": 211,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_138",
+      "farsi": "چون",
+      "transliteration": "chon",
+      "phonetic_book": "[tʃon]",
+      "english": "because",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_139",
+      "farsi": "چه؟",
+      "transliteration": "che",
+      "phonetic_book": "[tʃe]",
+      "english": "what?",
+      "page": 211,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_140",
+      "farsi": "چهار",
+      "transliteration": "chahar",
+      "phonetic_book": "[tʃæhar]",
+      "english": "four",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_141",
+      "farsi": "چهارشنبه",
+      "transliteration": "chaharshanbe",
+      "phonetic_book": "[tʃæharʃænbe]",
+      "english": "Wednesday",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_142",
+      "farsi": "چهارم",
+      "transliteration": "chaharom",
+      "phonetic_book": "[tʃæharom]",
+      "english": "fourth",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_143",
+      "farsi": "چه رنگی",
+      "transliteration": "che rangi",
+      "phonetic_book": "[tʃe rængi]",
+      "english": "what color",
+      "page": 211,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_144",
+      "farsi": "چیزی",
+      "transliteration": "chizi",
+      "phonetic_book": "[tʃizi]",
+      "english": "something",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_145",
+      "farsi": "حال",
+      "transliteration": "hal",
+      "phonetic_book": "[hal]",
+      "english": "present",
+      "page": 211,
+      "type": "word",
+      "note": "Present tense / now",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_146",
+      "farsi": "حکایت",
+      "transliteration": "hekajat",
+      "phonetic_book": "[hekajæt]",
+      "english": "tale, story",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_147",
+      "farsi": "حیوان",
+      "transliteration": "hejvan",
+      "phonetic_book": "[hejvan]",
+      "english": "animal",
+      "page": 211,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_148",
+      "farsi": "خاک",
+      "transliteration": "khak",
+      "phonetic_book": "[xak]",
+      "english": "soil, earth",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_149",
+      "farsi": "خاله",
+      "transliteration": "khale",
+      "phonetic_book": "[xale]",
+      "english": "aunt (maternal)",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_150",
+      "farsi": "خالی",
+      "transliteration": "khali",
+      "phonetic_book": "[xali]",
+      "english": "empty",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_151",
+      "farsi": "خانم",
+      "transliteration": "khanom",
+      "phonetic_book": "[xanom]",
+      "english": "lady",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_152",
+      "farsi": "خانه",
+      "transliteration": "khane",
+      "phonetic_book": "[xane]",
+      "english": "house",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_153",
+      "farsi": "خانه‌دار",
+      "transliteration": "khane-dar",
+      "phonetic_book": "[xane-dar]",
+      "english": "housewife",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_154",
+      "farsi": "خرگوش",
+      "transliteration": "khargush",
+      "phonetic_book": "[xærguʃ]",
+      "english": "rabbit",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_155",
+      "farsi": "خریدن",
+      "transliteration": "kharidan",
+      "phonetic_book": "[xæridæn]",
+      "english": "buy (to)",
+      "page": 212,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "خر",
+          "transliteration": "khar",
+          "phonetic_book": "[xær]"
+        },
+        "past": {
+          "farsi": "خرید",
+          "transliteration": "kharid",
+          "phonetic_book": "[xærid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_156",
+      "farsi": "خسته",
+      "transliteration": "khaste",
+      "phonetic_book": "[xæste]",
+      "english": "tired",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_157",
+      "farsi": "خسته نباشید!",
+      "transliteration": "khaste nabashid",
+      "phonetic_book": "[xæste næbaʃid]",
+      "english": "Good luck! all the best!",
+      "page": 212,
+      "type": "phrase",
+      "note": "Literally \"may you not be tired\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_158",
+      "farsi": "خط",
+      "transliteration": "khat",
+      "phonetic_book": "[xæt]",
+      "english": "line",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_159",
+      "farsi": "خلاصه",
+      "transliteration": "kholase",
+      "phonetic_book": "[xolase]",
+      "english": "summary",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_160",
+      "farsi": "خندان",
+      "transliteration": "khandan",
+      "phonetic_book": "[xændan]",
+      "english": "smiling",
+      "page": 212,
+      "type": "word",
+      "note": "English gloss not printed in the source (added)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_161",
+      "farsi": "خندیدن",
+      "transliteration": "khandidan",
+      "phonetic_book": "[xændidæn]",
+      "english": "smile (to)",
+      "page": 212,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "خند",
+          "transliteration": "khand",
+          "phonetic_book": "[xænd]"
+        },
+        "past": {
+          "farsi": "خندید",
+          "transliteration": "khandid",
+          "phonetic_book": "[xændid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_162",
+      "farsi": "خواب",
+      "transliteration": "khab",
+      "phonetic_book": "[xab]",
+      "english": "sleep",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_163",
+      "farsi": "خواندن",
+      "transliteration": "khandan",
+      "phonetic_book": "[xandæn]",
+      "english": "read",
+      "page": 212,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "خوان",
+          "transliteration": "khan",
+          "phonetic_book": "[xan]"
+        },
+        "past": {
+          "farsi": "خواند",
+          "transliteration": "khand",
+          "phonetic_book": "[xand]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_164",
+      "farsi": "خواهر",
+      "transliteration": "khahar",
+      "phonetic_book": "[xahær]",
+      "english": "sister",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_165",
+      "farsi": "خوب",
+      "transliteration": "khub",
+      "phonetic_book": "[xub]",
+      "english": "good, well",
+      "page": 212,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_166",
+      "farsi": "خوردن",
+      "transliteration": "khordan",
+      "phonetic_book": "[xordæn]",
+      "english": "eat (to)",
+      "page": 213,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "خور",
+          "transliteration": "khor",
+          "phonetic_book": "[xor]"
+        },
+        "past": {
+          "farsi": "خورد",
+          "transliteration": "khord",
+          "phonetic_book": "[xord]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_167",
+      "farsi": "خورشید",
+      "transliteration": "khorshid",
+      "phonetic_book": "[xorʃid]",
+      "english": "sun",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_168",
+      "farsi": "خوشحال",
+      "transliteration": "khoshhal",
+      "phonetic_book": "[xoʃhal]",
+      "english": "glad",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_169",
+      "farsi": "خیابان",
+      "transliteration": "khijaban",
+      "phonetic_book": "[xijaban]",
+      "english": "street",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_170",
+      "farsi": "خیار",
+      "transliteration": "khijar",
+      "phonetic_book": "[xijar]",
+      "english": "cucumber",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_171",
+      "farsi": "خیر",
+      "transliteration": "khejr",
+      "phonetic_book": "[xejr]",
+      "english": "no",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_172",
+      "farsi": "خیلی",
+      "transliteration": "khejli",
+      "phonetic_book": "[xejli]",
+      "english": "very",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_173",
+      "farsi": "دادن",
+      "transliteration": "dadan",
+      "phonetic_book": "[dadæn]",
+      "english": "give (to)",
+      "page": 213,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "ده",
+          "transliteration": "dah",
+          "phonetic_book": "[dæh]"
+        },
+        "past": {
+          "farsi": "داد",
+          "transliteration": "dad",
+          "phonetic_book": "[dad]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_174",
+      "farsi": "داروخانه",
+      "transliteration": "darukhane",
+      "phonetic_book": "[daruxane]",
+      "english": "pharmacy",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_175",
+      "farsi": "داشتن",
+      "transliteration": "dashtan",
+      "phonetic_book": "[daʃtæn]",
+      "english": "have (to)",
+      "page": 213,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "دار",
+          "transliteration": "dar",
+          "phonetic_book": "[dar]"
+        },
+        "past": {
+          "farsi": "داشت",
+          "transliteration": "dasht",
+          "phonetic_book": "[daʃt]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_176",
+      "farsi": "دانش‌آموز",
+      "transliteration": "danesh-amuz",
+      "phonetic_book": "[daneʃ-amuz]",
+      "english": "student",
+      "page": 213,
+      "type": "word",
+      "note": "School student",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_177",
+      "farsi": "دانشجو",
+      "transliteration": "daneshju",
+      "phonetic_book": "[daneʃdʒu]",
+      "english": "student",
+      "page": 213,
+      "type": "word",
+      "note": "University student",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_178",
+      "farsi": "دایی",
+      "transliteration": "daji",
+      "phonetic_book": "[daji]",
+      "english": "uncle (maternal)",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_179",
+      "farsi": "دبستان",
+      "transliteration": "dabestan",
+      "phonetic_book": "[dæbestan]",
+      "english": "school",
+      "page": 213,
+      "type": "word",
+      "note": "Elementary school",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_180",
+      "farsi": "دبیر",
+      "transliteration": "dabir",
+      "phonetic_book": "[dæbir]",
+      "english": "teacher of a middle school",
+      "page": 213,
+      "type": "word",
+      "note": "Secondary-school teacher",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_181",
+      "farsi": "دبیرستان",
+      "transliteration": "dabirestan",
+      "phonetic_book": "[dæbirestan]",
+      "english": "middle school",
+      "page": 213,
+      "type": "word",
+      "note": "Secondary school",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_182",
+      "farsi": "دختر",
+      "transliteration": "dokhtar",
+      "phonetic_book": "[doxtær]",
+      "english": "girl",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_183",
+      "farsi": "در",
+      "transliteration": "dar",
+      "phonetic_book": "[dær]",
+      "english": "door",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_184",
+      "farsi": "در",
+      "transliteration": "dar",
+      "phonetic_book": "[dær]",
+      "english": "in",
+      "page": 213,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_185",
+      "farsi": "درخشان",
+      "transliteration": "darakhshan",
+      "phonetic_book": "[dæræxʃan]",
+      "english": "brilliant",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_186",
+      "farsi": "درس",
+      "transliteration": "dars",
+      "phonetic_book": "[dærs]",
+      "english": "lesson",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_187",
+      "farsi": "دَرّه",
+      "transliteration": "darre",
+      "phonetic_book": "[dærre]",
+      "english": "valley",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_188",
+      "farsi": "دست",
+      "transliteration": "dast",
+      "phonetic_book": "[dæst]",
+      "english": "hand",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_189",
+      "farsi": "دست‌کش",
+      "transliteration": "dastkesh",
+      "phonetic_book": "[dæstkeʃ]",
+      "english": "glove",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_190",
+      "farsi": "دفاع",
+      "transliteration": "defa'",
+      "phonetic_book": "[defaʔ]",
+      "english": "defense",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_191",
+      "farsi": "دفتر",
+      "transliteration": "daftar",
+      "phonetic_book": "[dæftær]",
+      "english": "notebook",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_192",
+      "farsi": "دفتر",
+      "transliteration": "daftar",
+      "phonetic_book": "[dæftær]",
+      "english": "office",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_193",
+      "farsi": "دقیقه",
+      "transliteration": "daqiqe",
+      "phonetic_book": "[dæqiqe]",
+      "english": "minute",
+      "page": 214,
+      "type": "word",
+      "note": "Source prints the gloss \"second\"; دقیقه means \"minute\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_194",
+      "farsi": "دل",
+      "transliteration": "del",
+      "phonetic_book": "[del]",
+      "english": "heart",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_195",
+      "farsi": "دنیا",
+      "transliteration": "donja",
+      "phonetic_book": "[donja]",
+      "english": "world",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_196",
+      "farsi": "دو",
+      "transliteration": "do",
+      "phonetic_book": "[do]",
+      "english": "two",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_197",
+      "farsi": "دوختن",
+      "transliteration": "dukhtan",
+      "phonetic_book": "[duxtæn]",
+      "english": "sew (to)",
+      "page": 214,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "دوز",
+          "transliteration": "duz",
+          "phonetic_book": "[duz]"
+        },
+        "past": {
+          "farsi": "دوخت",
+          "transliteration": "dukht",
+          "phonetic_book": "[duxt]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_198",
+      "farsi": "دور",
+      "transliteration": "dowr",
+      "phonetic_book": "[dowr]",
+      "english": "around",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_199",
+      "farsi": "دوست",
+      "transliteration": "dust",
+      "phonetic_book": "[dust]",
+      "english": "friend",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_200",
+      "farsi": "دوشنبه",
+      "transliteration": "doshanbe",
+      "phonetic_book": "[doʃænbe]",
+      "english": "Monday",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_201",
+      "farsi": "دوّم",
+      "transliteration": "dovvom",
+      "phonetic_book": "[dovvom]",
+      "english": "second",
+      "page": 214,
+      "type": "word",
+      "note": "Ordinal",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_202",
+      "farsi": "دویدن",
+      "transliteration": "davidan",
+      "phonetic_book": "[dævidæn]",
+      "english": "run (to)",
+      "page": 214,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "دَو",
+          "transliteration": "dav",
+          "phonetic_book": "[dæv]"
+        },
+        "past": {
+          "farsi": "دوید",
+          "transliteration": "david",
+          "phonetic_book": "[dævid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_203",
+      "farsi": "ده",
+      "transliteration": "dah",
+      "phonetic_book": "[dæh]",
+      "english": "ten",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_204",
+      "farsi": "دهم",
+      "transliteration": "dahom",
+      "phonetic_book": "[dæhom]",
+      "english": "tenth",
+      "page": 214,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_205",
+      "farsi": "دیدن",
+      "transliteration": "didan",
+      "phonetic_book": "[didæn]",
+      "english": "see (to)",
+      "page": 214,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "بین",
+          "transliteration": "bin",
+          "phonetic_book": "[bin]"
+        },
+        "past": {
+          "farsi": "دید",
+          "transliteration": "did",
+          "phonetic_book": "[did]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_206",
+      "farsi": "دیروز",
+      "transliteration": "diruz",
+      "phonetic_book": "[diruz]",
+      "english": "yesterday",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_207",
+      "farsi": "دیشب",
+      "transliteration": "dishab",
+      "phonetic_book": "[diʃæb]",
+      "english": "last night",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_208",
+      "farsi": "دیکته",
+      "transliteration": "dikte",
+      "phonetic_book": "[dikte]",
+      "english": "dictation",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_209",
+      "farsi": "را",
+      "transliteration": "ra",
+      "phonetic_book": "[ra]",
+      "english": "(direct-object marker)",
+      "page": 215,
+      "type": "word",
+      "note": "Particle marking a definite direct object; no English gloss printed in the source (added)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_210",
+      "farsi": "رادیو",
+      "transliteration": "radijo",
+      "phonetic_book": "[radijo]",
+      "english": "radio",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_211",
+      "farsi": "راهرو",
+      "transliteration": "rahro",
+      "phonetic_book": "[rahro]",
+      "english": "corridor",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_212",
+      "farsi": "رفتن",
+      "transliteration": "raftan",
+      "phonetic_book": "[ræftæn]",
+      "english": "go (to)",
+      "page": 215,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "رَو",
+          "transliteration": "rav",
+          "phonetic_book": "[ræv]"
+        },
+        "past": {
+          "farsi": "رفت",
+          "transliteration": "raft",
+          "phonetic_book": "[ræft]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_213",
+      "farsi": "رنگ",
+      "transliteration": "rang",
+      "phonetic_book": "[ræng]",
+      "english": "colo(u)r",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_214",
+      "farsi": "روباه",
+      "transliteration": "rubah",
+      "phonetic_book": "[rubah]",
+      "english": "fox",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_215",
+      "farsi": "روشن",
+      "transliteration": "roshan",
+      "phonetic_book": "[roʃæn]",
+      "english": "clear",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_216",
+      "farsi": "روی",
+      "transliteration": "ruje",
+      "phonetic_book": "[ruje]",
+      "english": "on",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_217",
+      "farsi": "ریز",
+      "transliteration": "riz",
+      "phonetic_book": "[riz]",
+      "english": "tiny",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_218",
+      "farsi": "ریشه (کلمه)",
+      "transliteration": "rishe",
+      "phonetic_book": "[riʃe]",
+      "english": "stem",
+      "page": 215,
+      "type": "word",
+      "note": "Word stem / root",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_219",
+      "farsi": "زبان",
+      "transliteration": "zaban",
+      "phonetic_book": "[zæban]",
+      "english": "language",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_220",
+      "farsi": "زرد",
+      "transliteration": "zard",
+      "phonetic_book": "[zærd]",
+      "english": "yellow",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_221",
+      "farsi": "زشت",
+      "transliteration": "zesht",
+      "phonetic_book": "[zeʃt]",
+      "english": "ugly",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_222",
+      "farsi": "زمان (دستور)",
+      "transliteration": "zaman",
+      "phonetic_book": "[zæman]",
+      "english": "tense",
+      "page": 215,
+      "type": "word",
+      "note": "Grammatical tense",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_223",
+      "farsi": "زمستان",
+      "transliteration": "zemestan",
+      "phonetic_book": "[zemestan]",
+      "english": "winter",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_224",
+      "farsi": "زن",
+      "transliteration": "zan",
+      "phonetic_book": "[zæn]",
+      "english": "woman",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_225",
+      "farsi": "زندگی",
+      "transliteration": "zendegi",
+      "phonetic_book": "[zendegi]",
+      "english": "life",
+      "page": 215,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_226",
+      "farsi": "زنگ",
+      "transliteration": "zang",
+      "phonetic_book": "[zæng]",
+      "english": "bell",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_227",
+      "farsi": "زود",
+      "transliteration": "zud",
+      "phonetic_book": "[zud]",
+      "english": "soon, early",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_228",
+      "farsi": "زیبا",
+      "transliteration": "ziba",
+      "phonetic_book": "[ziba]",
+      "english": "beautiful",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_229",
+      "farsi": "زیر",
+      "transliteration": "zir",
+      "phonetic_book": "[zir]",
+      "english": "under",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_230",
+      "farsi": "زیرک",
+      "transliteration": "zirak",
+      "phonetic_book": "[ziræk]",
+      "english": "clever",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_231",
+      "farsi": "ساختن",
+      "transliteration": "sakhtan",
+      "phonetic_book": "[saxtæn]",
+      "english": "make (to)",
+      "page": 216,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "ساز",
+          "transliteration": "saz",
+          "phonetic_book": "[saz]"
+        },
+        "past": {
+          "farsi": "ساخت",
+          "transliteration": "sakht",
+          "phonetic_book": "[saxt]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_232",
+      "farsi": "ساده",
+      "transliteration": "sade",
+      "phonetic_book": "[sade]",
+      "english": "simple",
+      "page": 216,
+      "type": "word",
+      "note": "English gloss not printed in the source (added)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_233",
+      "farsi": "سال",
+      "transliteration": "sal",
+      "phonetic_book": "[sal]",
+      "english": "year",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_234",
+      "farsi": "سالم",
+      "transliteration": "salem",
+      "phonetic_book": "[salem]",
+      "english": "healthy",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_235",
+      "farsi": "سبز",
+      "transliteration": "sabz",
+      "phonetic_book": "[sæbz]",
+      "english": "green",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_236",
+      "farsi": "سبزی",
+      "transliteration": "sabzi",
+      "phonetic_book": "[sæbzi]",
+      "english": "vegetable",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_237",
+      "farsi": "سبُک",
+      "transliteration": "sabok",
+      "phonetic_book": "[sæbok]",
+      "english": "light",
+      "page": 216,
+      "type": "word",
+      "note": "Light in weight",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_238",
+      "farsi": "ستاره",
+      "transliteration": "setare",
+      "phonetic_book": "[setare]",
+      "english": "star",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_239",
+      "farsi": "ستارگان",
+      "transliteration": "setaregan",
+      "phonetic_book": "[setaregan]",
+      "english": "stars",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_240",
+      "farsi": "سَر",
+      "transliteration": "sar",
+      "phonetic_book": "[sær]",
+      "english": "head",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_241",
+      "farsi": "سراسر",
+      "transliteration": "sarasar",
+      "phonetic_book": "[særasær]",
+      "english": "everywhere, throughout",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_242",
+      "farsi": "سرانجام",
+      "transliteration": "saranjam",
+      "phonetic_book": "[særændʒam]",
+      "english": "at last",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_243",
+      "farsi": "سرباز",
+      "transliteration": "sarbaz",
+      "phonetic_book": "[særbaz]",
+      "english": "soldier",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_244",
+      "farsi": "سرد",
+      "transliteration": "sard",
+      "phonetic_book": "[særd]",
+      "english": "cold",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_245",
+      "farsi": "سفید",
+      "transliteration": "sefid",
+      "phonetic_book": "[sefid]",
+      "english": "white",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_246",
+      "farsi": "سلام",
+      "transliteration": "salam",
+      "phonetic_book": "[sælam]",
+      "english": "hello, salute",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_247",
+      "farsi": "سنگین",
+      "transliteration": "sangin",
+      "phonetic_book": "[sængin]",
+      "english": "heavy",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_248",
+      "farsi": "سؤال",
+      "transliteration": "so'al",
+      "phonetic_book": "[soʔal]",
+      "english": "question",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_249",
+      "farsi": "سؤالی",
+      "transliteration": "so'ali",
+      "phonetic_book": "[soʔali]",
+      "english": "interrogative",
+      "page": 216,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_250",
+      "farsi": "سوزن",
+      "transliteration": "suzan",
+      "phonetic_book": "[suzæn]",
+      "english": "needle",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_251",
+      "farsi": "سوّم",
+      "transliteration": "sevvom",
+      "phonetic_book": "[sevvom]",
+      "english": "third",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_252",
+      "farsi": "سه",
+      "transliteration": "se",
+      "phonetic_book": "[se]",
+      "english": "three",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_253",
+      "farsi": "سه‌شنبه",
+      "transliteration": "seshanbe",
+      "phonetic_book": "[seʃænbe]",
+      "english": "Tuesday",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_254",
+      "farsi": "سیاه",
+      "transliteration": "sijah",
+      "phonetic_book": "[sijah]",
+      "english": "black",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_255",
+      "farsi": "سیب",
+      "transliteration": "sib",
+      "phonetic_book": "[sib]",
+      "english": "apple",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_256",
+      "farsi": "شاعر",
+      "transliteration": "sha'er",
+      "phonetic_book": "[ʃaʔer]",
+      "english": "poet",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_257",
+      "farsi": "شانه",
+      "transliteration": "shane",
+      "phonetic_book": "[ʃane]",
+      "english": "comb",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_258",
+      "farsi": "شجاع",
+      "transliteration": "shoja'",
+      "phonetic_book": "[ʃodʒaʔ]",
+      "english": "brave",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_259",
+      "farsi": "شدن",
+      "transliteration": "shodan",
+      "phonetic_book": "[ʃodæn]",
+      "english": "become (to)",
+      "page": 217,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "شَو",
+          "transliteration": "shav",
+          "phonetic_book": "[ʃæv]"
+        },
+        "past": {
+          "farsi": "شد",
+          "transliteration": "shod",
+          "phonetic_book": "[ʃod]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_260",
+      "farsi": "شستن",
+      "transliteration": "shostan",
+      "phonetic_book": "[ʃostæn]",
+      "english": "wash (to)",
+      "page": 217,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "شوی",
+          "transliteration": "shui",
+          "phonetic_book": "[ʃui]"
+        },
+        "past": {
+          "farsi": "شست",
+          "transliteration": "shost",
+          "phonetic_book": "[ʃost]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_261",
+      "farsi": "شش",
+      "transliteration": "shesh",
+      "phonetic_book": "[ʃeʃ]",
+      "english": "six",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_262",
+      "farsi": "ششم",
+      "transliteration": "sheshom",
+      "phonetic_book": "[ʃeʃom]",
+      "english": "sixth",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_263",
+      "farsi": "شعر",
+      "transliteration": "she'r",
+      "phonetic_book": "[ʃeʔr]",
+      "english": "poem",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_264",
+      "farsi": "شکل",
+      "transliteration": "shekl",
+      "phonetic_book": "[ʃekl]",
+      "english": "form",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_265",
+      "farsi": "شلوار",
+      "transliteration": "shalvar",
+      "phonetic_book": "[ʃælvar]",
+      "english": "trousers",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_266",
+      "farsi": "شما",
+      "transliteration": "shoma",
+      "phonetic_book": "[ʃoma]",
+      "english": "you",
+      "page": 217,
+      "type": "word",
+      "note": "Plural / formal",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_267",
+      "farsi": "شمع",
+      "transliteration": "sham'",
+      "phonetic_book": "[ʃæmʔ]",
+      "english": "candle",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_268",
+      "farsi": "شناسه",
+      "transliteration": "shenase",
+      "phonetic_book": "[ʃenase]",
+      "english": "termination",
+      "page": 217,
+      "type": "word",
+      "note": "Verb personal ending",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_269",
+      "farsi": "شنبه",
+      "transliteration": "shanbe",
+      "phonetic_book": "[ʃænbe]",
+      "english": "Saturday",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_270",
+      "farsi": "شهر",
+      "transliteration": "shahr",
+      "phonetic_book": "[ʃæhr]",
+      "english": "city",
+      "page": 217,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_271",
+      "farsi": "شیر",
+      "transliteration": "shir",
+      "phonetic_book": "[ʃir]",
+      "english": "lion",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_272",
+      "farsi": "شیک",
+      "transliteration": "shik",
+      "phonetic_book": "[ʃik]",
+      "english": "smart",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_273",
+      "farsi": "صابون",
+      "transliteration": "sabun",
+      "phonetic_book": "[sabun]",
+      "english": "soap",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_274",
+      "farsi": "صبحانه",
+      "transliteration": "sobhane",
+      "phonetic_book": "[sobhane]",
+      "english": "breakfast",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_275",
+      "farsi": "صحیح",
+      "transliteration": "sahih",
+      "phonetic_book": "[sæhih]",
+      "english": "correct",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_276",
+      "farsi": "صدا",
+      "transliteration": "seda",
+      "phonetic_book": "[seda]",
+      "english": "sound",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_277",
+      "farsi": "صرف",
+      "transliteration": "sarf",
+      "phonetic_book": "[særf]",
+      "english": "conjugation",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_278",
+      "farsi": "صرف کنید",
+      "transliteration": "sarf konid",
+      "phonetic_book": "[særf konid]",
+      "english": "Conjugate.",
+      "page": 218,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_279",
+      "farsi": "صندلی",
+      "transliteration": "sandali",
+      "phonetic_book": "[sændæli]",
+      "english": "chair",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_280",
+      "farsi": "صورت",
+      "transliteration": "surat",
+      "phonetic_book": "[suræt]",
+      "english": "face",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_281",
+      "farsi": "ظرف",
+      "transliteration": "zarf",
+      "phonetic_book": "[zærf]",
+      "english": "vessel",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_282",
+      "farsi": "ظهر",
+      "transliteration": "zohr",
+      "phonetic_book": "[zohr]",
+      "english": "noon",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_283",
+      "farsi": "عاشق",
+      "transliteration": "'asheq",
+      "phonetic_book": "[ʔaʃeq]",
+      "english": "enamored",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_284",
+      "farsi": "عالی",
+      "transliteration": "'ali",
+      "phonetic_book": "[ʔali]",
+      "english": "excellent",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_285",
+      "farsi": "عدد",
+      "transliteration": "'adad",
+      "phonetic_book": "[ʔædæd]",
+      "english": "number",
+      "page": 218,
+      "type": "word",
+      "note": "Numeral",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_286",
+      "farsi": "عروسک",
+      "transliteration": "'arusak",
+      "phonetic_book": "[ʔærusæk]",
+      "english": "doll",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_287",
+      "farsi": "عسل",
+      "transliteration": "'asal",
+      "phonetic_book": "[ʔæsæl]",
+      "english": "honey",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_288",
+      "farsi": "عقاب",
+      "transliteration": "'oqab",
+      "phonetic_book": "[ʔoqab]",
+      "english": "eagle",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_289",
+      "farsi": "عکس",
+      "transliteration": "'aks",
+      "phonetic_book": "[ʔæks]",
+      "english": "picture",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_290",
+      "farsi": "علاقه",
+      "transliteration": "'alaqe",
+      "phonetic_book": "[ʔælaqe]",
+      "english": "interest",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_291",
+      "farsi": "علوم",
+      "transliteration": "'olum",
+      "phonetic_book": "[ʔolum]",
+      "english": "sciences",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_292",
+      "farsi": "عمو",
+      "transliteration": "'amu",
+      "phonetic_book": "[ʔæmu]",
+      "english": "uncle (paternal)",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_293",
+      "farsi": "عمه",
+      "transliteration": "'amme",
+      "phonetic_book": "[ʔæmme]",
+      "english": "aunt (paternal)",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_294",
+      "farsi": "غلط",
+      "transliteration": "qalat",
+      "phonetic_book": "[qælæt]",
+      "english": "mistake",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_295",
+      "farsi": "فارسی",
+      "transliteration": "farsi",
+      "phonetic_book": "[farsi]",
+      "english": "Persian",
+      "page": 218,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_296",
+      "farsi": "فاعل",
+      "transliteration": "fa'el",
+      "phonetic_book": "[faʔel]",
+      "english": "subject",
+      "page": 219,
+      "type": "word",
+      "note": "Grammatical subject",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_297",
+      "farsi": "فردا",
+      "transliteration": "farda",
+      "phonetic_book": "[færda]",
+      "english": "tomorrow",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_298",
+      "farsi": "فصل",
+      "transliteration": "fasl",
+      "phonetic_book": "[fæsl]",
+      "english": "season",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_299",
+      "farsi": "فعل",
+      "transliteration": "fe'l",
+      "phonetic_book": "[feʔl]",
+      "english": "verb",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_300",
+      "farsi": "فکر",
+      "transliteration": "fekr",
+      "phonetic_book": "[fekr]",
+      "english": "thought",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_301",
+      "farsi": "فیزیک",
+      "transliteration": "fizik",
+      "phonetic_book": "[fizik]",
+      "english": "physics",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_302",
+      "farsi": "فیل",
+      "transliteration": "fil",
+      "phonetic_book": "[fil]",
+      "english": "elephant",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_303",
+      "farsi": "قدیمی",
+      "transliteration": "qadimi",
+      "phonetic_book": "[qædimi]",
+      "english": "old",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_304",
+      "farsi": "قرمز",
+      "transliteration": "qermez",
+      "phonetic_book": "[qermez]",
+      "english": "red",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_305",
+      "farsi": "قشنگ",
+      "transliteration": "qashangg",
+      "phonetic_book": "[qæʃæŋg]",
+      "english": "pretty, beautiful",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_306",
+      "farsi": "قلم",
+      "transliteration": "qalam",
+      "phonetic_book": "[qælæm]",
+      "english": "pen",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_307",
+      "farsi": "قهوه‌ای",
+      "transliteration": "qahveji",
+      "phonetic_book": "[qæhveji]",
+      "english": "brown",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_308",
+      "farsi": "کار",
+      "transliteration": "kar",
+      "phonetic_book": "[kar]",
+      "english": "work",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_309",
+      "farsi": "کارخانه",
+      "transliteration": "karkhane",
+      "phonetic_book": "[karxane]",
+      "english": "factory",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_310",
+      "farsi": "کامل",
+      "transliteration": "kamel",
+      "phonetic_book": "[kamel]",
+      "english": "complete",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_311",
+      "farsi": "کامل کنید",
+      "transliteration": "kamel konid",
+      "phonetic_book": "[kamel konid]",
+      "english": "Complete.",
+      "page": 219,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_312",
+      "farsi": "کبوتر",
+      "transliteration": "kabutar",
+      "phonetic_book": "[kæbutær]",
+      "english": "pigeon",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_313",
+      "farsi": "کُت",
+      "transliteration": "kot",
+      "phonetic_book": "[kot]",
+      "english": "coat",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_314",
+      "farsi": "کتاب",
+      "transliteration": "ketab",
+      "phonetic_book": "[ketab]",
+      "english": "book",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_315",
+      "farsi": "کتابخانه",
+      "transliteration": "ketabkhane",
+      "phonetic_book": "[ketabxane]",
+      "english": "library",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_316",
+      "farsi": "کجا؟",
+      "transliteration": "koja",
+      "phonetic_book": "[koja]",
+      "english": "where?",
+      "page": 219,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_317",
+      "farsi": "کشیدن",
+      "transliteration": "keshidan",
+      "phonetic_book": "[keʃidæn]",
+      "english": "draw (to)",
+      "page": 219,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "کش",
+          "transliteration": "kesh",
+          "phonetic_book": "[keʃ]"
+        },
+        "past": {
+          "farsi": "کشید",
+          "transliteration": "keshid",
+          "phonetic_book": "[keʃid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_318",
+      "farsi": "کفش",
+      "transliteration": "kafsh",
+      "phonetic_book": "[kæfʃ]",
+      "english": "shoe",
+      "page": 219,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_319",
+      "farsi": "کلاس",
+      "transliteration": "kelas",
+      "phonetic_book": "[kelas]",
+      "english": "class",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_320",
+      "farsi": "کلمه",
+      "transliteration": "kalame",
+      "phonetic_book": "[kælæme]",
+      "english": "word",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_321",
+      "farsi": "کلید",
+      "transliteration": "kelid",
+      "phonetic_book": "[kelid]",
+      "english": "key",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_322",
+      "farsi": "کوتاه",
+      "transliteration": "kutah",
+      "phonetic_book": "[kutah]",
+      "english": "short",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_323",
+      "farsi": "کوچک",
+      "transliteration": "kuchak",
+      "phonetic_book": "[kutʃæk]",
+      "english": "small",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_324",
+      "farsi": "کوچه",
+      "transliteration": "kuche",
+      "phonetic_book": "[kutʃe]",
+      "english": "alley",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_325",
+      "farsi": "کهنه",
+      "transliteration": "kohne",
+      "phonetic_book": "[kohne]",
+      "english": "old",
+      "page": 220,
+      "type": "word",
+      "note": "Of things",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_326",
+      "farsi": "کیک",
+      "transliteration": "kejk",
+      "phonetic_book": "[kejk]",
+      "english": "cake",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_327",
+      "farsi": "گذشته",
+      "transliteration": "gozashte",
+      "phonetic_book": "[gozæʃte]",
+      "english": "past",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_328",
+      "farsi": "گذشته",
+      "transliteration": "gozashte",
+      "phonetic_book": "[gozæʃte]",
+      "english": "last",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_329",
+      "farsi": "گِرد",
+      "transliteration": "gerd",
+      "phonetic_book": "[gerd]",
+      "english": "around",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_330",
+      "farsi": "گردن‌بند",
+      "transliteration": "gardanband",
+      "phonetic_book": "[gærdænbænd]",
+      "english": "necklace",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_331",
+      "farsi": "گرسنه",
+      "transliteration": "gorosne",
+      "phonetic_book": "[gorosne]",
+      "english": "hungry",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_332",
+      "farsi": "گرفتار",
+      "transliteration": "gereftar",
+      "phonetic_book": "[gereftar]",
+      "english": "busy",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_333",
+      "farsi": "گرفتن",
+      "transliteration": "gereftan",
+      "phonetic_book": "[gereftæn]",
+      "english": "take (to)",
+      "page": 220,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "گیر",
+          "transliteration": "gir",
+          "phonetic_book": "[gir]"
+        },
+        "past": {
+          "farsi": "گرفت",
+          "transliteration": "gereft",
+          "phonetic_book": "[gereft]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_334",
+      "farsi": "گرگ",
+      "transliteration": "gorg",
+      "phonetic_book": "[gorg]",
+      "english": "wolf",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_335",
+      "farsi": "گرم",
+      "transliteration": "garm",
+      "phonetic_book": "[gærm]",
+      "english": "warm, hot",
+      "page": 220,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_336",
+      "farsi": "گریستن",
+      "transliteration": "geristan",
+      "phonetic_book": "[geristæn]",
+      "english": "weep (to)",
+      "page": 220,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "گری",
+          "transliteration": "gerj",
+          "phonetic_book": "[gerj]"
+        },
+        "past": {
+          "farsi": "گریست",
+          "transliteration": "gerist",
+          "phonetic_book": "[gerist]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_337",
+      "farsi": "گفتن",
+      "transliteration": "goftan",
+      "phonetic_book": "[goftæn]",
+      "english": "tell (to)",
+      "page": 220,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "گوی",
+          "transliteration": "guj",
+          "phonetic_book": "[guj]"
+        },
+        "past": {
+          "farsi": "گفت",
+          "transliteration": "goft",
+          "phonetic_book": "[goft]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_338",
+      "farsi": "گُل",
+      "transliteration": "gol",
+      "phonetic_book": "[gol]",
+      "english": "flower",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_339",
+      "farsi": "گلابی",
+      "transliteration": "golabi",
+      "phonetic_book": "[golabi]",
+      "english": "pear",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_340",
+      "farsi": "گلدان",
+      "transliteration": "goldan",
+      "phonetic_book": "[goldan]",
+      "english": "flowerpot, vase",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_341",
+      "farsi": "گلِ سر",
+      "transliteration": "gol-e-sar",
+      "phonetic_book": "[gol-e-sær]",
+      "english": "hairpin",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_342",
+      "farsi": "گنجشک",
+      "transliteration": "gonjeshk",
+      "phonetic_book": "[gondʒeʃk]",
+      "english": "sparrow",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_343",
+      "farsi": "گوجه",
+      "transliteration": "goje",
+      "phonetic_book": "[godʒe]",
+      "english": "greengage",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_344",
+      "farsi": "گوش",
+      "transliteration": "gush",
+      "phonetic_book": "[guʃ]",
+      "english": "ear",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_345",
+      "farsi": "گوشت",
+      "transliteration": "gusht",
+      "phonetic_book": "[guʃt]",
+      "english": "meat",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_346",
+      "farsi": "گیلاس",
+      "transliteration": "gilas",
+      "phonetic_book": "[gilas]",
+      "english": "cherry",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_347",
+      "farsi": "لب",
+      "transliteration": "lab",
+      "phonetic_book": "[læb]",
+      "english": "lip",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_348",
+      "farsi": "لوازم",
+      "transliteration": "lavazem",
+      "phonetic_book": "[lævazem]",
+      "english": "necessaries",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_349",
+      "farsi": "لیوان",
+      "transliteration": "livan",
+      "phonetic_book": "[livan]",
+      "english": "glass",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_350",
+      "farsi": "ما",
+      "transliteration": "ma",
+      "phonetic_book": "[ma]",
+      "english": "we",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_351",
+      "farsi": "مادر",
+      "transliteration": "madar",
+      "phonetic_book": "[madær]",
+      "english": "mother",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_352",
+      "farsi": "مادربزرگ",
+      "transliteration": "madarbozorg",
+      "phonetic_book": "[madærbozorg]",
+      "english": "grandmother",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_353",
+      "farsi": "ماشین",
+      "transliteration": "mashin",
+      "phonetic_book": "[maʃin]",
+      "english": "car",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_354",
+      "farsi": "مامان",
+      "transliteration": "maman",
+      "phonetic_book": "[maman]",
+      "english": "mama",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_355",
+      "farsi": "ماندن",
+      "transliteration": "mandan",
+      "phonetic_book": "[mandæn]",
+      "english": "rest (to)",
+      "page": 221,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "مان",
+          "transliteration": "man",
+          "phonetic_book": "[man]"
+        },
+        "past": {
+          "farsi": "ماند",
+          "transliteration": "mand",
+          "phonetic_book": "[mand]"
+        }
+      },
+      "note": "Also \"to stay, remain\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_356",
+      "farsi": "مانند",
+      "transliteration": "manand",
+      "phonetic_book": "[mænænd]",
+      "english": "example",
+      "page": 221,
+      "type": "word",
+      "note": "Also \"like, similar to\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_357",
+      "farsi": "ماه",
+      "transliteration": "mah",
+      "phonetic_book": "[mah]",
+      "english": "month",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_358",
+      "farsi": "ماهی",
+      "transliteration": "mahi",
+      "phonetic_book": "[mahi]",
+      "english": "fish",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_359",
+      "farsi": "مایع",
+      "transliteration": "maje'",
+      "phonetic_book": "[majeʔ]",
+      "english": "liquid",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_360",
+      "farsi": "متن",
+      "transliteration": "matn",
+      "phonetic_book": "[mætn]",
+      "english": "text",
+      "page": 221,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_361",
+      "farsi": "مثل",
+      "transliteration": "mesl",
+      "phonetic_book": "[mesl]",
+      "english": "example",
+      "page": 222,
+      "type": "word",
+      "note": "Also \"like\"",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_362",
+      "farsi": "مداد",
+      "transliteration": "medad",
+      "phonetic_book": "[medad]",
+      "english": "pencil",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_363",
+      "farsi": "مدرسه",
+      "transliteration": "madrese",
+      "phonetic_book": "[mædrese]",
+      "english": "school",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_364",
+      "farsi": "مدیر",
+      "transliteration": "modir",
+      "phonetic_book": "[modir]",
+      "english": "director",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_365",
+      "farsi": "مرتّب",
+      "transliteration": "morattab",
+      "phonetic_book": "[morættæb]",
+      "english": "regular",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_366",
+      "farsi": "مرد",
+      "transliteration": "mard",
+      "phonetic_book": "[mærd]",
+      "english": "man",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_367",
+      "farsi": "مزه",
+      "transliteration": "mazze",
+      "phonetic_book": "[mæzze]",
+      "english": "taste",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_368",
+      "farsi": "مصدر",
+      "transliteration": "masdar",
+      "phonetic_book": "[mæsdær]",
+      "english": "infinitive",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_369",
+      "farsi": "معروف",
+      "transliteration": "ma'ruf",
+      "phonetic_book": "[mæʔruf]",
+      "english": "famous",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_370",
+      "farsi": "معلّم",
+      "transliteration": "mo'allem",
+      "phonetic_book": "[moʔællem]",
+      "english": "teacher",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_371",
+      "farsi": "مقداری",
+      "transliteration": "meqdari",
+      "phonetic_book": "[meqdari]",
+      "english": "small quantities",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_372",
+      "farsi": "من",
+      "transliteration": "man",
+      "phonetic_book": "[mæn]",
+      "english": "I",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_373",
+      "farsi": "منتظر",
+      "transliteration": "montazer",
+      "phonetic_book": "[montæzer]",
+      "english": "waiting",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_374",
+      "farsi": "منفی",
+      "transliteration": "manfi",
+      "phonetic_book": "[mænfi]",
+      "english": "negative",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_375",
+      "farsi": "موضوع",
+      "transliteration": "mozu'",
+      "phonetic_book": "[mozuʔ]",
+      "english": "subject",
+      "page": 222,
+      "type": "word",
+      "note": "Topic / theme",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_376",
+      "farsi": "مهربان",
+      "transliteration": "mehraban",
+      "phonetic_book": "[mehræban]",
+      "english": "kind",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_377",
+      "farsi": "مهمان",
+      "transliteration": "mehman",
+      "phonetic_book": "[mehman]",
+      "english": "guest",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_378",
+      "farsi": "میز",
+      "transliteration": "miz",
+      "phonetic_book": "[miz]",
+      "english": "table",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_379",
+      "farsi": "میوه",
+      "transliteration": "mive",
+      "phonetic_book": "[mive]",
+      "english": "fruit",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_380",
+      "farsi": "ناراحت",
+      "transliteration": "narahat",
+      "phonetic_book": "[narahæt]",
+      "english": "sad, upset",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_381",
+      "farsi": "نارنجی",
+      "transliteration": "naranji",
+      "phonetic_book": "[narændʒi]",
+      "english": "orange",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_382",
+      "farsi": "ناگهان",
+      "transliteration": "nagahan",
+      "phonetic_book": "[nagæhan]",
+      "english": "suddenly",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_383",
+      "farsi": "نامه",
+      "transliteration": "name",
+      "phonetic_book": "[name]",
+      "english": "letter",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_384",
+      "farsi": "نان",
+      "transliteration": "nan",
+      "phonetic_book": "[nan]",
+      "english": "bread",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_385",
+      "farsi": "نانوا",
+      "transliteration": "nanva",
+      "phonetic_book": "[nanva]",
+      "english": "baker",
+      "page": 222,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_386",
+      "farsi": "ناهار",
+      "transliteration": "nahar",
+      "phonetic_book": "[nahar]",
+      "english": "lunch",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_387",
+      "farsi": "نزدیک",
+      "transliteration": "nazdik",
+      "phonetic_book": "[næzdik]",
+      "english": "near",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_388",
+      "farsi": "نعناع",
+      "transliteration": "na'na'",
+      "phonetic_book": "[næʔnaʔ]",
+      "english": "spearmint",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_389",
+      "farsi": "نفر",
+      "transliteration": "nafar",
+      "phonetic_book": "[næfær]",
+      "english": "person",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_390",
+      "farsi": "نقّاشی",
+      "transliteration": "naqqashi",
+      "phonetic_book": "[næqqaʃi]",
+      "english": "painting",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_391",
+      "farsi": "نقش",
+      "transliteration": "naqsh",
+      "phonetic_book": "[næqʃ]",
+      "english": "design, trace",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_392",
+      "farsi": "نم‌نم",
+      "transliteration": "nam nam",
+      "phonetic_book": "[næm næm]",
+      "english": "drizzle",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_393",
+      "farsi": "نماز",
+      "transliteration": "namaz",
+      "phonetic_book": "[næmaz]",
+      "english": "(ritual prayer)",
+      "page": 223,
+      "type": "word",
+      "note": "English gloss not printed in the source (added)",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_394",
+      "farsi": "نمناک",
+      "transliteration": "namnak",
+      "phonetic_book": "[næmnak]",
+      "english": "humid",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_395",
+      "farsi": "نو",
+      "transliteration": "no",
+      "phonetic_book": "[no]",
+      "english": "new",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_396",
+      "farsi": "نور",
+      "transliteration": "nur",
+      "phonetic_book": "[nur]",
+      "english": "light",
+      "page": 223,
+      "type": "word",
+      "note": "Illumination",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_397",
+      "farsi": "نوشتن",
+      "transliteration": "nevashtan",
+      "phonetic_book": "[nevæʃtæn]",
+      "english": "write (to)",
+      "page": 223,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "نویس",
+          "transliteration": "nevis",
+          "phonetic_book": "[nevis]"
+        },
+        "past": {
+          "farsi": "نوشت",
+          "transliteration": "nevasht",
+          "phonetic_book": "[nevæʃt]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_398",
+      "farsi": "نوشیدن",
+      "transliteration": "nushidan",
+      "phonetic_book": "[nuʃidæn]",
+      "english": "drink (to)",
+      "page": 223,
+      "type": "verb",
+      "verb_stems": {
+        "present": {
+          "farsi": "نوش",
+          "transliteration": "nush",
+          "phonetic_book": "[nuʃ]"
+        },
+        "past": {
+          "farsi": "نوشید",
+          "transliteration": "nushid",
+          "phonetic_book": "[nuʃid]"
+        }
+      },
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_399",
+      "farsi": "نُه",
+      "transliteration": "noh",
+      "phonetic_book": "[noh]",
+      "english": "nine",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_400",
+      "farsi": "نهم",
+      "transliteration": "nohom",
+      "phonetic_book": "[nohom]",
+      "english": "ninth",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_401",
+      "farsi": "نیرومند",
+      "transliteration": "nirumand",
+      "phonetic_book": "[nirumænd]",
+      "english": "powerful",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_402",
+      "farsi": "وَ",
+      "transliteration": "va",
+      "phonetic_book": "[væ]",
+      "english": "and",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_403",
+      "farsi": "وارد کنید",
+      "transliteration": "vared konid",
+      "phonetic_book": "[væred konid]",
+      "english": "Enter.",
+      "page": 223,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_404",
+      "farsi": "واشد",
+      "transliteration": "vashod",
+      "phonetic_book": "[vaʃod]",
+      "english": "It opened.",
+      "page": 223,
+      "type": "word",
+      "note": "Source prints \"It was opend\"; corrected",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_405",
+      "farsi": "وجود دارد",
+      "transliteration": "vojud darad",
+      "phonetic_book": "[vodʒud daræd]",
+      "english": "there is, there are",
+      "page": 223,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_406",
+      "farsi": "وقتی",
+      "transliteration": "vaqti",
+      "phonetic_book": "[væqti]",
+      "english": "when",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_407",
+      "farsi": "ولی",
+      "transliteration": "vali",
+      "phonetic_book": "[væli]",
+      "english": "but",
+      "page": 223,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_408",
+      "farsi": "هدیه",
+      "transliteration": "hadije",
+      "phonetic_book": "[hædije]",
+      "english": "present",
+      "page": 224,
+      "type": "word",
+      "note": "Gift",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_409",
+      "farsi": "هرکس",
+      "transliteration": "harkas",
+      "phonetic_book": "[hærkæs]",
+      "english": "everybody, everyone",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_410",
+      "farsi": "هشت",
+      "transliteration": "hasht",
+      "phonetic_book": "[hæʃt]",
+      "english": "eight",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_411",
+      "farsi": "هشتم",
+      "transliteration": "hashtom",
+      "phonetic_book": "[hæʃtom]",
+      "english": "eighth",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_412",
+      "farsi": "هفت",
+      "transliteration": "haft",
+      "phonetic_book": "[hæft]",
+      "english": "seven",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_413",
+      "farsi": "هفتم",
+      "transliteration": "haftom",
+      "phonetic_book": "[hæftom]",
+      "english": "seventh",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_414",
+      "farsi": "هفته",
+      "transliteration": "hafte",
+      "phonetic_book": "[hæfte]",
+      "english": "week",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_415",
+      "farsi": "هفتهٔ گذشته",
+      "transliteration": "hafte-je gozashte",
+      "phonetic_book": "[hæfte-je gozæʃte]",
+      "english": "last week",
+      "page": 224,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_416",
+      "farsi": "هم",
+      "transliteration": "ham",
+      "phonetic_book": "[hæm]",
+      "english": "so, too, also",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_417",
+      "farsi": "همچنین",
+      "transliteration": "ham-chenin",
+      "phonetic_book": "[hæm-tʃenin]",
+      "english": "so, too, also",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_418",
+      "farsi": "همسایه",
+      "transliteration": "hamsaje",
+      "phonetic_book": "[hæmsaje]",
+      "english": "neighbo(u)r",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_419",
+      "farsi": "همسر",
+      "transliteration": "hamsar",
+      "phonetic_book": "[hæmsær]",
+      "english": "spouse",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_420",
+      "farsi": "همکار",
+      "transliteration": "hamkar",
+      "phonetic_book": "[hæmkar]",
+      "english": "colleague",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_421",
+      "farsi": "همه",
+      "transliteration": "hame",
+      "phonetic_book": "[hæme]",
+      "english": "all",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_422",
+      "farsi": "هوا",
+      "transliteration": "hava",
+      "phonetic_book": "[hæva]",
+      "english": "air",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_423",
+      "farsi": "هیچ‌کس",
+      "transliteration": "hich-kas",
+      "phonetic_book": "[hitʃ-kæs]",
+      "english": "no one",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_424",
+      "farsi": "یک",
+      "transliteration": "jek",
+      "phonetic_book": "[jek]",
+      "english": "a, one",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_425",
+      "farsi": "یک جفت",
+      "transliteration": "jek joft",
+      "phonetic_book": "[jek dʒoft]",
+      "english": "a pair of",
+      "page": 224,
+      "type": "phrase",
+      "audio": null,
+      "image": null
+    },
+    {
+      "id": "supp_426",
+      "farsi": "یک‌شنبه",
+      "transliteration": "jekshanbe",
+      "phonetic_book": "[jekʃænbe]",
+      "english": "Sunday",
+      "page": 224,
+      "type": "word",
+      "audio": null,
+      "image": null
+    }
+  ]
+}

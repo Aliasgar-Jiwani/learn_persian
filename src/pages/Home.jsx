@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import { chapters } from '../data/chapters';
+import supplementary from '../data/chapters/supplementary_farsi.json';
 import { useProgress } from '../hooks/useProgress';
-import { ChevronRight, CheckCircle2, BookOpen } from 'lucide-react';
+import { ChevronRight, CheckCircle2, BookOpen, BookMarked } from 'lucide-react';
 import './Home.css';
 
 function ChapterCard({ chapter }) {
@@ -78,6 +79,11 @@ export default function Home() {
                 <span className="home-header__stat-num">5</span>
                 <span className="home-header__stat-label">Sections Each</span>
               </div>
+              <div className="home-header__stat-divider" />
+              <div className="home-header__stat">
+                <span className="home-header__stat-num">{supplementary.entry_count}</span>
+                <span className="home-header__stat-label">Glossary Words</span>
+              </div>
             </div>
           </div>
         </header>
@@ -93,6 +99,30 @@ export default function Home() {
             {chapters.map((chapter) => (
               <ChapterCard key={chapter.id} chapter={chapter} />
             ))}
+          </div>
+
+          <div className="chapters-section__label" style={{ marginTop: '32px' }}>
+            <BookMarked size={18} />
+            <span>Reference</span>
+          </div>
+
+          <div className="chapters-grid">
+            <Link to="/glossary" className="chapter-card hover-lift glass">
+              <div className="chapter-card__number">
+                <BookMarked size={22} />
+              </div>
+              <div className="chapter-card__info">
+                <div className="chapter-card__farsi" dir="rtl">{supplementary.title}</div>
+                <div className="chapter-card__meta">
+                  <span className="chapter-card__english">{supplementary.title_english}</span>
+                  <span className="chapter-card__dot">·</span>
+                  <span className="chapter-card__translit">{supplementary.entry_count} entries</span>
+                </div>
+              </div>
+              <div className="chapter-card__arrow">
+                <ChevronRight size={22} />
+              </div>
+            </Link>
           </div>
         </section>
       </div>
