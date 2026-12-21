@@ -95,7 +95,7 @@ export default function Home() {
             ))}
 
             {/* Coming Soon */}
-            {[3, 4, 5].map(num => (
+            {[4, 5].map(num => (
               <div key={num} className="chapter-card chapter-card--locked glass">
                 <div className="chapter-card__number chapter-card__number--locked">
                   <Lock size={18} />

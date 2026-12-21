@@ -50,8 +50,12 @@ export default function ReadingPage() {
       ...(chapter.vocabulary?.nouns_objects || []),
       ...(chapter.vocabulary?.nouns_people || []),
       ...(chapter.vocabulary?.nouns_places || []),
+      ...(chapter.vocabulary?.nouns_professions || []),
+      ...(chapter.vocabulary?.nouns_time || []),
       ...(chapter.vocabulary?.function_words || []),
       ...(chapter.vocabulary?.pronouns || []),
+      ...(chapter.vocabulary?.to_be_forms || []),
+      ...(chapter.vocabulary?.to_be_negative_forms || []),
       ...(chapter.vocabulary?.subject_vocab || []),
       ...(chapter.adjectives || []),
     ];

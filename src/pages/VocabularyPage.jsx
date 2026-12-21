@@ -11,8 +11,12 @@ const categoryLabels = {
   nouns_objects: 'Object',
   nouns_people: 'Person',
   nouns_places: 'Place',
+  nouns_professions: 'Profession',
+  nouns_time: 'Time',
   function_words: 'Function Word',
   pronouns: 'Pronoun',
+  to_be_forms: 'To Be (Affirmative)',
+  to_be_negative_forms: 'To Be (Negative)',
   subject_vocab: 'Subject',
   adjectives: 'Adjective'
 };

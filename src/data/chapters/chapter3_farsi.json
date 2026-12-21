@@ -1,0 +1,2214 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_3",
+  "chapter": 3,
+  "title": "درس سوم",
+  "title_transliteration": "dars-e sevvom",
+  "title_english": "Lesson Three",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — اینجا / آنجا کجاست؟ (Where is here / there?)",
+      "farsi": "اینجا / آنجا کجاست؟ — اینجا / آنجا [place] است.",
+      "transliteration": "inja / anja kojast? — inja / anja [place] ast",
+      "english": "What place is this / that? — This / that is a ___.",
+      "grammar_note": "اینجا (inja) = here (near the speaker); آنجا (anja) = there (far from the speaker). کجاست (kojast) = کجا (koja, 'where') + است (ast, 'is'). To answer, repeat اینجا / آنجا, then name the place, then است.",
+      "examples": [
+        {
+          "farsi": "اینجا کجاست؟",
+          "transliteration": "inja kojast",
+          "english": "What place is this? (Where is here?)",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا دبیرستان است.",
+          "transliteration": "inja dabirestan ast",
+          "english": "This is a high school.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا کجاست؟",
+          "transliteration": "anja kojast",
+          "english": "What place is that over there?",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا دبستان است.",
+          "transliteration": "anja dabestan ast",
+          "english": "That is a primary school.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا کارخانه است.",
+          "transliteration": "inja karkhane ast",
+          "english": "This is a factory.",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا داروخانه است.",
+          "transliteration": "anja darukhane ast",
+          "english": "That is a pharmacy.",
+          "id": "pattern_1_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا کلاس است.",
+          "transliteration": "inja kelas ast",
+          "english": "This is a classroom.",
+          "id": "pattern_1_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا دفتر است.",
+          "transliteration": "anja daftar ast",
+          "english": "That is an office.",
+          "id": "pattern_1_ex_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — اینجا [place]-ِ [owner] است (This is X's place)",
+      "farsi": "اینجا [place]-ِ [owner] است.",
+      "transliteration": "inja [place]-e [owner] ast",
+      "english": "This is ___'s ___.",
+      "grammar_note": "The ezafe links the place to its owner: دبیرستانِ کاوه = Kaveh's high school. After a word ending in the silent letter ه (کارخانه، داروخانه، خانه) the ezafe is written with a small hamza ـهٔ and pronounced -ye: کارخانهٔ پرویز [karkhane-ye parviz]. Two owners can be joined with و (va).",
+      "examples": [
+        {
+          "farsi": "اینجا دبیرستانِ کاوه و دارا است.",
+          "transliteration": "inja dabirestan-e kaveh va dara ast",
+          "english": "This is Kaveh and Dara's high school.",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا دبستانِ ژاله و سارا است.",
+          "transliteration": "anja dabestan-e zhale va sara ast",
+          "english": "That is Zhale and Sara's primary school.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا کارخانهٔ پرویز است.",
+          "transliteration": "inja karkhane-ye parviz ast",
+          "english": "This is Parviz's factory.",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا داروخانهٔ رازی است.",
+          "transliteration": "anja darukhane-ye razi ast",
+          "english": "That is Razi's pharmacy.",
+          "id": "pattern_2_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا کلاسِ ما است.",
+          "transliteration": "inja kelas-e ma ast",
+          "english": "This is our classroom.",
+          "id": "pattern_2_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنجا دفترِ دبیرستان است.",
+          "transliteration": "anja daftar-e dabirestan ast",
+          "english": "That is the high school's office.",
+          "id": "pattern_2_ex_6",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — من / تو / او چه کاره هستم / هستی / است؟ (What is your occupation? — singular)",
+      "farsi": "[pronoun] چه کاره [هستم / هستی / است]؟ — [pronoun] [occupation] [هستم / هستی / است].",
+      "transliteration": "[pronoun] che kare [hastam / hasti / ast]? — [pronoun] [occupation] [hastam / hasti / ast]",
+      "english": "What do I / you / he-she do? — I / you / he-she am / are / is a ___.",
+      "grammar_note": "چه کاره (che kare) = 'what work / what occupation'. The verb 'to be' agrees with the pronoun: من ... هستم (I am), تو ... هستی (you are), او ... است (he/she is). In the third person singular the verb is just است. Note: Persian has no gender in pronouns, so او means both 'he' and 'she'.",
+      "examples": [
+        {
+          "farsi": "کاوه، تو چه کاره هستی؟",
+          "transliteration": "kaveh, to che kare hasti",
+          "english": "Kaveh, what do you do?",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من دانش‌آموز هستم.",
+          "transliteration": "man danesh-amuz hastam",
+          "english": "I am a student.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله، تو چه کاره هستی؟",
+          "transliteration": "zhale, to che kare hasti",
+          "english": "Zhale, what do you do?",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "من چه کاره هستم؟",
+          "transliteration": "man che kare hastam",
+          "english": "What do I do? (What is my occupation?)",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "تو نانوا هستی.",
+          "transliteration": "to nanva hasti",
+          "english": "You are a baker.",
+          "id": "pattern_3_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "تو پرستار هستی.",
+          "transliteration": "to parastar hasti",
+          "english": "You are a nurse.",
+          "id": "pattern_3_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "او چه کاره است؟",
+          "transliteration": "u che kare ast",
+          "english": "What does he / she do?",
+          "id": "pattern_3_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "او استاد است.",
+          "transliteration": "u ostad ast",
+          "english": "He / she is a professor.",
+          "id": "pattern_3_ex_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — ما / شما / آنها چه کاره هستیم / هستید / هستند؟ (plural)",
+      "farsi": "[pronoun] چه کاره [هستیم / هستید / هستند]؟ — [pronoun] [occupation] [هستیم / هستید / هستند].",
+      "transliteration": "[pronoun] che kare [hastim / hastid / hastand]? — [pronoun] [occupation] [hastim / hastid / hastand]",
+      "english": "What do we / you / they do? — We / you / they are ___.",
+      "grammar_note": "Full present of 'to be': من هستم، تو هستی، او است، ما هستیم، شما هستید، آنها هستند. The noun after a plural pronoun stays singular in Persian: ما دانش‌آموز هستیم (literally 'we student are').",
+      "examples": [
+        {
+          "farsi": "شما چه کاره هستید؟",
+          "transliteration": "shoma che kare hastid",
+          "english": "What do you (pl.) do?",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "ما دانش‌آموز هستیم.",
+          "transliteration": "ma danesh-amuz hastim",
+          "english": "We are students.",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "ما چه کاره هستیم؟",
+          "transliteration": "ma che kare hastim",
+          "english": "What do we do? (What is our occupation?)",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "شما پلیس هستید.",
+          "transliteration": "shoma polis hastid",
+          "english": "You (pl.) are police officers.",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما پزشک هستید.",
+          "transliteration": "shoma pezeshk hastid",
+          "english": "You (pl.) are doctors.",
+          "id": "pattern_4_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها چه کاره هستند؟",
+          "transliteration": "anha che kare hastand",
+          "english": "What do they do?",
+          "id": "pattern_4_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آنها پستچی هستند.",
+          "transliteration": "anha postchi hastand",
+          "english": "They are mail carriers.",
+          "id": "pattern_4_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "آنها دانشجو هستند.",
+          "transliteration": "anha daneshju hastand",
+          "english": "They are university students.",
+          "id": "pattern_4_ex_8",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy",
+      "to_be_table": [
+        {
+          "farsi": "من هستم",
+          "transliteration": "man hastam",
+          "english": "I am"
+        },
+        {
+          "farsi": "تو هستی",
+          "transliteration": "to hasti",
+          "english": "you are (informal singular)"
+        },
+        {
+          "farsi": "او است",
+          "transliteration": "u ast",
+          "english": "he / she is"
+        },
+        {
+          "farsi": "ما هستیم",
+          "transliteration": "ma hastim",
+          "english": "we are"
+        },
+        {
+          "farsi": "شما هستید",
+          "transliteration": "shoma hastid",
+          "english": "you are (formal or plural)"
+        },
+        {
+          "farsi": "آنها هستند",
+          "transliteration": "anha hastand",
+          "english": "they are"
+        }
+      ]
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — اسم تو چیست؟ (What is your name?)",
+      "farsi": "اسم [pronoun] چیست؟ — اسم [pronoun] [name] است. / [pronoun] [name] [verb].",
+      "transliteration": "esm-e [pronoun] chist? — esm-e [pronoun] [name] ast. / [pronoun] [name] [verb]",
+      "english": "What is my / your / his-her name? — My / your / his-her name is ___. / I am / you are / he-she is ___.",
+      "grammar_note": "اسم (esm) = name, linked to the pronoun by the ezafe: اسمِ تو = 'your name'. چیست (chist) = چی + است, 'what is'. A name can be given in two ways: اسم من کاوه است (My name is Kaveh) or simply من کاوه هستم (I am Kaveh).",
+      "examples": [
+        {
+          "farsi": "اسم تو چیست؟",
+          "transliteration": "esm-e to chist",
+          "english": "What is your name?",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "اسم من کاوه است.",
+          "transliteration": "esm-e man kaveh ast",
+          "english": "My name is Kaveh.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "من کاوه هستم.",
+          "transliteration": "man kaveh hastam",
+          "english": "I am Kaveh.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "اسم من چیست؟",
+          "transliteration": "esm-e man chist",
+          "english": "What is my name?",
+          "id": "pattern_5_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "اسم تو سارا است.",
+          "transliteration": "esm-e to sara ast",
+          "english": "Your name is Sara.",
+          "id": "pattern_5_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "تو سارا هستی.",
+          "transliteration": "to sara hasti",
+          "english": "You are Sara.",
+          "id": "pattern_5_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او چیست؟",
+          "transliteration": "esm-e u chist",
+          "english": "What is his / her name?",
+          "id": "pattern_5_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او پرویز است.",
+          "transliteration": "esm-e u parviz ast",
+          "english": "His name is Parviz.",
+          "id": "pattern_5_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "او پروین است.",
+          "transliteration": "u parvin ast",
+          "english": "She is Parvin.",
+          "id": "pattern_5_ex_9",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_6",
+      "label": "Pattern 6 — Negation: نیستم / نیستی / نیست / نیستیم / نیستید / نیستند",
+      "farsi": "[pronoun] [noun] [نیستم / نیستی / نیست / نیستیم / نیستید / نیستند].",
+      "transliteration": "[pronoun] [noun] [nistam / nisti / nist / nistim / nistid / nistand]",
+      "english": "I am not / you are not / he-she is not / we are not / you (pl.) are not / they are not ___.",
+      "grammar_note": "The negative of 'to be' replaces ه-forms with ن-forms: هستم → نیستم, هستی → نیستی, است → نیست, هستیم → نیستیم, هستید → نیستید, هستند → نیستند. A negative sentence is often paired with the true statement: من ژاله نیستم. من کاوه هستم.",
+      "examples": [
+        {
+          "farsi": "من کاوه هستم.",
+          "transliteration": "man kaveh hastam",
+          "english": "I am Kaveh.",
+          "id": "pattern_6_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من ژاله نیستم.",
+          "transliteration": "man zhale nistam",
+          "english": "I am not Zhale.",
+          "id": "pattern_6_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "تو ژاله هستی.",
+          "transliteration": "to zhale hasti",
+          "english": "You are Zhale.",
+          "id": "pattern_6_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "تو سارا نیستی.",
+          "transliteration": "to sara nisti",
+          "english": "You are not Sara.",
+          "id": "pattern_6_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "او نانوا است.",
+          "transliteration": "u nanva ast",
+          "english": "He / she is a baker.",
+          "id": "pattern_6_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "او پلیس نیست.",
+          "transliteration": "u polis nist",
+          "english": "He / she is not a police officer.",
+          "id": "pattern_6_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "ما دانش‌آموز هستیم.",
+          "transliteration": "ma danesh-amuz hastim",
+          "english": "We are students.",
+          "id": "pattern_6_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "ما آموزگار نیستیم.",
+          "transliteration": "ma amuzegar nistim",
+          "english": "We are not primary school teachers.",
+          "id": "pattern_6_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "شما زن هستید.",
+          "transliteration": "shoma zan hastid",
+          "english": "You (pl.) are women.",
+          "id": "pattern_6_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "شما مرد نیستید.",
+          "transliteration": "shoma mard nistid",
+          "english": "You (pl.) are not men.",
+          "id": "pattern_6_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آنها مرد هستند.",
+          "transliteration": "anha mard hastand",
+          "english": "They are men.",
+          "id": "pattern_6_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "آنها زن نیستند.",
+          "transliteration": "anha zan nistand",
+          "english": "They are not women.",
+          "id": "pattern_6_ex_12",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium",
+      "negative_table": [
+        {
+          "farsi": "من نیستم",
+          "transliteration": "man nistam",
+          "english": "I am not"
+        },
+        {
+          "farsi": "تو نیستی",
+          "transliteration": "to nisti",
+          "english": "you are not (informal singular)"
+        },
+        {
+          "farsi": "او نیست",
+          "transliteration": "u nist",
+          "english": "he / she is not"
+        },
+        {
+          "farsi": "ما نیستیم",
+          "transliteration": "ma nistim",
+          "english": "we are not"
+        },
+        {
+          "farsi": "شما نیستید",
+          "transliteration": "shoma nistid",
+          "english": "you are not (formal or plural)"
+        },
+        {
+          "farsi": "آنها نیستند",
+          "transliteration": "anha nistand",
+          "english": "they are not"
+        }
+      ]
+    },
+    {
+      "id": "pattern_7",
+      "label": "Pattern 7 — آیا ... ؟ (Yes / No questions) with بله and خیر",
+      "farsi": "آیا [pronoun] [noun] [verb]؟ — بله، ... / خیر، ...",
+      "transliteration": "aya [pronoun] [noun] [verb]? — bale, ... / khayr, ...",
+      "english": "Is / are ___ ...? — Yes, ... / No, ...",
+      "grammar_note": "آیا (aya) at the start turns a statement into a yes/no question; the word order of the rest does not change. Answer with بله (bale, yes) or خیر (khayr, no). Pronouns switch perspective: if someone asks 'آیا شما ...؟' the answer uses 'ما'; if asked 'آیا تو ...؟' the answer uses 'من'.",
+      "examples": [
+        {
+          "farsi": "آیا تو دارا هستی؟",
+          "transliteration": "aya to dara hasti",
+          "english": "Are you Dara?",
+          "id": "pattern_7_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، من دارا نیستم. من سارا هستم.",
+          "transliteration": "khayr, man dara nistam. man sara hastam",
+          "english": "No, I am not Dara. I am Sara.",
+          "id": "pattern_7_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "آیا او پروین است؟",
+          "transliteration": "aya u parvin ast",
+          "english": "Is she Parvin?",
+          "id": "pattern_7_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، او پروین نیست. او پرویز است.",
+          "transliteration": "khayr, u parvin nist. u parviz ast",
+          "english": "No, he is not Parvin. He is Parviz.",
+          "id": "pattern_7_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آیا شما دبیر هستید؟",
+          "transliteration": "aya shoma dabir hastid",
+          "english": "Are you (pl.) high school teachers?",
+          "id": "pattern_7_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، ما دبیر نیستیم. ما پلیس هستیم.",
+          "transliteration": "khayr, ma dabir nistim. ma polis hastim",
+          "english": "No, we are not teachers. We are police officers.",
+          "id": "pattern_7_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها زن هستند؟",
+          "transliteration": "aya anha zan hastand",
+          "english": "Are they women?",
+          "id": "pattern_7_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، آنها زن نیستند. آنها مرد هستند.",
+          "transliteration": "khayr, anha zan nistand. anha mard hastand",
+          "english": "No, they are not women. They are men.",
+          "id": "pattern_7_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "آیا من کاوه هستم؟",
+          "transliteration": "aya man kaveh hastam",
+          "english": "Am I Kaveh?",
+          "id": "pattern_7_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، تو کاوه نیستی. تو ژاله هستی.",
+          "transliteration": "khayr, to kaveh nisti. to zhale hasti",
+          "english": "No, you are not Kaveh. You are Zhale.",
+          "id": "pattern_7_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آیا تو ژاله هستی؟",
+          "transliteration": "aya to zhale hasti",
+          "english": "Are you Zhale?",
+          "id": "pattern_7_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، من ژاله نیستم. من کاوه هستم.",
+          "transliteration": "khayr, man zhale nistam. man kaveh hastam",
+          "english": "No, I am not Zhale. I am Kaveh.",
+          "id": "pattern_7_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "آیا شما دانش‌آموز هستید؟",
+          "transliteration": "aya shoma danesh-amuz hastid",
+          "english": "Are you (pl.) students?",
+          "id": "pattern_7_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "بله، ما دانش‌آموز هستیم.",
+          "transliteration": "bale, ma danesh-amuz hastim",
+          "english": "Yes, we are students.",
+          "id": "pattern_7_ex_14",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ],
+  "vocabulary": {
+    "nouns_places": [
+      {
+        "farsi": "کارخانه",
+        "transliteration": "karkhane",
+        "english": "factory",
+        "id": "vocab_301",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "داروخانه",
+        "transliteration": "darukhane",
+        "english": "pharmacy / drugstore",
+        "id": "vocab_302",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دفتر",
+        "transliteration": "daftar",
+        "english": "office",
+        "id": "vocab_303",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 1 — also 'notebook'; here it means 'office'"
+      },
+      {
+        "farsi": "دبستان",
+        "transliteration": "dabestan",
+        "english": "primary school",
+        "id": "vocab_304",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 2"
+      },
+      {
+        "farsi": "کوچه",
+        "transliteration": "kuche",
+        "english": "lane / alley / narrow street",
+        "id": "vocab_305",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_professions": [
+      {
+        "farsi": "نانوا",
+        "transliteration": "nanva",
+        "english": "baker",
+        "id": "vocab_306",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پرستار",
+        "transliteration": "parastar",
+        "english": "nurse",
+        "id": "vocab_307",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پزشک",
+        "transliteration": "pezeshk",
+        "english": "doctor / physician",
+        "id": "vocab_308",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پلیس",
+        "transliteration": "polis",
+        "english": "police officer",
+        "id": "vocab_309",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پستچی",
+        "transliteration": "postchi",
+        "english": "mail carrier / postman",
+        "id": "vocab_310",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دانشجو",
+        "transliteration": "daneshju",
+        "english": "university student",
+        "id": "vocab_311",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "استاد",
+        "transliteration": "ostad",
+        "english": "professor / university teacher",
+        "id": "vocab_312",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کارخانه‌دار",
+        "transliteration": "karkhanedar",
+        "english": "factory owner",
+        "id": "vocab_313",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بازرگان",
+        "transliteration": "bazargan",
+        "english": "businessman / merchant",
+        "id": "vocab_314",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مدیر",
+        "transliteration": "modir",
+        "english": "principal / manager",
+        "id": "vocab_315",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ناظم",
+        "transliteration": "nazem",
+        "english": "vice principal (school discipline officer)",
+        "id": "vocab_316",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "همکار",
+        "transliteration": "hamkar",
+        "english": "colleague / co-worker",
+        "id": "vocab_317",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_people": [
+      {
+        "farsi": "زن",
+        "transliteration": "zan",
+        "english": "woman",
+        "id": "vocab_318",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "مرد",
+        "transliteration": "mard",
+        "english": "man",
+        "id": "vocab_319",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دختر",
+        "transliteration": "dokhtar",
+        "english": "girl / daughter",
+        "id": "vocab_320",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Appeared in lesson 2 examples"
+      },
+      {
+        "farsi": "پسر",
+        "transliteration": "pesar",
+        "english": "boy / son",
+        "id": "vocab_321",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Appeared in lesson 2 examples"
+      }
+    ],
+    "nouns_objects": [
+      {
+        "farsi": "شانه",
+        "transliteration": "shane",
+        "english": "comb",
+        "id": "vocab_322",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_time": [
+      {
+        "farsi": "ظهر",
+        "transliteration": "zohr",
+        "english": "noon / midday",
+        "id": "vocab_323",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "کجا",
+        "transliteration": "koja",
+        "english": "where (kojast = where is)",
+        "id": "vocab_324",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چه کاره",
+        "transliteration": "che kare",
+        "english": "what occupation / what do you do (lit. 'what work')",
+        "id": "vocab_325",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چیست",
+        "transliteration": "chist",
+        "english": "what is (چی + است)",
+        "id": "vocab_326",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آیا",
+        "transliteration": "aya",
+        "english": "question particle for yes/no questions",
+        "id": "vocab_327",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بله",
+        "transliteration": "bale",
+        "english": "yes",
+        "id": "vocab_328",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خیر",
+        "transliteration": "khayr",
+        "english": "no",
+        "id": "vocab_329",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آنجا",
+        "transliteration": "anja",
+        "english": "there",
+        "id": "vocab_330",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "آن",
+        "transliteration": "an",
+        "english": "that",
+        "id": "vocab_331",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "یک",
+        "transliteration": "yek",
+        "english": "one / a",
+        "id": "vocab_332",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ولی",
+        "transliteration": "vali",
+        "english": "but",
+        "id": "vocab_333",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هنوز",
+        "transliteration": "hanuz",
+        "english": "still / yet",
+        "id": "vocab_334",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "الان",
+        "transliteration": "alan",
+        "english": "now / right now",
+        "id": "vocab_335",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "to_be_forms": [
+      {
+        "farsi": "هستم",
+        "transliteration": "hastam",
+        "english": "I am",
+        "id": "vocab_336",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هستی",
+        "transliteration": "hasti",
+        "english": "you are (singular)",
+        "id": "vocab_337",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "است",
+        "transliteration": "ast",
+        "english": "he / she / it is",
+        "id": "vocab_338",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هستیم",
+        "transliteration": "hastim",
+        "english": "we are",
+        "id": "vocab_339",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هستید",
+        "transliteration": "hastid",
+        "english": "you are (plural / formal)",
+        "id": "vocab_340",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هستند",
+        "transliteration": "hastand",
+        "english": "they are",
+        "id": "vocab_341",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "to_be_negative_forms": [
+      {
+        "farsi": "نیستم",
+        "transliteration": "nistam",
+        "english": "I am not",
+        "id": "vocab_342",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نیستی",
+        "transliteration": "nisti",
+        "english": "you are not (singular)",
+        "id": "vocab_343",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نیست",
+        "transliteration": "nist",
+        "english": "he / she / it is not",
+        "id": "vocab_344",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نیستیم",
+        "transliteration": "nistim",
+        "english": "we are not",
+        "id": "vocab_345",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نیستید",
+        "transliteration": "nistid",
+        "english": "you are not (plural / formal)",
+        "id": "vocab_346",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نیستند",
+        "transliteration": "nistand",
+        "english": "they are not",
+        "id": "vocab_347",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "subject_vocab": [
+      {
+        "farsi": "شیمی",
+        "transliteration": "shimi",
+        "english": "chemistry",
+        "id": "vocab_348",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فیزیک",
+        "transliteration": "fizik",
+        "english": "physics",
+        "id": "vocab_349",
+        "audio": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 2"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "پهن",
+      "transliteration": "pahn",
+      "english": "wide / broad",
+      "opposite": {
+        "farsi": "باریک",
+        "transliteration": "barik",
+        "english": "narrow / thin",
+        "id": "vocab_351",
+        "audio": null,
+        "image": null
+      },
+      "id": "vocab_350",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy",
+      "note": "The opposite باریک is not printed in the lesson; it comes from a handwritten note on the scanned page."
+    },
+    {
+      "farsi": "درخشان",
+      "transliteration": "derakhshan",
+      "english": "bright / shining / brilliant",
+      "id": "vocab_352",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "گرسنه",
+      "transliteration": "gorosne",
+      "english": "hungry",
+      "id": "vocab_353",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "تشنه",
+      "transliteration": "teshne",
+      "english": "thirsty",
+      "id": "vocab_354",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "خسته",
+      "transliteration": "khaste",
+      "english": "tired",
+      "id": "vocab_355",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "بیمار",
+      "transliteration": "bimar",
+      "english": "sick / ill",
+      "id": "vocab_356",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "منتظر",
+      "transliteration": "montazer",
+      "english": "waiting / expecting",
+      "id": "vocab_357",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "نزدیک",
+      "transliteration": "nazdik",
+      "english": "near / close (to)",
+      "id": "vocab_358",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — کاوه و دبیرستان",
+      "title_english": "Reading Text — Kaveh and the High School",
+      "sentences": [
+        {
+          "farsi": "من کاوه هستم.",
+          "transliteration": "man kaveh hastam",
+          "english": "I am Kaveh.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "من دانش‌آموز هستم.",
+          "transliteration": "man danesh-amuz hastam",
+          "english": "I am a student.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "من پسر پرویز و پروین هستم.",
+          "transliteration": "man pesar-e parviz va parvin hastam",
+          "english": "I am the son of Parviz and Parvin.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "پرویز پدر من است.",
+          "transliteration": "parviz pedar-e man ast",
+          "english": "Parviz is my father.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او کارخانه‌دار است.",
+          "transliteration": "u karkhanedar ast",
+          "english": "He is a factory owner.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "پروین مادر من است.",
+          "transliteration": "parvin madar-e man ast",
+          "english": "Parvin is my mother.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "او خانه‌دار است.",
+          "transliteration": "u khanedar ast",
+          "english": "She is a homemaker.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "این پسر، دوست من است.",
+          "transliteration": "in pesar, dust-e man ast",
+          "english": "This boy is my friend.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او دارا است.",
+          "transliteration": "esm-e u dara ast",
+          "english": "His name is Dara.",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا دبیرستان است.",
+          "transliteration": "inja dabirestan ast",
+          "english": "This is a high school.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "ما در دبیرستان هستیم.",
+          "transliteration": "ma dar dabirestan hastim",
+          "english": "We are at the high school.",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "ما در خانه نیستیم.",
+          "transliteration": "ma dar khane nistim",
+          "english": "We are not at home.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا کلاس ما است.",
+          "transliteration": "inja kelas-e ma ast",
+          "english": "This is our classroom.",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "این آقا دبیر ما است.",
+          "transliteration": "in aqa dabir-e ma ast",
+          "english": "This gentleman is our teacher.",
+          "id": "text_1_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او آقای جوادی است.",
+          "transliteration": "esm-e u aqa-ye javadi ast",
+          "english": "His name is Mr. Javadi.",
+          "id": "text_1_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی دبیر شیمی است.",
+          "transliteration": "aqa-ye javadi dabir-e shimi ast",
+          "english": "Mr. Javadi is a chemistry teacher.",
+          "id": "text_1_sent_16",
+          "audio": null
+        },
+        {
+          "farsi": "او همکار آقای مجیدی است.",
+          "transliteration": "u hamkar-e aqa-ye majidi ast",
+          "english": "He is a colleague of Mr. Majidi.",
+          "id": "text_1_sent_17",
+          "audio": null
+        },
+        {
+          "farsi": "آقای مجیدی دبیر فیزیک است.",
+          "transliteration": "aqa-ye majidi dabir-e fizik ast",
+          "english": "Mr. Majidi is a physics teacher.",
+          "id": "text_1_sent_18",
+          "audio": null
+        },
+        {
+          "farsi": "آقای مجیدی در کلاس نیست.",
+          "transliteration": "aqa-ye majidi dar kelas nist",
+          "english": "Mr. Majidi is not in the classroom.",
+          "id": "text_1_sent_19",
+          "audio": null
+        },
+        {
+          "farsi": "او در دفتر دبیرستان است.",
+          "transliteration": "u dar daftar-e dabirestan ast",
+          "english": "He is in the high school office.",
+          "id": "text_1_sent_20",
+          "audio": null
+        },
+        {
+          "farsi": "او منتظر مدیر است.",
+          "transliteration": "u montazer-e modir ast",
+          "english": "He is waiting for the principal.",
+          "id": "text_1_sent_21",
+          "audio": null
+        },
+        {
+          "farsi": "الان نزدیک ظهر است.",
+          "transliteration": "alan nazdik-e zohr ast",
+          "english": "It is close to noon now.",
+          "id": "text_1_sent_22",
+          "audio": null
+        },
+        {
+          "farsi": "من گرسنه هستم، دارا گرسنه نیست.",
+          "transliteration": "man gorosne hastam, dara gorosne nist",
+          "english": "I am hungry; Dara is not hungry.",
+          "id": "text_1_sent_23",
+          "audio": null
+        },
+        {
+          "farsi": "او تشنه است.",
+          "transliteration": "u teshne ast",
+          "english": "He is thirsty.",
+          "id": "text_1_sent_24",
+          "audio": null
+        },
+        {
+          "farsi": "ما خسته هستیم.",
+          "transliteration": "ma khaste hastim",
+          "english": "We are tired.",
+          "id": "text_1_sent_25",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "text_2",
+      "title": "جملات دیکته — صدای [z] و اضافه بعد از «ه»",
+      "title_english": "Dictation sentences — the sound [z] and the ezafe after silent ه",
+      "sentences": [
+        {
+          "farsi": "نزدیک ظهر است.",
+          "transliteration": "nazdik-e zohr ast",
+          "english": "It is close to noon.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "آقای مدیر در دفتر دبیرستان است.",
+          "transliteration": "aqa-ye modir dar daftar-e dabirestan ast",
+          "english": "The principal is in the high school office.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "او هنوز منتظر آقای ناظم است.",
+          "transliteration": "u hanuz montazer-e aqa-ye nazem ast",
+          "english": "He is still waiting for the vice principal.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "ولی آقای ناظم در خانه است.",
+          "transliteration": "vali aqa-ye nazem dar khane ast",
+          "english": "But the vice principal is at home.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "او بیمار است.",
+          "transliteration": "u bimar ast",
+          "english": "He is sick.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "این مدرسهٔ کاوه است.",
+          "transliteration": "in madrese-ye kaveh ast",
+          "english": "This is Kaveh's school.",
+          "id": "text_2_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "مدرسهٔ کاوه بزرگ است.",
+          "transliteration": "madrese-ye kaveh bozorg ast",
+          "english": "Kaveh's school is big.",
+          "id": "text_2_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "آن مدرسهٔ ژاله است.",
+          "transliteration": "an madrese-ye zhale ast",
+          "english": "That is Zhale's school.",
+          "id": "text_2_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "مدرسهٔ ژاله کوچک است.",
+          "transliteration": "madrese-ye zhale kuchak ast",
+          "english": "Zhale's school is small.",
+          "id": "text_2_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "خانهٔ کاوه و ژاله قدیمی است.",
+          "transliteration": "khane-ye kaveh va zhale qadimi ast",
+          "english": "Kaveh and Zhale's house is old.",
+          "id": "text_2_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "خانهٔ آنها در یک کوچهٔ پهن است.",
+          "transliteration": "khane-ye anha dar yek kuche-ye pahn ast",
+          "english": "Their house is in a wide lane.",
+          "id": "text_2_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "مدادِ کاوه روی میز است.",
+          "transliteration": "medad-e kaveh roo-ye miz ast",
+          "english": "Kaveh's pencil is on the table.",
+          "id": "text_2_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "شانهٔ سارا روی میز نیست.",
+          "transliteration": "shane-ye sara roo-ye miz nist",
+          "english": "Sara's comb is not on the table.",
+          "id": "text_2_sent_13",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Asking about a place",
+        "structure_farsi": "اینجا / آنجا + کجاست؟",
+        "example_farsi": "اینجا کجاست؟ — اینجا کارخانه است.",
+        "example_english": "What place is this? — This is a factory."
+      },
+      {
+        "type": "Place + owner (ezafe)",
+        "structure_farsi": "[place]-ِ / -هٔ [owner] + است",
+        "example_farsi": "اینجا کارخانهٔ پرویز است.",
+        "example_english": "This is Parviz's factory."
+      },
+      {
+        "type": "Asking about occupation",
+        "structure_farsi": "[pronoun] + چه کاره + [هستم / هستی / است / هستیم / هستید / هستند]؟",
+        "example_farsi": "تو چه کاره هستی؟ — من دانش‌آموز هستم.",
+        "example_english": "What do you do? — I am a student."
+      },
+      {
+        "type": "Asking about a name",
+        "structure_farsi": "اسمِ [pronoun] + چیست؟",
+        "example_farsi": "اسم تو چیست؟ — اسم من کاوه است.",
+        "example_english": "What is your name? — My name is Kaveh."
+      },
+      {
+        "type": "Affirmative 'to be'",
+        "structure_farsi": "[pronoun] + [noun] + [هستم / هستی / است / هستیم / هستید / هستند]",
+        "example_farsi": "ما دانش‌آموز هستیم.",
+        "example_english": "We are students."
+      },
+      {
+        "type": "Negative 'to be'",
+        "structure_farsi": "[pronoun] + [noun] + [نیستم / نیستی / نیست / نیستیم / نیستید / نیستند]",
+        "example_farsi": "آنها زن نیستند.",
+        "example_english": "They are not women."
+      },
+      {
+        "type": "Yes / no question",
+        "structure_farsi": "آیا + [pronoun] + [noun] + [verb]؟",
+        "example_farsi": "آیا شما دبیر هستید؟ — خیر، ما دبیر نیستیم.",
+        "example_english": "Are you teachers? — No, we are not teachers."
+      }
+    ],
+    "vocabulary_groups": {
+      "places": [
+        "کارخانه",
+        "داروخانه",
+        "دفتر",
+        "دبستان",
+        "کوچه"
+      ],
+      "professions": [
+        "نانوا",
+        "پرستار",
+        "پزشک",
+        "پلیس",
+        "پستچی",
+        "دانشجو",
+        "استاد",
+        "کارخانه‌دار",
+        "بازرگان",
+        "مدیر",
+        "ناظم",
+        "همکار"
+      ],
+      "people": [
+        "زن",
+        "مرد",
+        "دختر",
+        "پسر"
+      ],
+      "question_words": [
+        "کجا",
+        "چه کاره",
+        "چیست",
+        "آیا"
+      ],
+      "answers": [
+        "بله",
+        "خیر"
+      ],
+      "to_be_affirmative": [
+        "هستم",
+        "هستی",
+        "است",
+        "هستیم",
+        "هستید",
+        "هستند"
+      ],
+      "to_be_negative": [
+        "نیستم",
+        "نیستی",
+        "نیست",
+        "نیستیم",
+        "نیستید",
+        "نیستند"
+      ],
+      "adjectives_new": [
+        "پهن",
+        "درخشان",
+        "گرسنه",
+        "تشنه",
+        "خسته",
+        "بیمار",
+        "منتظر",
+        "نزدیک"
+      ],
+      "adverbs": [
+        "آنجا",
+        "هنوز",
+        "الان"
+      ],
+      "conjunctions": [
+        "ولی"
+      ],
+      "nouns_new": [
+        "شانه",
+        "ظهر",
+        "شیمی"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": "ز / ظ",
+    "phoneme_note": "Part A: the sound [z] is written with two different letters, ز (ze) and ظ (za). They sound identical in Persian, so the spelling of each word has to be memorised. Part B: the ezafe is pronounced -e after a consonant, but after a word ending in silent ه it is pronounced -ye and written with a small hamza (ـهٔ).",
+    "sound_groups": [
+      {
+        "sound": "z",
+        "description": "[z] written with ز",
+        "examples": [
+          {
+            "farsi": "زن",
+            "transliteration": "zan",
+            "english": "woman"
+          },
+          {
+            "farsi": "بازرگان",
+            "transliteration": "bazargan",
+            "english": "businessman / merchant"
+          },
+          {
+            "farsi": "پرویز",
+            "transliteration": "parviz",
+            "english": "Parviz (name)"
+          },
+          {
+            "farsi": "زیبا",
+            "transliteration": "ziba",
+            "english": "beautiful"
+          },
+          {
+            "farsi": "زیر",
+            "transliteration": "zir",
+            "english": "under"
+          }
+        ]
+      },
+      {
+        "sound": "z",
+        "description": "[z] written with ظ",
+        "examples": [
+          {
+            "farsi": "ظهر",
+            "transliteration": "zohr",
+            "english": "noon"
+          },
+          {
+            "farsi": "منتظر",
+            "transliteration": "montazer",
+            "english": "waiting"
+          },
+          {
+            "farsi": "نظم",
+            "transliteration": "nazm",
+            "english": "order / discipline"
+          },
+          {
+            "farsi": "ناظم",
+            "transliteration": "nazem",
+            "english": "vice principal"
+          },
+          {
+            "farsi": "انتظار",
+            "transliteration": "entezar",
+            "english": "waiting / expectation"
+          },
+          {
+            "farsi": "ظاهر",
+            "transliteration": "zaher",
+            "english": "outward appearance / apparent"
+          }
+        ]
+      },
+      {
+        "sound": "-e",
+        "description": "ezafe after a consonant: pronounced -e (not marked in writing)",
+        "examples": [
+          {
+            "farsi": "اسم من",
+            "transliteration": "esm-e man",
+            "english": "my name"
+          },
+          {
+            "farsi": "کتاب بزرگ",
+            "transliteration": "ketab-e bozorg",
+            "english": "big book"
+          },
+          {
+            "farsi": "مداد کوچک",
+            "transliteration": "medad-e kuchak",
+            "english": "small pencil"
+          },
+          {
+            "farsi": "قلم کاوه",
+            "transliteration": "qalam-e kaveh",
+            "english": "Kaveh's pen"
+          }
+        ]
+      },
+      {
+        "sound": "-ye",
+        "description": "ezafe after silent ه: pronounced -ye, written ـهٔ",
+        "examples": [
+          {
+            "farsi": "خانهٔ من",
+            "transliteration": "khane-ye man",
+            "english": "my house"
+          },
+          {
+            "farsi": "مدرسهٔ کاوه",
+            "transliteration": "madrese-ye kaveh",
+            "english": "Kaveh's school"
+          },
+          {
+            "farsi": "کارخانهٔ بزرگ",
+            "transliteration": "karkhane-ye bozorg",
+            "english": "big factory"
+          },
+          {
+            "farsi": "کوچهٔ پهن",
+            "transliteration": "kuche-ye pahn",
+            "english": "wide lane"
+          },
+          {
+            "farsi": "ستارهٔ درخشان",
+            "transliteration": "setare-ye derakhshan",
+            "english": "bright star"
+          },
+          {
+            "farsi": "شانهٔ ژاله",
+            "transliteration": "shane-ye zhale",
+            "english": "Zhale's comb"
+          }
+        ]
+      }
+    ]
+  },
+  "named_characters": [
+    {
+      "name_farsi": "پرویز",
+      "name_transliteration": "parviz",
+      "gender": "male",
+      "role": "father of Kaveh and Zhale; factory owner (کارخانه‌دار)"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "mother of Kaveh and Zhale; Parviz's wife; homemaker"
+    },
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "high school student; son of Parviz and Parvin; narrator of the reading text"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "primary school student; daughter of Parviz and Parvin"
+    },
+    {
+      "name_farsi": "آقای مجیدی",
+      "name_transliteration": "aqa-ye majidi",
+      "gender": "male",
+      "role": "Kaveh's physics teacher (high school); colleague of Mr. Javadi"
+    },
+    {
+      "name_farsi": "خانم امینی",
+      "name_transliteration": "khanom-e amini",
+      "gender": "female",
+      "role": "Zhale's teacher (primary school)"
+    },
+    {
+      "name_farsi": "آقای جوادی",
+      "name_transliteration": "aqa-ye javadi",
+      "gender": "male",
+      "role": "chemistry teacher (high school); colleague of Mr. Majidi"
+    },
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "Kaveh's friend; student at the high school"
+    },
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "Zhale's friend; student at the primary school"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_301",
+      "question_farsi": "اینجا ___ است.",
+      "question_english": "This is a factory.",
+      "answer_farsi": "کارخانه",
+      "answer_transliteration": "karkhane",
+      "answer_english": "factory",
+      "options": [
+        "کارخانه",
+        "داروخانه",
+        "شانه",
+        "کوچه"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_302",
+      "question_farsi": "من دانش‌آموز ___.",
+      "question_english": "I am a student.",
+      "answer_farsi": "هستم",
+      "answer_transliteration": "hastam",
+      "answer_english": "am",
+      "options": [
+        "هستم",
+        "هستی",
+        "هستند",
+        "نیستم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_303",
+      "question_farsi": "ما پلیس ___.",
+      "question_english": "We are not police officers.",
+      "answer_farsi": "نیستیم",
+      "answer_transliteration": "nistim",
+      "answer_english": "are not",
+      "options": [
+        "نیستیم",
+        "نیستم",
+        "نیستند",
+        "هستیم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_304",
+      "question_farsi": "او پزشک ___.",
+      "question_english": "He / she is a doctor.",
+      "answer_farsi": "است",
+      "answer_transliteration": "ast",
+      "answer_english": "is",
+      "options": [
+        "است",
+        "نیست",
+        "هستم",
+        "هستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_305",
+      "question_farsi": "تو چه ___ هستی؟",
+      "question_english": "What do you do?",
+      "answer_farsi": "کاره",
+      "answer_transliteration": "kare",
+      "answer_english": "occupation (work)",
+      "options": [
+        "کاره",
+        "چیست",
+        "کجاست",
+        "آیا"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_306",
+      "question_farsi": "آنها مرد ___.",
+      "question_english": "They are men.",
+      "answer_farsi": "هستند",
+      "answer_transliteration": "hastand",
+      "answer_english": "are",
+      "options": [
+        "هستند",
+        "هستید",
+        "هستیم",
+        "نیستند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_301",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does پزشک mean?"
+      },
+      "options": [
+        {
+          "english": "doctor"
+        },
+        {
+          "english": "nurse"
+        },
+        {
+          "english": "baker"
+        },
+        {
+          "english": "police officer"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_302",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which word means 'tired'?"
+      },
+      "options": [
+        {
+          "farsi": "خسته"
+        },
+        {
+          "farsi": "گرسنه"
+        },
+        {
+          "farsi": "تشنه"
+        },
+        {
+          "farsi": "بیمار"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_303",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "خیر، ما دبیر نیستیم.",
+        "english": "What does this sentence mean?"
+      },
+      "options": [
+        {
+          "english": "No, we are not teachers."
+        },
+        {
+          "english": "Yes, we are teachers."
+        },
+        {
+          "english": "No, they are not teachers."
+        },
+        {
+          "english": "Yes, I am a teacher."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_304",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which is the correct negative form of 'to be' for آنها (they)?"
+      },
+      "options": [
+        {
+          "farsi": "نیستند"
+        },
+        {
+          "farsi": "نیستیم"
+        },
+        {
+          "farsi": "نیستید"
+        },
+        {
+          "farsi": "نیست"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_305",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "اسم او چیست؟",
+        "english": "What does this question mean?"
+      },
+      "options": [
+        {
+          "english": "What is his / her name?"
+        },
+        {
+          "english": "Where is his / her house?"
+        },
+        {
+          "english": "What does he / she do?"
+        },
+        {
+          "english": "Who is he / she?"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_306",
+      "difficulty": "medium",
+      "question": {
+        "english": "Which word is written with the letter ظ?"
+      },
+      "options": [
+        {
+          "farsi": "ناظم"
+        },
+        {
+          "farsi": "زیبا"
+        },
+        {
+          "farsi": "بازرگان"
+        },
+        {
+          "farsi": "پرویز"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_307",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "خانهٔ من",
+        "english": "How is the ezafe pronounced in this phrase?"
+      },
+      "options": [
+        {
+          "english": "-ye (khane-ye man)"
+        },
+        {
+          "english": "-e (khan-e man)"
+        },
+        {
+          "english": "It is not pronounced (khane man)"
+        },
+        {
+          "english": "-ha (khane-ha man)"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_301",
+      "instruction": "Match the Persian occupation to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "نانوا",
+          "english": "baker"
+        },
+        {
+          "farsi": "پرستار",
+          "english": "nurse"
+        },
+        {
+          "farsi": "پزشک",
+          "english": "doctor"
+        },
+        {
+          "farsi": "پلیس",
+          "english": "police officer"
+        },
+        {
+          "farsi": "پستچی",
+          "english": "mail carrier"
+        },
+        {
+          "farsi": "دانشجو",
+          "english": "university student"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_302",
+      "instruction": "Match the Persian phrase to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "من هستم",
+          "english": "I am"
+        },
+        {
+          "farsi": "تو هستی",
+          "english": "you are (singular)"
+        },
+        {
+          "farsi": "او است",
+          "english": "he / she is"
+        },
+        {
+          "farsi": "ما هستیم",
+          "english": "we are"
+        },
+        {
+          "farsi": "شما هستید",
+          "english": "you are (plural / formal)"
+        },
+        {
+          "farsi": "آنها هستند",
+          "english": "they are"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_303",
+      "instruction": "Match the Persian word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "گرسنه",
+          "english": "hungry"
+        },
+        {
+          "farsi": "تشنه",
+          "english": "thirsty"
+        },
+        {
+          "farsi": "خسته",
+          "english": "tired"
+        },
+        {
+          "farsi": "بیمار",
+          "english": "sick"
+        },
+        {
+          "farsi": "منتظر",
+          "english": "waiting"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_304",
+      "instruction": "Match the Persian place to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "کارخانه",
+          "english": "factory"
+        },
+        {
+          "farsi": "داروخانه",
+          "english": "pharmacy"
+        },
+        {
+          "farsi": "دفتر",
+          "english": "office"
+        },
+        {
+          "farsi": "دبستان",
+          "english": "primary school"
+        },
+        {
+          "farsi": "کوچه",
+          "english": "lane / alley"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_301",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستم",
+        "من",
+        "دانش‌آموز"
+      ],
+      "correct_sentence_farsi": "من دانش‌آموز هستم.",
+      "correct_sentence_english": "I am a student.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_302",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "است",
+        "داروخانه",
+        "آنجا"
+      ],
+      "correct_sentence_farsi": "آنجا داروخانه است.",
+      "correct_sentence_english": "That is a pharmacy.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_303",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "نیستند",
+        "زن",
+        "آنها"
+      ],
+      "correct_sentence_farsi": "آنها زن نیستند.",
+      "correct_sentence_english": "They are not women.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_304",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستی",
+        "چه",
+        "تو",
+        "کاره"
+      ],
+      "correct_sentence_farsi": "تو چه کاره هستی؟",
+      "correct_sentence_english": "What do you do?",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_305",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "دارا",
+        "است",
+        "تو",
+        "اسم"
+      ],
+      "correct_sentence_farsi": "اسم تو دارا است.",
+      "correct_sentence_english": "Your name is Dara.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_306",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "هستید",
+        "شما",
+        "دبیر",
+        "آیا"
+      ],
+      "correct_sentence_farsi": "آیا شما دبیر هستید؟",
+      "correct_sentence_english": "Are you (pl.) teachers?",
+      "difficulty": "medium"
+    }
+  ]
+}

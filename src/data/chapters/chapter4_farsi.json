@@ -1,0 +1,2785 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "fa",
+    "script": "Persian (Arabic script)",
+    "transliteration_system": "simplified (kh/sh/ch/q/zh)",
+    "created_at": "2026-12",
+    "status": "production-ready"
+  },
+  "lesson_id": "lesson_4",
+  "chapter": 4,
+  "title": "درس چهارم",
+  "title_transliteration": "dars-e chaharom",
+  "title_english": "Lesson Four",
+  "patterns": [
+    {
+      "id": "pattern_1",
+      "label": "Pattern 1 — [pronoun] [noun] دارم / داری / دارد ... (I have ...)",
+      "farsi": "[pronoun] [noun] [دارم / داری / دارد / داریم / دارید / دارند].",
+      "transliteration": "[pronoun] [noun] [daram / dari / darad / darim / darid / darand]",
+      "english": "I / you / he-she / we / you (pl.) / they have a ___.",
+      "grammar_note": "داشتن (dashtan) = 'to have'. The present stem is دار- (dar-), with personal endings -am, -i, -ad, -im, -id, -and. Word order is subject + object + verb, and the object takes no article: من لیوان دارم = 'I have a glass'.",
+      "examples": [
+        {
+          "farsi": "من لیوان دارم.",
+          "transliteration": "man livan daram",
+          "english": "I have a glass.",
+          "id": "pattern_1_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "تو شانه داری.",
+          "transliteration": "to shane dari",
+          "english": "You have a comb.",
+          "id": "pattern_1_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "او کت دارد.",
+          "transliteration": "u kot darad",
+          "english": "He / she has a coat.",
+          "id": "pattern_1_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "ما خانه داریم.",
+          "transliteration": "ma khane darim",
+          "english": "We have a house.",
+          "id": "pattern_1_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "شما ماشین دارید.",
+          "transliteration": "shoma mashin darid",
+          "english": "You (pl.) have a car.",
+          "id": "pattern_1_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آنها کلید دارند.",
+          "transliteration": "anha kelid darand",
+          "english": "They have a key.",
+          "id": "pattern_1_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "من کتاب دارم.",
+          "transliteration": "man ketab daram",
+          "english": "I have a book.",
+          "id": "pattern_1_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "تو میز داری.",
+          "transliteration": "to miz dari",
+          "english": "You have a table.",
+          "id": "pattern_1_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "او دفتر دارد.",
+          "transliteration": "u daftar darad",
+          "english": "He / she has a notebook.",
+          "id": "pattern_1_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "شما بیمارستان دارید.",
+          "transliteration": "shoma bimarestan darid",
+          "english": "You (pl.) have a hospital.",
+          "id": "pattern_1_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آنها پزشک دارند.",
+          "transliteration": "anha pezeshk darand",
+          "english": "They have a doctor.",
+          "id": "pattern_1_ex_11",
+          "audio": null
+        }
+      ],
+      "have_table": [
+        {
+          "farsi": "من دارم",
+          "transliteration": "man daram",
+          "english": "I have"
+        },
+        {
+          "farsi": "تو داری",
+          "transliteration": "to dari",
+          "english": "you have (informal singular)"
+        },
+        {
+          "farsi": "او دارد",
+          "transliteration": "u darad",
+          "english": "he / she has"
+        },
+        {
+          "farsi": "ما داریم",
+          "transliteration": "ma darim",
+          "english": "we have"
+        },
+        {
+          "farsi": "شما دارید",
+          "transliteration": "shoma darid",
+          "english": "you have (formal or plural)"
+        },
+        {
+          "farsi": "آنها دارند",
+          "transliteration": "anha darand",
+          "english": "they have"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_2",
+      "label": "Pattern 2 — این / آن [noun]-ِ [pronoun] است (This / that ___ is mine / yours ...)",
+      "farsi": "این / آن [noun]-ِ [pronoun] است.",
+      "transliteration": "in / an [noun]-e [pronoun] ast",
+      "english": "This / that ___ is my / your / his-her / our / your (pl.) / their ___.",
+      "grammar_note": "این (in) = this (near), آن (an) = that (far). The owner follows the noun with the ezafe: لیوانِ من = 'my glass'. After a noun ending in silent ه the ezafe is written ـهٔ and pronounced -ye: شانهٔ تو, خانهٔ ما.",
+      "examples": [
+        {
+          "farsi": "این لیوانِ من است.",
+          "transliteration": "in livan-e man ast",
+          "english": "This is my glass.",
+          "id": "pattern_2_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آن شانهٔ تو است.",
+          "transliteration": "an shane-ye to ast",
+          "english": "That is your comb.",
+          "id": "pattern_2_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "این کتِ او است.",
+          "transliteration": "in kot-e u ast",
+          "english": "This is his / her coat.",
+          "id": "pattern_2_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آن خانهٔ ما است.",
+          "transliteration": "an khane-ye ma ast",
+          "english": "That is our house.",
+          "id": "pattern_2_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آن ماشینِ شما است.",
+          "transliteration": "an mashin-e shoma ast",
+          "english": "That is your (pl.) car.",
+          "id": "pattern_2_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "این کلیدِ آنها است.",
+          "transliteration": "in kelid-e anha ast",
+          "english": "This is their key.",
+          "id": "pattern_2_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "این کتابِ من است.",
+          "transliteration": "in ketab-e man ast",
+          "english": "This is my book.",
+          "id": "pattern_2_ex_7",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_3",
+      "label": "Pattern 3 — این [noun]، مالِ [owner] است (This ___ belongs to ___)",
+      "farsi": "این [noun]، مالِ [owner] است.",
+      "transliteration": "in [noun], mal-e [owner] ast",
+      "english": "This ___ belongs to ___ / This ___ is ___'s.",
+      "grammar_note": "مال (mal) = 'property of / belonging to'. It takes the ezafe: مالِ من = 'mine', مالِ کاوه = 'Kaveh's'. It is typically used after a statement of possession: من کتاب دارم. این کتاب، مالِ من است.",
+      "examples": [
+        {
+          "farsi": "من کتاب دارم.",
+          "transliteration": "man ketab daram",
+          "english": "I have a book.",
+          "id": "pattern_3_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "این کتاب، مالِ من است.",
+          "transliteration": "in ketab, mal-e man ast",
+          "english": "This book is mine.",
+          "id": "pattern_3_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "ما کلید داریم.",
+          "transliteration": "ma kelid darim",
+          "english": "We have a key.",
+          "id": "pattern_3_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "این کلید، مالِ ما است.",
+          "transliteration": "in kelid, mal-e ma ast",
+          "english": "This key is ours.",
+          "id": "pattern_3_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "تو قلم داری.",
+          "transliteration": "to qalam dari",
+          "english": "You have a pen.",
+          "id": "pattern_3_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "این قلم، مالِ تو است.",
+          "transliteration": "in qalam, mal-e to ast",
+          "english": "This pen is yours.",
+          "id": "pattern_3_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "شما ماشین دارید.",
+          "transliteration": "shoma mashin darid",
+          "english": "You (pl.) have a car.",
+          "id": "pattern_3_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "این ماشین، مالِ شما است.",
+          "transliteration": "in mashin, mal-e shoma ast",
+          "english": "This car is yours (pl.).",
+          "id": "pattern_3_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "او دفتر دارد.",
+          "transliteration": "u daftar darad",
+          "english": "He / she has a notebook.",
+          "id": "pattern_3_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "این دفتر، مالِ او است.",
+          "transliteration": "in daftar, mal-e u ast",
+          "english": "This notebook is his / hers.",
+          "id": "pattern_3_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آنها خانه دارند.",
+          "transliteration": "anha khane darand",
+          "english": "They have a house.",
+          "id": "pattern_3_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "این خانه، مالِ آنها است.",
+          "transliteration": "in khane, mal-e anha ast",
+          "english": "This house is theirs.",
+          "id": "pattern_3_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه کتاب دارد.",
+          "transliteration": "kaveh ketab darad",
+          "english": "Kaveh has a book.",
+          "id": "pattern_3_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "این کتاب، مالِ کاوه است.",
+          "transliteration": "in ketab, mal-e kaveh ast",
+          "english": "This book is Kaveh's.",
+          "id": "pattern_3_ex_14",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_4",
+      "label": "Pattern 4 — آیا این [noun]، مالِ [owner] است؟ (Does this belong to ...?)",
+      "farsi": "آیا این [noun]، مالِ [owner] است؟ — بله، است. / خیر، نیست.",
+      "transliteration": "aya in [noun], mal-e [owner] ast? — bale, ast. / khayr, nist.",
+      "english": "Does this ___ belong to ___? — Yes, it does. / No, it does not.",
+      "grammar_note": "Add آیا at the start of the statement to ask a yes/no question. Short answers: بله، است (yes, it is) or خیر، نیست (no, it is not).",
+      "examples": [
+        {
+          "farsi": "آیا این کتاب، مالِ منیژه است؟",
+          "transliteration": "aya in ketab, mal-e manijhe ast",
+          "english": "Is this book Manijhe's?",
+          "id": "pattern_4_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این خانه، مالِ شما است؟",
+          "transliteration": "aya in khane, mal-e shoma ast",
+          "english": "Is this house yours (pl.)?",
+          "id": "pattern_4_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آن اتاق، مالِ آنها است؟",
+          "transliteration": "aya an otaq, mal-e anha ast",
+          "english": "Is that room theirs?",
+          "id": "pattern_4_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این کلاس، مالِ ما است؟",
+          "transliteration": "aya in kelas, mal-e ma ast",
+          "english": "Is this classroom ours?",
+          "id": "pattern_4_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این مداد، مالِ تو است؟",
+          "transliteration": "aya in medad, mal-e to ast",
+          "english": "Is this pencil yours?",
+          "id": "pattern_4_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این شانه، مالِ مژگان است؟",
+          "transliteration": "aya in shane, mal-e mozhgan ast",
+          "english": "Is this comb Mozhgan's?",
+          "id": "pattern_4_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آن میز، مالِ کاوه است؟",
+          "transliteration": "aya an miz, mal-e kaveh ast",
+          "english": "Is that table Kaveh's?",
+          "id": "pattern_4_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این لیوان، مالِ تو است؟",
+          "transliteration": "aya in livan, mal-e to ast",
+          "english": "Is this glass yours?",
+          "id": "pattern_4_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آن دفتر، مالِ ژاله است؟",
+          "transliteration": "aya an daftar, mal-e zhale ast",
+          "english": "Is that notebook Zhale's?",
+          "id": "pattern_4_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این کارخانه، مالِ آنها است؟",
+          "transliteration": "aya in karkhane, mal-e anha ast",
+          "english": "Is this factory theirs?",
+          "id": "pattern_4_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آیا این خانه، مالِ آقای نانوا است؟",
+          "transliteration": "aya in khane, mal-e aqa-ye nanva ast",
+          "english": "Is this house Mr. Baker's?",
+          "id": "pattern_4_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "بله، است.",
+          "transliteration": "bale, ast",
+          "english": "Yes, it is.",
+          "id": "pattern_4_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، نیست.",
+          "transliteration": "khayr, nist",
+          "english": "No, it is not.",
+          "id": "pattern_4_ex_13",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_5",
+      "label": "Pattern 5 — Negation: ندارم / نداری / ندارد / نداریم / ندارید / ندارند",
+      "farsi": "[pronoun] [noun] [ندارم / نداری / ندارد / نداریم / ندارید / ندارند].",
+      "transliteration": "[pronoun] [noun] [nadaram / nadari / nadarad / nadarim / nadarid / nadarand]",
+      "english": "I / you / he-she / we / you (pl.) / they do not have a ___.",
+      "grammar_note": "Add the prefix ن- (na-) to the verb: دارم → ندارم. A negative ownership sentence is often paired with the matching 'not mine' sentence using نیست: این کلید مالِ من نیست. من کلید ندارم.",
+      "examples": [
+        {
+          "farsi": "این کلید مالِ من نیست.",
+          "transliteration": "in kelid mal-e man nist",
+          "english": "This key is not mine.",
+          "id": "pattern_5_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من کلید ندارم.",
+          "transliteration": "man kelid nadaram",
+          "english": "I do not have a key.",
+          "id": "pattern_5_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "این مداد مالِ تو نیست.",
+          "transliteration": "in medad mal-e to nist",
+          "english": "This pencil is not yours.",
+          "id": "pattern_5_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "تو مداد نداری.",
+          "transliteration": "to medad nadari",
+          "english": "You do not have a pencil.",
+          "id": "pattern_5_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "این ماشین مالِ ما نیست.",
+          "transliteration": "in mashin mal-e ma nist",
+          "english": "This car is not ours.",
+          "id": "pattern_5_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "ما ماشین نداریم.",
+          "transliteration": "ma mashin nadarim",
+          "english": "We do not have a car.",
+          "id": "pattern_5_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "این خانه مالِ شما نیست.",
+          "transliteration": "in khane mal-e shoma nist",
+          "english": "This house is not yours (pl.).",
+          "id": "pattern_5_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "شما خانه ندارید.",
+          "transliteration": "shoma khane nadarid",
+          "english": "You (pl.) do not have a house.",
+          "id": "pattern_5_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "این دفتر مالِ او نیست.",
+          "transliteration": "in daftar mal-e u nist",
+          "english": "This notebook is not his / hers.",
+          "id": "pattern_5_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "او دفتر ندارد.",
+          "transliteration": "u daftar nadarad",
+          "english": "He / she does not have a notebook.",
+          "id": "pattern_5_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "این کتاب مالِ آنها نیست.",
+          "transliteration": "in ketab mal-e anha nist",
+          "english": "This book is not theirs.",
+          "id": "pattern_5_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "آنها کتاب ندارند.",
+          "transliteration": "anha ketab nadarand",
+          "english": "They do not have a book.",
+          "id": "pattern_5_ex_12",
+          "audio": null
+        }
+      ],
+      "negative_table": [
+        {
+          "farsi": "من ندارم",
+          "transliteration": "man nadaram",
+          "english": "I do not have"
+        },
+        {
+          "farsi": "تو نداری",
+          "transliteration": "to nadari",
+          "english": "you do not have (informal singular)"
+        },
+        {
+          "farsi": "او ندارد",
+          "transliteration": "u nadarad",
+          "english": "he / she does not have"
+        },
+        {
+          "farsi": "ما نداریم",
+          "transliteration": "ma nadarim",
+          "english": "we do not have"
+        },
+        {
+          "farsi": "شما ندارید",
+          "transliteration": "shoma nadarid",
+          "english": "you do not have (formal or plural)"
+        },
+        {
+          "farsi": "آنها ندارند",
+          "transliteration": "anha nadarand",
+          "english": "they do not have"
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_6",
+      "label": "Pattern 6 — آیا [subject] [noun] دارد؟ (Yes / no questions about having)",
+      "farsi": "آیا [subject] [noun] [دارم / داری / دارد / داریم / دارید / دارند]؟ — بله، ... دارد. / خیر، ... ندارد.",
+      "transliteration": "aya [subject] [noun] [daram / dari / darad / darim / darid / darand]? — bale, ... darad. / khayr, ... nadarad.",
+      "english": "Does / do ___ have a ___? — Yes, ... have. / No, ... do not have.",
+      "grammar_note": "The verb agrees with the subject, and answers switch perspective: a question to تو is answered with من, and a question to شما is answered with ما. Two subjects joined by و take the plural verb: دارا و سارا ... دارند.",
+      "examples": [
+        {
+          "farsi": "آیا تو کلید داری؟",
+          "transliteration": "aya to kelid dari",
+          "english": "Do you have a key?",
+          "id": "pattern_6_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "بله، من کلید دارم.",
+          "transliteration": "bale, man kelid daram",
+          "english": "Yes, I have a key.",
+          "id": "pattern_6_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، من کلید ندارم.",
+          "transliteration": "khayr, man kelid nadaram",
+          "english": "No, I do not have a key.",
+          "id": "pattern_6_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "آیا سارا دفتر دارد؟",
+          "transliteration": "aya sara daftar darad",
+          "english": "Does Sara have a notebook?",
+          "id": "pattern_6_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها ماشین دارند؟",
+          "transliteration": "aya anha mashin darand",
+          "english": "Do they have a car?",
+          "id": "pattern_6_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "آیا شما کتاب دارید؟",
+          "transliteration": "aya shoma ketab darid",
+          "english": "Do you (pl.) have a book?",
+          "id": "pattern_6_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "بله، ما کتاب داریم.",
+          "transliteration": "bale, ma ketab darim",
+          "english": "Yes, we have a book.",
+          "id": "pattern_6_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، ما کتاب نداریم.",
+          "transliteration": "khayr, ma ketab nadarim",
+          "english": "No, we do not have a book.",
+          "id": "pattern_6_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "آیا کاوه مداد دارد؟",
+          "transliteration": "aya kaveh medad darad",
+          "english": "Does Kaveh have a pencil?",
+          "id": "pattern_6_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "آیا دارا و سارا کلید دارند؟",
+          "transliteration": "aya dara va sara kelid darand",
+          "english": "Do Dara and Sara have a key?",
+          "id": "pattern_6_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "آیا دارا لیوان دارد؟",
+          "transliteration": "aya dara livan darad",
+          "english": "Does Dara have a glass?",
+          "id": "pattern_6_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "آیا مریم و منیژه شانه دارند؟",
+          "transliteration": "aya maryam va manijhe shane darand",
+          "english": "Do Maryam and Manijhe have a comb?",
+          "id": "pattern_6_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "آیا آنها خانه دارند؟",
+          "transliteration": "aya anha khane darand",
+          "english": "Do they have a house?",
+          "id": "pattern_6_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "آیا من دفتر دارم؟",
+          "transliteration": "aya man daftar daram",
+          "english": "Do I have a notebook?",
+          "id": "pattern_6_ex_14",
+          "audio": null
+        },
+        {
+          "farsi": "بله، تو دفتر داری.",
+          "transliteration": "bale, to daftar dari",
+          "english": "Yes, you have a notebook.",
+          "id": "pattern_6_ex_15",
+          "audio": null
+        },
+        {
+          "farsi": "خیر، تو دفتر نداری.",
+          "transliteration": "khayr, to daftar nadari",
+          "english": "No, you do not have a notebook.",
+          "id": "pattern_6_ex_16",
+          "audio": null
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_7",
+      "label": "Pattern 7 — Numbers 1–10 + noun",
+      "farsi": "[number] [noun]",
+      "transliteration": "[number] [noun]",
+      "english": "one / two / three ... ten ___",
+      "grammar_note": "A noun after a number stays singular in Persian: دو کتاب (literally 'two book'), not a plural form. There is no ezafe between the number and the noun.",
+      "examples": [
+        {
+          "farsi": "یک کتاب",
+          "transliteration": "yek ketab",
+          "english": "one book",
+          "id": "pattern_7_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "دو کتاب",
+          "transliteration": "do ketab",
+          "english": "two books",
+          "id": "pattern_7_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "سه کتاب",
+          "transliteration": "se ketab",
+          "english": "three books",
+          "id": "pattern_7_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "چهار کتاب",
+          "transliteration": "chahar ketab",
+          "english": "four books",
+          "id": "pattern_7_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "پنج کتاب",
+          "transliteration": "panj ketab",
+          "english": "five books",
+          "id": "pattern_7_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "شش کتاب",
+          "transliteration": "shesh ketab",
+          "english": "six books",
+          "id": "pattern_7_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "هفت کتاب",
+          "transliteration": "haft ketab",
+          "english": "seven books",
+          "id": "pattern_7_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "هشت کتاب",
+          "transliteration": "hasht ketab",
+          "english": "eight books",
+          "id": "pattern_7_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "نه کتاب",
+          "transliteration": "noh ketab",
+          "english": "nine books",
+          "id": "pattern_7_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "ده کتاب",
+          "transliteration": "dah ketab",
+          "english": "ten books",
+          "id": "pattern_7_ex_10",
+          "audio": null
+        }
+      ],
+      "numbers_table": [
+        {
+          "farsi": "یک (۱)",
+          "transliteration": "yek",
+          "english": "one"
+        },
+        {
+          "farsi": "دو (۲)",
+          "transliteration": "do",
+          "english": "two"
+        },
+        {
+          "farsi": "سه (۳)",
+          "transliteration": "se",
+          "english": "three"
+        },
+        {
+          "farsi": "چهار (۴)",
+          "transliteration": "chahar",
+          "english": "four"
+        },
+        {
+          "farsi": "پنج (۵)",
+          "transliteration": "panj",
+          "english": "five"
+        },
+        {
+          "farsi": "شش (۶)",
+          "transliteration": "shesh",
+          "english": "six"
+        },
+        {
+          "farsi": "هفت (۷)",
+          "transliteration": "haft",
+          "english": "seven"
+        },
+        {
+          "farsi": "هشت (۸)",
+          "transliteration": "hasht",
+          "english": "eight"
+        },
+        {
+          "farsi": "نه (۹)",
+          "transliteration": "noh",
+          "english": "nine"
+        },
+        {
+          "farsi": "ده (۱۰)",
+          "transliteration": "dah",
+          "english": "ten"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_8",
+      "label": "Pattern 8 — [subject] چند [noun] دارد؟ (How many ... does ... have?)",
+      "farsi": "[subject] چند [noun] [verb]؟ — [subject] [number] [noun] [verb].",
+      "transliteration": "[subject] chand [noun] [verb]? — [subject] [number] [noun] [verb]",
+      "english": "How many ___ does ___ have? — ___ has [number] ___.",
+      "grammar_note": "چند (chand) = 'how many'. It takes the place of the number and, like numbers, is followed by a singular noun. The answer simply replaces چند with a number.",
+      "examples": [
+        {
+          "farsi": "تو چند قلم داری؟",
+          "transliteration": "to chand qalam dari",
+          "english": "How many pens do you have?",
+          "id": "pattern_8_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "من هفت قلم دارم.",
+          "transliteration": "man haft qalam daram",
+          "english": "I have seven pens.",
+          "id": "pattern_8_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "مریم چند دفتر دارد؟",
+          "transliteration": "maryam chand daftar darad",
+          "english": "How many notebooks does Maryam have?",
+          "id": "pattern_8_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "مریم سه دفتر دارد.",
+          "transliteration": "maryam se daftar darad",
+          "english": "Maryam has three notebooks.",
+          "id": "pattern_8_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه چند لیوان دارد؟",
+          "transliteration": "kaveh chand livan darad",
+          "english": "How many glasses does Kaveh have?",
+          "id": "pattern_8_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه دو لیوان دارد.",
+          "transliteration": "kaveh do livan darad",
+          "english": "Kaveh has two glasses.",
+          "id": "pattern_8_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی چند ماشین دارد؟",
+          "transliteration": "aqa-ye javadi chand mashin darad",
+          "english": "How many cars does Mr. Javadi have?",
+          "id": "pattern_8_ex_7",
+          "audio": null
+        },
+        {
+          "farsi": "آقای جوادی یک ماشین دارد.",
+          "transliteration": "aqa-ye javadi yek mashin darad",
+          "english": "Mr. Javadi has one car.",
+          "id": "pattern_8_ex_8",
+          "audio": null
+        },
+        {
+          "farsi": "این پسر چند شیرینی دارد؟",
+          "transliteration": "in pesar chand shirini darad",
+          "english": "How many pastries does this boy have?",
+          "id": "pattern_8_ex_9",
+          "audio": null
+        },
+        {
+          "farsi": "این پسر ده شیرینی دارد.",
+          "transliteration": "in pesar dah shirini darad",
+          "english": "This boy has ten pastries.",
+          "id": "pattern_8_ex_10",
+          "audio": null
+        },
+        {
+          "farsi": "این خانه چند اتاق دارد؟",
+          "transliteration": "in khane chand otaq darad",
+          "english": "How many rooms does this house have?",
+          "id": "pattern_8_ex_11",
+          "audio": null
+        },
+        {
+          "farsi": "این خانه چهار اتاق دارد.",
+          "transliteration": "in khane chahar otaq darad",
+          "english": "This house has four rooms.",
+          "id": "pattern_8_ex_12",
+          "audio": null
+        },
+        {
+          "farsi": "این دختر چند سیب دارد؟",
+          "transliteration": "in dokhtar chand sib darad",
+          "english": "How many apples does this girl have?",
+          "id": "pattern_8_ex_13",
+          "audio": null
+        },
+        {
+          "farsi": "این دختر پنج سیب دارد.",
+          "transliteration": "in dokhtar panj sib darad",
+          "english": "This girl has five apples.",
+          "id": "pattern_8_ex_14",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_9",
+      "label": "Pattern 9 — Counting people, hands and fingers (نفر، دست، انگشت)",
+      "farsi": "[number] نفر [number] دست دارند.",
+      "transliteration": "[number] nafar [number] dast darand",
+      "english": "[number] people have [number] hands.",
+      "grammar_note": "نفر (nafar) is used to count people: دو نفر = 'two people'. Each person has two hands (دست) and each hand has five fingers (انگشت), which makes a good counting drill. With 'one person' the verb is singular (دارد); with two or more people it is plural (دارند).",
+      "examples": [
+        {
+          "farsi": "این یک نفر دو دست دارد.",
+          "transliteration": "in yek nafar do dast darad",
+          "english": "This one person has two hands.",
+          "id": "pattern_9_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "دو نفر چهار دست دارند.",
+          "transliteration": "do nafar chahar dast darand",
+          "english": "Two people have four hands.",
+          "id": "pattern_9_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "سه نفر شش دست دارند.",
+          "transliteration": "se nafar shesh dast darand",
+          "english": "Three people have six hands.",
+          "id": "pattern_9_ex_3",
+          "audio": null
+        },
+        {
+          "farsi": "چهار نفر هشت دست دارند.",
+          "transliteration": "chahar nafar hasht dast darand",
+          "english": "Four people have eight hands.",
+          "id": "pattern_9_ex_4",
+          "audio": null
+        },
+        {
+          "farsi": "پنج نفر ده دست دارند.",
+          "transliteration": "panj nafar dah dast darand",
+          "english": "Five people have ten hands.",
+          "id": "pattern_9_ex_5",
+          "audio": null
+        },
+        {
+          "farsi": "یک دست پنج انگشت دارد.",
+          "transliteration": "yek dast panj angosht darad",
+          "english": "One hand has five fingers.",
+          "id": "pattern_9_ex_6",
+          "audio": null
+        },
+        {
+          "farsi": "دو دست ده انگشت دارد.",
+          "transliteration": "do dast dah angosht darad",
+          "english": "Two hands have ten fingers.",
+          "id": "pattern_9_ex_7",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "pattern_10",
+      "label": "Pattern 10 — [person] [number] سال دارد (Age)",
+      "farsi": "[person] [number] سال دارد.",
+      "transliteration": "[person] [number] sal darad",
+      "english": "___ is [number] years old.",
+      "grammar_note": "Persian expresses age with 'to have': ژاله ده سال دارد = literally 'Zhale has ten years'. سال (sal) = 'year' and stays singular after the number.",
+      "examples": [
+        {
+          "farsi": "ژاله ده سال دارد.",
+          "transliteration": "zhale dah sal darad",
+          "english": "Zhale is ten years old.",
+          "id": "pattern_10_ex_1",
+          "audio": null
+        },
+        {
+          "farsi": "سارا نه سال دارد.",
+          "transliteration": "sara noh sal darad",
+          "english": "Sara is nine years old.",
+          "id": "pattern_10_ex_2",
+          "audio": null
+        },
+        {
+          "farsi": "برادرِ بهرام پنج سال دارد.",
+          "transliteration": "baradar-e bahram panj sal darad",
+          "english": "Bahram's brother is five years old.",
+          "id": "pattern_10_ex_3",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "vocabulary": {
+    "nouns_objects": [
+      {
+        "farsi": "لیوان",
+        "transliteration": "livan",
+        "english": "glass / cup",
+        "id": "vocab_401",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کلید",
+        "transliteration": "kelid",
+        "english": "key",
+        "id": "vocab_402",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کت",
+        "transliteration": "kot",
+        "english": "coat / jacket",
+        "id": "vocab_403",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ماشین",
+        "transliteration": "mashin",
+        "english": "car / machine",
+        "id": "vocab_404",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سیب",
+        "transliteration": "sib",
+        "english": "apple",
+        "id": "vocab_405",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "صندلی",
+        "transliteration": "sandali",
+        "english": "chair",
+        "id": "vocab_406",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "صابون",
+        "transliteration": "sabun",
+        "english": "soap",
+        "id": "vocab_407",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شیرینی",
+        "transliteration": "shirini",
+        "english": "pastry / sweet",
+        "id": "vocab_408",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "کتابخانه",
+        "transliteration": "ketabkhane",
+        "english": "bookcase / library",
+        "id": "vocab_409",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بخاری",
+        "transliteration": "bokhari",
+        "english": "heater / stove",
+        "id": "vocab_410",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "تخت‌خواب",
+        "transliteration": "takht-e khab",
+        "english": "bed",
+        "id": "vocab_411",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پنجره",
+        "transliteration": "panjare",
+        "english": "window",
+        "id": "vocab_412",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خامه",
+        "transliteration": "khame",
+        "english": "cream",
+        "id": "vocab_413",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_places": [
+      {
+        "farsi": "اتاق",
+        "transliteration": "otaq",
+        "english": "room",
+        "id": "vocab_414",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "راهرو",
+        "transliteration": "rahro",
+        "english": "hallway / corridor",
+        "id": "vocab_415",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "بیمارستان",
+        "transliteration": "bimarestan",
+        "english": "hospital",
+        "id": "vocab_416",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_people": [
+      {
+        "farsi": "خواهر",
+        "transliteration": "khahar",
+        "english": "sister",
+        "id": "vocab_417",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "برادر",
+        "transliteration": "baradar",
+        "english": "brother",
+        "id": "vocab_418",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "همکلاس",
+        "transliteration": "hamkelas",
+        "english": "classmate",
+        "id": "vocab_419",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "همسایه",
+        "transliteration": "hamsaye",
+        "english": "neighbour",
+        "id": "vocab_420",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نفر",
+        "transliteration": "nafar",
+        "english": "person (counting word for people)",
+        "id": "vocab_421",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_body": [
+      {
+        "farsi": "دست",
+        "transliteration": "dast",
+        "english": "hand",
+        "id": "vocab_422",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "انگشت",
+        "transliteration": "angosht",
+        "english": "finger",
+        "id": "vocab_423",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "nouns_time_nature": [
+      {
+        "farsi": "سال",
+        "transliteration": "sal",
+        "english": "year (also used for age)",
+        "id": "vocab_424",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "فصل",
+        "transliteration": "fasl",
+        "english": "season",
+        "id": "vocab_425",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "تابستان",
+        "transliteration": "tabestan",
+        "english": "summer",
+        "id": "vocab_426",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "زمستان",
+        "transliteration": "zemestan",
+        "english": "winter",
+        "id": "vocab_427",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هوا",
+        "transliteration": "hava",
+        "english": "weather / air",
+        "id": "vocab_428",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "صدا",
+        "transliteration": "seda",
+        "english": "sound / voice",
+        "id": "vocab_429",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "خواب",
+        "transliteration": "khab",
+        "english": "sleep / asleep",
+        "id": "vocab_430",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      }
+    ],
+    "numbers": [
+      {
+        "farsi": "یک",
+        "transliteration": "yek",
+        "english": "one (۱)",
+        "id": "vocab_431",
+        "audio": null,
+        "difficulty": "easy",
+        "note": "Also the indefinite 'a / one' (see lesson 3)"
+      },
+      {
+        "farsi": "دو",
+        "transliteration": "do",
+        "english": "two (۲)",
+        "id": "vocab_432",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "سه",
+        "transliteration": "se",
+        "english": "three (۳)",
+        "id": "vocab_433",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چهار",
+        "transliteration": "chahar",
+        "english": "four (۴)",
+        "id": "vocab_434",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "پنج",
+        "transliteration": "panj",
+        "english": "five (۵)",
+        "id": "vocab_435",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "شش",
+        "transliteration": "shesh",
+        "english": "six (۶)",
+        "id": "vocab_436",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هفت",
+        "transliteration": "haft",
+        "english": "seven (۷)",
+        "id": "vocab_437",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هشت",
+        "transliteration": "hasht",
+        "english": "eight (۸)",
+        "id": "vocab_438",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نه",
+        "transliteration": "noh",
+        "english": "nine (۹)",
+        "id": "vocab_439",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ده",
+        "transliteration": "dah",
+        "english": "ten (۱۰)",
+        "id": "vocab_440",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "function_words": [
+      {
+        "farsi": "مال",
+        "transliteration": "mal",
+        "english": "belonging to / property of",
+        "id": "vocab_441",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "چند",
+        "transliteration": "chand",
+        "english": "how many",
+        "id": "vocab_442",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "هم",
+        "transliteration": "ham",
+        "english": "also / too",
+        "id": "vocab_443",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "وجود دارد",
+        "transliteration": "vojud darad",
+        "english": "there is / there exists",
+        "id": "vocab_444",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "این",
+        "transliteration": "in",
+        "english": "this",
+        "id": "vocab_445",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Used in earlier lessons' examples"
+      },
+      {
+        "farsi": "آن",
+        "transliteration": "an",
+        "english": "that",
+        "id": "vocab_446",
+        "audio": null,
+        "image": null,
+        "difficulty": "easy",
+        "note": "Review from lesson 3"
+      }
+    ],
+    "verbs": [
+      {
+        "farsi": "داشتن",
+        "transliteration": "dashtan",
+        "english": "to have (infinitive)",
+        "id": "vocab_447",
+        "audio": null,
+        "difficulty": "easy",
+        "note": "Present stem: دار- (dar-)"
+      }
+    ],
+    "have_forms": [
+      {
+        "farsi": "دارم",
+        "transliteration": "daram",
+        "english": "I have",
+        "id": "vocab_448",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "داری",
+        "transliteration": "dari",
+        "english": "you have (singular)",
+        "id": "vocab_449",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دارد",
+        "transliteration": "darad",
+        "english": "he / she / it has",
+        "id": "vocab_450",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "داریم",
+        "transliteration": "darim",
+        "english": "we have",
+        "id": "vocab_451",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دارید",
+        "transliteration": "darid",
+        "english": "you have (plural / formal)",
+        "id": "vocab_452",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "دارند",
+        "transliteration": "darand",
+        "english": "they have",
+        "id": "vocab_453",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ],
+    "have_negative_forms": [
+      {
+        "farsi": "ندارم",
+        "transliteration": "nadaram",
+        "english": "I do not have",
+        "id": "vocab_454",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نداری",
+        "transliteration": "nadari",
+        "english": "you do not have (singular)",
+        "id": "vocab_455",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ندارد",
+        "transliteration": "nadarad",
+        "english": "he / she / it does not have",
+        "id": "vocab_456",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "نداریم",
+        "transliteration": "nadarim",
+        "english": "we do not have",
+        "id": "vocab_457",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ندارید",
+        "transliteration": "nadarid",
+        "english": "you do not have (plural / formal)",
+        "id": "vocab_458",
+        "audio": null,
+        "difficulty": "easy"
+      },
+      {
+        "farsi": "ندارند",
+        "transliteration": "nadarand",
+        "english": "they do not have",
+        "id": "vocab_459",
+        "audio": null,
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "adjectives": [
+    {
+      "farsi": "گرم",
+      "transliteration": "garm",
+      "english": "hot / warm",
+      "opposite": {
+        "farsi": "سرد",
+        "transliteration": "sard",
+        "english": "cold",
+        "id": "vocab_461",
+        "audio": null,
+        "image": null
+      },
+      "id": "vocab_460",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy"
+    },
+    {
+      "farsi": "بیدار",
+      "transliteration": "bidar",
+      "english": "awake",
+      "opposite": {
+        "farsi": "خواب",
+        "transliteration": "khab",
+        "english": "asleep",
+        "id": "vocab_463",
+        "audio": null,
+        "image": null
+      },
+      "id": "vocab_462",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy",
+      "note": "In the lesson text خواب is used as an adjective: کاوه خواب نیست. او بیدار است."
+    },
+    {
+      "farsi": "سنگین",
+      "transliteration": "sangin",
+      "english": "heavy",
+      "id": "vocab_464",
+      "audio": null,
+      "image": null,
+      "difficulty": "easy",
+      "note": "Review from lesson 2"
+    }
+  ],
+  "reading_texts": [
+    {
+      "id": "text_1",
+      "title": "متن — بهرام و خانهٔ کاوه",
+      "title_english": "Reading Text — Bahram and Kaveh's House",
+      "sentences": [
+        {
+          "farsi": "این پسر بهرام است.",
+          "transliteration": "in pesar bahram ast",
+          "english": "This boy is Bahram.",
+          "id": "text_1_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام دوستِ کاوه و دارا است.",
+          "transliteration": "bahram dust-e kaveh va dara ast",
+          "english": "Bahram is a friend of Kaveh and Dara.",
+          "id": "text_1_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه، دارا و بهرام همکلاس هستند.",
+          "transliteration": "kaveh, dara va bahram hamkelas hastand",
+          "english": "Kaveh, Dara and Bahram are classmates.",
+          "id": "text_1_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه یک خواهر دارد.",
+          "transliteration": "kaveh yek khahar darad",
+          "english": "Kaveh has one sister.",
+          "id": "text_1_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "اسمِ خواهرِ کاوه، ژاله است.",
+          "transliteration": "esm-e khahar-e kaveh, zhale ast",
+          "english": "The name of Kaveh's sister is Zhale.",
+          "id": "text_1_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "ژاله ده سال دارد.",
+          "transliteration": "zhale dah sal darad",
+          "english": "Zhale is ten years old.",
+          "id": "text_1_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "دارا هم یک خواهر دارد.",
+          "transliteration": "dara ham yek khahar darad",
+          "english": "Dara also has a sister.",
+          "id": "text_1_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "اسمِ خواهرِ دارا، سارا است.",
+          "transliteration": "esm-e khahar-e dara, sara ast",
+          "english": "The name of Dara's sister is Sara.",
+          "id": "text_1_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "سارا نه سال دارد.",
+          "transliteration": "sara noh sal darad",
+          "english": "Sara is nine years old.",
+          "id": "text_1_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام خواهر ندارد.",
+          "transliteration": "bahram khahar nadarad",
+          "english": "Bahram does not have a sister.",
+          "id": "text_1_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "او یک برادر کوچک دارد.",
+          "transliteration": "u yek baradar-e kuchak darad",
+          "english": "He has a little brother.",
+          "id": "text_1_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "برادرِ بهرام پنج سال دارد.",
+          "transliteration": "baradar-e bahram panj sal darad",
+          "english": "Bahram's brother is five years old.",
+          "id": "text_1_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "اسم او بهروز است.",
+          "transliteration": "esm-e u behruz ast",
+          "english": "His name is Behruz.",
+          "id": "text_1_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "اینجا خانهٔ کاوه است.",
+          "transliteration": "inja khane-ye kaveh ast",
+          "english": "This is Kaveh's house.",
+          "id": "text_1_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام همسایهٔ کاوه است.",
+          "transliteration": "bahram hamsaye-ye kaveh ast",
+          "english": "Bahram is Kaveh's neighbour.",
+          "id": "text_1_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "خانهٔ کاوه چهار اتاق و یک راهرو دارد.",
+          "transliteration": "khane-ye kaveh chahar otaq va yek rahro darad",
+          "english": "Kaveh's house has four rooms and a hallway.",
+          "id": "text_1_sent_16",
+          "audio": null
+        },
+        {
+          "farsi": "این اتاق، مالِ کاوه و ژاله است.",
+          "transliteration": "in otaq, mal-e kaveh va zhale ast",
+          "english": "This room belongs to Kaveh and Zhale.",
+          "id": "text_1_sent_17",
+          "audio": null
+        },
+        {
+          "farsi": "اتاقِ کاوه و ژاله یک پنجرهٔ بزرگ دارد.",
+          "transliteration": "otaq-e kaveh va zhale yek panjare-ye bozorg darad",
+          "english": "Kaveh and Zhale's room has a big window.",
+          "id": "text_1_sent_18",
+          "audio": null
+        },
+        {
+          "farsi": "آنها یک میز و دو صندلی دارند.",
+          "transliteration": "anha yek miz va do sandali darand",
+          "english": "They have a table and two chairs.",
+          "id": "text_1_sent_19",
+          "audio": null
+        },
+        {
+          "farsi": "خانهٔ بهرام و بهروز سه اتاق دارد.",
+          "transliteration": "khane-ye bahram va behruz se otaq darad",
+          "english": "Bahram and Behruz's house has three rooms.",
+          "id": "text_1_sent_20",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام و بهروز یک اتاق دارند.",
+          "transliteration": "bahram va behruz yek otaq darand",
+          "english": "Bahram and Behruz have one room.",
+          "id": "text_1_sent_21",
+          "audio": null
+        },
+        {
+          "farsi": "در اتاقِ آنها یک کتابخانهٔ کوچک وجود دارد.",
+          "transliteration": "dar otaq-e anha yek ketabkhane-ye kuchak vojud darad",
+          "english": "There is a small bookcase in their room.",
+          "id": "text_1_sent_22",
+          "audio": null
+        },
+        {
+          "farsi": "بهرام و بهروز هم یک میز و دو صندلی دارند.",
+          "transliteration": "bahram va behruz ham yek miz va do sandali darand",
+          "english": "Bahram and Behruz also have a table and two chairs.",
+          "id": "text_1_sent_23",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه و ژاله کتابخانه ندارند.",
+          "transliteration": "kaveh va zhale ketabkhane nadarand",
+          "english": "Kaveh and Zhale do not have a bookcase.",
+          "id": "text_1_sent_24",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "text_2",
+      "title": "جملات دیکته — [xa] و [s]",
+      "title_english": "Dictation sentences — the sounds [xa] and [s]",
+      "sentences": [
+        {
+          "farsi": "کاوه در خانه است.",
+          "transliteration": "kaveh dar khane ast",
+          "english": "Kaveh is at home.",
+          "id": "text_2_sent_1",
+          "audio": null
+        },
+        {
+          "farsi": "او نزدیکِ بخاری است.",
+          "transliteration": "u nazdik-e bokhari ast",
+          "english": "He is near the heater.",
+          "id": "text_2_sent_2",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه خواب نیست.",
+          "transliteration": "kaveh khab nist",
+          "english": "Kaveh is not asleep.",
+          "id": "text_2_sent_3",
+          "audio": null
+        },
+        {
+          "farsi": "او بیدار است.",
+          "transliteration": "u bidar ast",
+          "english": "He is awake.",
+          "id": "text_2_sent_4",
+          "audio": null
+        },
+        {
+          "farsi": "خواهرِ کاوه در اتاق است.",
+          "transliteration": "khahar-e kaveh dar otaq ast",
+          "english": "Kaveh's sister is in the room.",
+          "id": "text_2_sent_5",
+          "audio": null
+        },
+        {
+          "farsi": "او در تخت‌خواب است.",
+          "transliteration": "u dar takht-e khab ast",
+          "english": "She is in bed.",
+          "id": "text_2_sent_6",
+          "audio": null
+        },
+        {
+          "farsi": "او خواب است.",
+          "transliteration": "u khab ast",
+          "english": "She is asleep.",
+          "id": "text_2_sent_7",
+          "audio": null
+        },
+        {
+          "farsi": "این صدا، صدای دبیر است.",
+          "transliteration": "in seda, seda-ye dabir ast",
+          "english": "This sound is the teacher's voice.",
+          "id": "text_2_sent_8",
+          "audio": null
+        },
+        {
+          "farsi": "صدای دبیر بلند است.",
+          "transliteration": "seda-ye dabir boland ast",
+          "english": "The teacher's voice is loud.",
+          "id": "text_2_sent_9",
+          "audio": null
+        },
+        {
+          "farsi": "دبیر نزدیکِ صندلی است.",
+          "transliteration": "dabir nazdik-e sandali ast",
+          "english": "The teacher is near the chair.",
+          "id": "text_2_sent_10",
+          "audio": null
+        },
+        {
+          "farsi": "صندلی در کلاس است.",
+          "transliteration": "sandali dar kelas ast",
+          "english": "The chair is in the classroom.",
+          "id": "text_2_sent_11",
+          "audio": null
+        },
+        {
+          "farsi": "این صابون است.",
+          "transliteration": "in sabun ast",
+          "english": "This is soap.",
+          "id": "text_2_sent_12",
+          "audio": null
+        },
+        {
+          "farsi": "دارا صابون دارد.",
+          "transliteration": "dara sabun darad",
+          "english": "Dara has soap.",
+          "id": "text_2_sent_13",
+          "audio": null
+        },
+        {
+          "farsi": "کاوه صابون ندارد.",
+          "transliteration": "kaveh sabun nadarad",
+          "english": "Kaveh does not have soap.",
+          "id": "text_2_sent_14",
+          "audio": null
+        },
+        {
+          "farsi": "الآن فصلِ تابستان است.",
+          "transliteration": "alan fasl-e tabestan ast",
+          "english": "It is summer now.",
+          "id": "text_2_sent_15",
+          "audio": null
+        },
+        {
+          "farsi": "در فصلِ تابستان هوا گرم است.",
+          "transliteration": "dar fasl-e tabestan hava garm ast",
+          "english": "In summer the weather is hot.",
+          "id": "text_2_sent_16",
+          "audio": null
+        },
+        {
+          "farsi": "در فصلِ زمستان هوا گرم نیست.",
+          "transliteration": "dar fasl-e zemestan hava garm nist",
+          "english": "In winter the weather is not hot.",
+          "id": "text_2_sent_17",
+          "audio": null
+        },
+        {
+          "farsi": "در فصلِ زمستان هوا سرد است.",
+          "transliteration": "dar fasl-e zemestan hava sard ast",
+          "english": "In winter the weather is cold.",
+          "id": "text_2_sent_18",
+          "audio": null
+        }
+      ],
+      "difficulty": "easy"
+    }
+  ],
+  "summary": {
+    "title": "خلاصه",
+    "title_english": "Summary",
+    "sentence_structures": [
+      {
+        "type": "Having (affirmative)",
+        "structure_farsi": "[pronoun] + [noun] + [دارم / داری / دارد / داریم / دارید / دارند]",
+        "example_farsi": "ما خانه داریم.",
+        "example_english": "We have a house."
+      },
+      {
+        "type": "Having (negative)",
+        "structure_farsi": "[pronoun] + [noun] + [ندارم / نداری / ندارد / نداریم / ندارید / ندارند]",
+        "example_farsi": "او خانه ندارد.",
+        "example_english": "He / she does not have a house."
+      },
+      {
+        "type": "Yes / no question about having",
+        "structure_farsi": "آیا + [pronoun] + [noun] + [verb]؟",
+        "example_farsi": "آیا آنها خانه دارند؟",
+        "example_english": "Do they have a house?"
+      },
+      {
+        "type": "Ownership with ezafe",
+        "structure_farsi": "این / آن + [noun]-ِ [pronoun] + است",
+        "example_farsi": "این لیوانِ من است.",
+        "example_english": "This is my glass."
+      },
+      {
+        "type": "Ownership with مال",
+        "structure_farsi": "این [noun]، مالِ [pronoun / name] + است",
+        "example_farsi": "این خانه، مالِ ما است.",
+        "example_english": "This house is ours."
+      },
+      {
+        "type": "Negative ownership",
+        "structure_farsi": "این [noun] مالِ [pronoun / name] + نیست",
+        "example_farsi": "این کلید مالِ من نیست.",
+        "example_english": "This key is not mine."
+      },
+      {
+        "type": "How many",
+        "structure_farsi": "[subject] + چند + [noun] + [verb]؟ — [subject] + [number] + [noun] + [verb]",
+        "example_farsi": "کاوه چند لیوان دارد؟ — کاوه دو لیوان دارد.",
+        "example_english": "How many glasses does Kaveh have? — Kaveh has two glasses."
+      },
+      {
+        "type": "Age",
+        "structure_farsi": "[person] + [number] + سال + دارد",
+        "example_farsi": "ژاله ده سال دارد.",
+        "example_english": "Zhale is ten years old."
+      }
+    ],
+    "vocabulary_groups": {
+      "possessions": [
+        "لیوان",
+        "کلید",
+        "کت",
+        "ماشین",
+        "سیب",
+        "صندلی",
+        "صابون",
+        "شیرینی",
+        "کتابخانه",
+        "بخاری",
+        "تخت‌خواب",
+        "پنجره",
+        "خامه"
+      ],
+      "rooms_and_places": [
+        "اتاق",
+        "راهرو",
+        "بیمارستان"
+      ],
+      "people": [
+        "خواهر",
+        "برادر",
+        "همکلاس",
+        "همسایه",
+        "نفر"
+      ],
+      "body": [
+        "دست",
+        "انگشت"
+      ],
+      "numbers": [
+        "یک",
+        "دو",
+        "سه",
+        "چهار",
+        "پنج",
+        "شش",
+        "هفت",
+        "هشت",
+        "نه",
+        "ده"
+      ],
+      "time_and_nature": [
+        "سال",
+        "فصل",
+        "تابستان",
+        "زمستان",
+        "هوا",
+        "صدا",
+        "خواب"
+      ],
+      "adjectives_new": [
+        "گرم",
+        "سرد",
+        "بیدار"
+      ],
+      "have_affirmative": [
+        "دارم",
+        "داری",
+        "دارد",
+        "داریم",
+        "دارید",
+        "دارند"
+      ],
+      "have_negative": [
+        "ندارم",
+        "نداری",
+        "ندارد",
+        "نداریم",
+        "ندارید",
+        "ندارند"
+      ],
+      "question_words": [
+        "آیا",
+        "چند"
+      ],
+      "function_words": [
+        "مال",
+        "هم",
+        "وجود دارد"
+      ],
+      "ownership_phrases": [
+        "مالِ من",
+        "مالِ تو",
+        "مالِ او",
+        "مالِ ما",
+        "مالِ شما",
+        "مالِ آنها"
+      ]
+    }
+  },
+  "dictation_section": {
+    "title": "دیکته و رسم‌الخط",
+    "title_english": "Dictation and Writing",
+    "letter": "خا / خوا ، س / ص",
+    "phoneme_note": "Part A: the syllable [xa] is written either خا (kh + alef) or خوا (kh + vav + alef). In خوا the و is written but not pronounced. Part B: the sound [s] is written with two different letters, س (sin) and ص (sad). They sound identical, so the spelling of each word must be memorised.",
+    "sound_groups": [
+      {
+        "sound": "xa",
+        "description": "[xa] written خا",
+        "examples": [
+          {
+            "farsi": "خانه",
+            "transliteration": "khane",
+            "english": "house / home"
+          },
+          {
+            "farsi": "خامه",
+            "transliteration": "khame",
+            "english": "cream"
+          },
+          {
+            "farsi": "بخاری",
+            "transliteration": "bokhari",
+            "english": "heater"
+          }
+        ]
+      },
+      {
+        "sound": "xa",
+        "description": "[xa] written خوا (the و is silent)",
+        "examples": [
+          {
+            "farsi": "خواهر",
+            "transliteration": "khahar",
+            "english": "sister"
+          },
+          {
+            "farsi": "خواب",
+            "transliteration": "khab",
+            "english": "sleep / asleep"
+          },
+          {
+            "farsi": "تخت‌خواب",
+            "transliteration": "takht-e khab",
+            "english": "bed"
+          }
+        ]
+      },
+      {
+        "sound": "s",
+        "description": "[s] written with س",
+        "examples": [
+          {
+            "farsi": "سیب",
+            "transliteration": "sib",
+            "english": "apple"
+          },
+          {
+            "farsi": "سنگین",
+            "transliteration": "sangin",
+            "english": "heavy"
+          },
+          {
+            "farsi": "پسر",
+            "transliteration": "pesar",
+            "english": "boy / son"
+          },
+          {
+            "farsi": "مدرسه",
+            "transliteration": "madrese",
+            "english": "school"
+          }
+        ]
+      },
+      {
+        "sound": "s",
+        "description": "[s] written with ص",
+        "examples": [
+          {
+            "farsi": "صندلی",
+            "transliteration": "sandali",
+            "english": "chair"
+          },
+          {
+            "farsi": "صابون",
+            "transliteration": "sabun",
+            "english": "soap"
+          },
+          {
+            "farsi": "فصل",
+            "transliteration": "fasl",
+            "english": "season"
+          }
+        ]
+      }
+    ]
+  },
+  "named_characters": [
+    {
+      "name_farsi": "پرویز",
+      "name_transliteration": "parviz",
+      "gender": "male",
+      "role": "father of Kaveh and Zhale; factory owner"
+    },
+    {
+      "name_farsi": "پروین",
+      "name_transliteration": "parvin",
+      "gender": "female",
+      "role": "mother of Kaveh and Zhale; homemaker"
+    },
+    {
+      "name_farsi": "کاوه",
+      "name_transliteration": "kaveh",
+      "gender": "male",
+      "role": "high school student; Bahram's neighbour and classmate; has one sister (Zhale)"
+    },
+    {
+      "name_farsi": "ژاله",
+      "name_transliteration": "zhale",
+      "gender": "female",
+      "role": "Kaveh's sister; ten years old"
+    },
+    {
+      "name_farsi": "دارا",
+      "name_transliteration": "dara",
+      "gender": "male",
+      "role": "Kaveh's friend and classmate; has one sister (Sara)"
+    },
+    {
+      "name_farsi": "سارا",
+      "name_transliteration": "sara",
+      "gender": "female",
+      "role": "Dara's sister; nine years old"
+    },
+    {
+      "name_farsi": "بهرام",
+      "name_transliteration": "bahram",
+      "gender": "male",
+      "role": "friend, classmate and neighbour of Kaveh; has a little brother (Behruz) and no sister"
+    },
+    {
+      "name_farsi": "بهروز",
+      "name_transliteration": "behruz",
+      "gender": "male",
+      "role": "Bahram's little brother; five years old"
+    },
+    {
+      "name_farsi": "آقای جوادی",
+      "name_transliteration": "aqa-ye javadi",
+      "gender": "male",
+      "role": "chemistry teacher; has one car"
+    },
+    {
+      "name_farsi": "مریم",
+      "name_transliteration": "maryam",
+      "gender": "female",
+      "role": "name used in counting exercises (has three notebooks)"
+    },
+    {
+      "name_farsi": "منیژه",
+      "name_transliteration": "manijhe",
+      "gender": "female",
+      "role": "name used in ownership exercises"
+    },
+    {
+      "name_farsi": "مژگان",
+      "name_transliteration": "mozhgan",
+      "gender": "female",
+      "role": "name used in ownership exercises"
+    },
+    {
+      "name_farsi": "مژده",
+      "name_transliteration": "mozhde",
+      "gender": "female",
+      "role": "name used in practice sentences"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_401",
+      "question_farsi": "من لیوان ___.",
+      "question_english": "I have a glass.",
+      "answer_farsi": "دارم",
+      "answer_transliteration": "daram",
+      "answer_english": "have",
+      "options": [
+        "دارم",
+        "داری",
+        "دارد",
+        "ندارم"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_402",
+      "question_farsi": "تو شانه ___.",
+      "question_english": "You have a comb.",
+      "answer_farsi": "داری",
+      "answer_transliteration": "dari",
+      "answer_english": "have",
+      "options": [
+        "داری",
+        "دارم",
+        "دارند",
+        "نداری"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_403",
+      "question_farsi": "او کت ___.",
+      "question_english": "He / she has a coat.",
+      "answer_farsi": "دارد",
+      "answer_transliteration": "darad",
+      "answer_english": "has",
+      "options": [
+        "دارد",
+        "دارند",
+        "داریم",
+        "ندارد"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_404",
+      "question_farsi": "این کتاب ___ من است.",
+      "question_english": "This book is mine.",
+      "answer_farsi": "مالِ",
+      "answer_transliteration": "mal-e",
+      "answer_english": "belonging to",
+      "options": [
+        "مالِ",
+        "چند",
+        "هم",
+        "سال"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_405",
+      "question_farsi": "ما ماشین ___.",
+      "question_english": "We do not have a car.",
+      "answer_farsi": "نداریم",
+      "answer_transliteration": "nadarim",
+      "answer_english": "do not have",
+      "options": [
+        "نداریم",
+        "داریم",
+        "ندارم",
+        "ندارند"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_406",
+      "question_farsi": "تو ___ قلم داری؟",
+      "question_english": "How many pens do you have?",
+      "answer_farsi": "چند",
+      "answer_transliteration": "chand",
+      "answer_english": "how many",
+      "options": [
+        "چند",
+        "مال",
+        "هم",
+        "آیا"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_407",
+      "question_farsi": "پنج نفر ___ دست دارند.",
+      "question_english": "Five people have ten hands.",
+      "answer_farsi": "ده",
+      "answer_transliteration": "dah",
+      "answer_english": "ten",
+      "options": [
+        "ده",
+        "پنج",
+        "شش",
+        "هشت"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill_blank",
+      "id": "ex_fb_408",
+      "question_farsi": "در فصلِ زمستان هوا ___ است.",
+      "question_english": "In winter the weather is cold.",
+      "answer_farsi": "سرد",
+      "answer_transliteration": "sard",
+      "answer_english": "cold",
+      "options": [
+        "سرد",
+        "گرم",
+        "سنگین",
+        "بیدار"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_401",
+      "difficulty": "easy",
+      "question": {
+        "english": "What does خواهر mean?"
+      },
+      "options": [
+        {
+          "english": "sister"
+        },
+        {
+          "english": "brother"
+        },
+        {
+          "english": "neighbour"
+        },
+        {
+          "english": "classmate"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_402",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which word means 'key'?"
+      },
+      "options": [
+        {
+          "farsi": "کلید"
+        },
+        {
+          "farsi": "لیوان"
+        },
+        {
+          "farsi": "سیب"
+        },
+        {
+          "farsi": "صابون"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_403",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "بهرام خواهر ندارد.",
+        "english": "What does this sentence mean?"
+      },
+      "options": [
+        {
+          "english": "Bahram does not have a sister."
+        },
+        {
+          "english": "Bahram has one sister."
+        },
+        {
+          "english": "Bahram does not have a brother."
+        },
+        {
+          "english": "Bahram is not a friend."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_404",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which word is the number 7?"
+      },
+      "options": [
+        {
+          "farsi": "هفت"
+        },
+        {
+          "farsi": "هشت"
+        },
+        {
+          "farsi": "شش"
+        },
+        {
+          "farsi": "نه"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_405",
+      "difficulty": "easy",
+      "question": {
+        "english": "Which is the negative form of دارند (they have)?"
+      },
+      "options": [
+        {
+          "farsi": "ندارند"
+        },
+        {
+          "farsi": "نداریم"
+        },
+        {
+          "farsi": "ندارید"
+        },
+        {
+          "farsi": "ندارد"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_406",
+      "difficulty": "easy",
+      "question": {
+        "farsi": "این کلیدِ آنها است.",
+        "english": "What does this sentence mean?"
+      },
+      "options": [
+        {
+          "english": "This is their key."
+        },
+        {
+          "english": "This is our key."
+        },
+        {
+          "english": "They have a key."
+        },
+        {
+          "english": "That is your key."
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_407",
+      "difficulty": "medium",
+      "question": {
+        "english": "Which word is written with the letter ص?"
+      },
+      "options": [
+        {
+          "farsi": "صابون"
+        },
+        {
+          "farsi": "سیب"
+        },
+        {
+          "farsi": "پسر"
+        },
+        {
+          "farsi": "مدرسه"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "mcq",
+      "id": "ex_mcq_408",
+      "difficulty": "medium",
+      "question": {
+        "farsi": "خواهر",
+        "english": "Which letter is written but not pronounced in this word?"
+      },
+      "options": [
+        {
+          "farsi": "و"
+        },
+        {
+          "farsi": "ه"
+        },
+        {
+          "farsi": "ا"
+        },
+        {
+          "farsi": "ر"
+        }
+      ],
+      "correct_index": 0
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_401",
+      "instruction": "Match the Persian number to its English meaning (1–5).",
+      "pairs": [
+        {
+          "farsi": "یک",
+          "english": "one"
+        },
+        {
+          "farsi": "دو",
+          "english": "two"
+        },
+        {
+          "farsi": "سه",
+          "english": "three"
+        },
+        {
+          "farsi": "چهار",
+          "english": "four"
+        },
+        {
+          "farsi": "پنج",
+          "english": "five"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_402",
+      "instruction": "Match the Persian number to its English meaning (6–10).",
+      "pairs": [
+        {
+          "farsi": "شش",
+          "english": "six"
+        },
+        {
+          "farsi": "هفت",
+          "english": "seven"
+        },
+        {
+          "farsi": "هشت",
+          "english": "eight"
+        },
+        {
+          "farsi": "نه",
+          "english": "nine"
+        },
+        {
+          "farsi": "ده",
+          "english": "ten"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_403",
+      "instruction": "Match the Persian word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "لیوان",
+          "english": "glass"
+        },
+        {
+          "farsi": "کلید",
+          "english": "key"
+        },
+        {
+          "farsi": "کت",
+          "english": "coat"
+        },
+        {
+          "farsi": "ماشین",
+          "english": "car"
+        },
+        {
+          "farsi": "سیب",
+          "english": "apple"
+        },
+        {
+          "farsi": "صندلی",
+          "english": "chair"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_404",
+      "instruction": "Match the Persian word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "خواهر",
+          "english": "sister"
+        },
+        {
+          "farsi": "برادر",
+          "english": "brother"
+        },
+        {
+          "farsi": "همکلاس",
+          "english": "classmate"
+        },
+        {
+          "farsi": "همسایه",
+          "english": "neighbour"
+        },
+        {
+          "farsi": "نفر",
+          "english": "person"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_405",
+      "instruction": "Match the Persian phrase to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "من دارم",
+          "english": "I have"
+        },
+        {
+          "farsi": "تو داری",
+          "english": "you have (singular)"
+        },
+        {
+          "farsi": "او دارد",
+          "english": "he / she has"
+        },
+        {
+          "farsi": "ما داریم",
+          "english": "we have"
+        },
+        {
+          "farsi": "شما دارید",
+          "english": "you have (plural / formal)"
+        },
+        {
+          "farsi": "آنها دارند",
+          "english": "they have"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "matching",
+      "id": "ex_match_406",
+      "instruction": "Match the Persian word to its English meaning.",
+      "pairs": [
+        {
+          "farsi": "تابستان",
+          "english": "summer"
+        },
+        {
+          "farsi": "زمستان",
+          "english": "winter"
+        },
+        {
+          "farsi": "گرم",
+          "english": "hot / warm"
+        },
+        {
+          "farsi": "سرد",
+          "english": "cold"
+        },
+        {
+          "farsi": "هوا",
+          "english": "weather"
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_401",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "دارم",
+        "من",
+        "لیوان"
+      ],
+      "correct_sentence_farsi": "من لیوان دارم.",
+      "correct_sentence_english": "I have a glass.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_402",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "مال",
+        "این",
+        "من",
+        "کتاب",
+        "است"
+      ],
+      "correct_sentence_farsi": "این کتاب مال من است.",
+      "correct_sentence_english": "This book is mine.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_403",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "نداریم",
+        "ما",
+        "ماشین"
+      ],
+      "correct_sentence_farsi": "ما ماشین نداریم.",
+      "correct_sentence_english": "We do not have a car.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_404",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "چند",
+        "داری",
+        "تو",
+        "قلم"
+      ],
+      "correct_sentence_farsi": "تو چند قلم داری؟",
+      "correct_sentence_english": "How many pens do you have?",
+      "difficulty": "easy"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_405",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "دارد",
+        "اتاق",
+        "چهار",
+        "خانه",
+        "این"
+      ],
+      "correct_sentence_farsi": "این خانه چهار اتاق دارد.",
+      "correct_sentence_english": "This house has four rooms.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "rearrange",
+      "id": "ex_rearrange_406",
+      "instruction": "Put the words in the correct order.",
+      "words_farsi": [
+        "سال",
+        "دارد",
+        "ده",
+        "ژاله"
+      ],
+      "correct_sentence_farsi": "ژاله ده سال دارد.",
+      "correct_sentence_english": "Zhale is ten years old.",
+      "difficulty": "medium"
+    }
+  ]
+}

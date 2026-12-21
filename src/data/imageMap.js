@@ -22,6 +22,14 @@ import homemaker from '../assets/images/homemaker.webp';
 import schoolBuilding from '../assets/images/school_building.webp';
 import spouse from '../assets/images/spouse.webp';
 
+// Chapter 3 vocabulary illustrations
+import factory from '../assets/images/factory.webp';
+import office from '../assets/images/office.webp';
+import lane from '../assets/images/lane.webp';
+import comb from '../assets/images/comb.webp';
+import baker from '../assets/images/baker.webp';
+import doctor from '../assets/images/doctor.webp';
+
 // Scene images for Lesson 2 pattern sentences
 import bookOnTable from '../assets/images/book_on_table.webp';
 import pencilOnNotebook from '../assets/images/pencil_on_notebook.webp';
@@ -99,6 +107,20 @@ const imageMap = {
   'elementary school': schoolBuilding,
   'elementary school / primary school': schoolBuilding,
   'primary school': schoolBuilding,
+  // Chapter 3 new vocabulary
+  'factory': factory,
+  'office': office,
+  'lane': lane,
+  'lane / alley / narrow street': lane,
+  'alley': lane,
+  'comb': comb,
+  'baker': baker,
+  'doctor': doctor,
+  'doctor / physician': doctor,
+  'physician': doctor,
+  'university student': student,
+  'professor / university teacher': professor,
+  'university teacher': professor,
 };
 
 // Emoji fallbacks for words without images
@@ -184,6 +206,70 @@ const emojiFallback = {
   'bright / lit / light': '☀️',
   'dark': '🌙',
   'tall / long': '📏',
+  // Chapter 3 new
+  'factory': '🏭',
+  'pharmacy / drugstore': '💊',
+  'pharmacy': '💊',
+  'drugstore': '💊',
+  'office': '🏢',
+  'primary school': '🏫',
+  'lane / alley / narrow street': '🏘️',
+  'lane': '🏘️',
+  'baker': '🧑‍🍳',
+  'nurse': '🧑‍⚕️',
+  'doctor / physician': '👨‍⚕️',
+  'doctor': '👨‍⚕️',
+  'police officer': '👮',
+  'mail carrier / postman': '📬',
+  'mail carrier': '📬',
+  'factory owner': '🏭',
+  'businessman / merchant': '💼',
+  'businessman': '💼',
+  'principal / manager': '🧑‍💼',
+  'principal': '🧑‍💼',
+  'vice principal (school discipline officer)': '📋',
+  'vice principal': '📋',
+  'colleague / co-worker': '🤝',
+  'colleague': '🤝',
+  'university student': '🎓',
+  'professor / university teacher': '👨‍🏫',
+  'comb': '🪮',
+  'noon / midday': '☀️',
+  'noon': '☀️',
+  'where (kojast = where is)': '📍',
+  'where': '📍',
+  'what occupation / what do you do (lit. \'what work\')': '💼',
+  'what is (چی + است)': '❓',
+  'question particle for yes/no questions': '❓',
+  'there': '👉',
+  'but': '↔️',
+  'still / yet': '⏳',
+  'still': '⏳',
+  'now / right now': '⏰',
+  'now': '⏰',
+  'i am': '✅',
+  'you are (singular)': '✅',
+  'he / she / it is': '✅',
+  'we are': '✅',
+  'you are (plural / formal)': '✅',
+  'they are': '✅',
+  'i am not': '❌',
+  'you are not (singular)': '❌',
+  'he / she / it is not': '❌',
+  'we are not': '❌',
+  'you are not (plural / formal)': '❌',
+  'they are not': '❌',
+  'chemistry': '🧪',
+  'wide / broad': '↔️',
+  'wide': '↔️',
+  'bright / shining / brilliant': '✨',
+  'hungry': '🍽️',
+  'thirsty': '💧',
+  'tired': '😴',
+  'waiting / expecting': '⏳',
+  'waiting': '⏳',
+  'near / close (to)': '📍',
+  'near': '📍',
 };
 
 export function getImage(englishWord) {
