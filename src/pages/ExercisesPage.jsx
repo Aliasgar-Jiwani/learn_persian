@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
 import FillBlank from '../components/FillBlank';
@@ -7,6 +7,7 @@ import MCQ from '../components/MCQ';
 import Matching from '../components/Matching';
 import Rearrange from '../components/Rearrange';
 import StepLayout from '../components/StepLayout';
+import Finished from '../components/Finished';
 import './ExercisesPage.css';
 
 export default function ExercisesPage() {
@@ -22,7 +23,7 @@ export default function ExercisesPage() {
     return chapter.exercises || [];
   }, [chapter]);
 
-  if (!chapter) return <div className="page-loading">Loading...</div>;
+  if (!chapter) return <div className="page-loading">Loading…</div>;
 
   const currentExercise = exercises[currentIndex];
   const totalCorrect = results.filter(r => r).length;
@@ -83,19 +84,16 @@ export default function ExercisesPage() {
         onCloseUrl={`/chapter/${id}`}
         onContinue={() => window.location.hash = `/chapter/${id}`}
         onBack={() => { setShowResults(false); setCurrentIndex(exercises.length - 1); }}
-        continueLabel="Back to Chapter"
+        continueLabel="Back to the lesson"
         continueVariant="success"
       >
-        <div className="exercises-results">
-          <div className="exercises-results__emoji">
-            {totalCorrect === exercises.length ? '🏆' : totalCorrect >= exercises.length / 2 ? '⭐' : '💪'}
-          </div>
-          <h2 className="exercises-results__title">
-            {totalCorrect === exercises.length ? 'Perfect Score!' : totalCorrect >= exercises.length / 2 ? 'Great Job!' : 'Keep Practicing!'}
-          </h2>
+        <Finished
+          icon={totalCorrect === exercises.length ? 'trophy' : totalCorrect >= exercises.length / 2 ? 'glowing-star' : 'flexed-biceps'}
+          title={totalCorrect === exercises.length ? 'Every answer right' : totalCorrect >= exercises.length / 2 ? 'Well done' : 'Keep practising'}
+        >
           <div className="exercises-results__score">
             <span className="exercises-results__number">{totalCorrect}</span>
-            <span className="exercises-results__total">/ {exercises.length} correct</span>
+            <span className="exercises-results__total">of {exercises.length} correct</span>
           </div>
           <div className="exercises-results__bar">
             <div
@@ -103,10 +101,10 @@ export default function ExercisesPage() {
               style={{ width: `${(totalCorrect / exercises.length) * 100}%` }}
             />
           </div>
-          <button className="btn-secondary" onClick={handleRestart} style={{marginTop: '24px', width: '100%', padding: '12px', borderRadius: '16px', fontWeight: 'bold'}}>
-            Try Again
+          <button type="button" className="btn btn--quiet" onClick={handleRestart}>
+            Do the exercises again
           </button>
-        </div>
+        </Finished>
       </StepLayout>
     );
   }
@@ -118,9 +116,9 @@ export default function ExercisesPage() {
       onCloseUrl={`/chapter/${id}`}
       onContinue={handleContinue}
       onBack={currentIndex > 0 ? handleBack : undefined}
-      continueLabel={isAnswered ? "Continue" : "Select an answer"}
+      continueLabel={isAnswered ? "Continue" : "Answer to continue"}
       continueDisabled={!isAnswered}
-      continueVariant={isAnswered ? (isCorrect ? "success" : "danger") : "primary"}
+      continueVariant={isAnswered && isCorrect ? "success" : "primary"}
     >
       <div className="exercises-content">
         {currentExercise && renderExercise(currentExercise)}

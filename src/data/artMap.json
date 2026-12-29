@@ -1,0 +1,1553 @@
+{
+"book":{
+"fig":"book"
+},
+"notebook":{
+"fig":"notebook"
+},
+"pencil":{
+"fig":"pencil"
+},
+"pen":{
+"fig":"pen"
+},
+"desk":{
+"fig":"desk"
+},
+"desk / table":{
+"fig":"desk"
+},
+"table":{
+"fig":"desk"
+},
+"table / desk":{
+"fig":"desk"
+},
+"door":{
+"fig":"door"
+},
+"professor":{
+"fig":"professor"
+},
+"professor / teacher":{
+"fig":"professor"
+},
+"teacher":{
+"fig":"professor"
+},
+"student":{
+"fig":"student"
+},
+"boy":{
+"fig":"boy"
+},
+"boy / son":{
+"fig":"boy"
+},
+"son":{
+"fig":"boy"
+},
+"girl":{
+"fig":"girl"
+},
+"girl / daughter":{
+"fig":"girl"
+},
+"daughter":{
+"fig":"girl"
+},
+"man":{
+"fig":"man"
+},
+"woman":{
+"fig":"woman"
+},
+"house":{
+"fig":"house"
+},
+"house / home":{
+"fig":"house"
+},
+"home":{
+"fig":"house"
+},
+"room":{
+"fig":"room"
+},
+"school":{
+"fig":"school_building"
+},
+"bag":{
+"fig":"bag"
+},
+"father":{
+"fig":"father"
+},
+"mother":{
+"fig":"mother"
+},
+"spouse":{
+"fig":"spouse"
+},
+"spouse / husband / wife":{
+"fig":"spouse"
+},
+"husband":{
+"fig":"spouse"
+},
+"wife":{
+"fig":"spouse"
+},
+"friend":{
+"fig":"friend"
+},
+"pupil":{
+"fig":"student"
+},
+"pupil / school student":{
+"fig":"student"
+},
+"school student":{
+"fig":"student"
+},
+"high school teacher":{
+"fig":"professor"
+},
+"elementary school teacher":{
+"fig":"female_teacher"
+},
+"homemaker":{
+"fig":"homemaker"
+},
+"homemaker / housewife":{
+"fig":"homemaker"
+},
+"housewife":{
+"fig":"homemaker"
+},
+"mr.":{
+"fig":"gentleman"
+},
+"mr. / sir / gentleman":{
+"fig":"gentleman"
+},
+"sir":{
+"fig":"gentleman"
+},
+"gentleman":{
+"fig":"gentleman"
+},
+"mrs.":{
+"fig":"woman"
+},
+"mrs. / ms. / lady":{
+"fig":"woman"
+},
+"ms.":{
+"fig":"woman"
+},
+"lady":{
+"fig":"woman"
+},
+"classroom":{
+"fig":"classroom"
+},
+"classroom / class":{
+"fig":"classroom"
+},
+"class":{
+"fig":"classroom"
+},
+"high school":{
+"fig":"school_building"
+},
+"elementary school":{
+"fig":"school_building"
+},
+"elementary school / primary school":{
+"fig":"school_building"
+},
+"primary school":{
+"fig":"school_building"
+},
+"factory":{
+"fig":"factory"
+},
+"office":{
+"fig":"office"
+},
+"lane":{
+"fig":"lane"
+},
+"lane / alley / narrow street":{
+"fig":"lane"
+},
+"alley":{
+"fig":"lane"
+},
+"comb":{
+"fig":"comb"
+},
+"baker":{
+"fig":"baker"
+},
+"doctor":{
+"fig":"doctor"
+},
+"doctor / physician":{
+"fig":"doctor"
+},
+"physician":{
+"fig":"doctor"
+},
+"university student":{
+"fig":"university_student"
+},
+"professor / university teacher":{
+"fig":"professor"
+},
+"university teacher":{
+"fig":"professor"
+},
+"this":{
+"fig":"w_this"
+},
+"that":{
+"fig":"w_that"
+},
+"yes":{
+"fig":"w_yes"
+},
+"no":{
+"fig":"w_no"
+},
+"is (3rd person singular copula)":{
+"ico":"check-mark"
+},
+"is not (negative copula)":{
+"ico":"cross-mark"
+},
+"big / large":{
+"fig":"w_big"
+},
+"big":{
+"fig":"w_big"
+},
+"tall / long / high":{
+"fig":"w_tall"
+},
+"tall / long":{
+"fig":"w_tall"
+},
+"tall / high / long":{
+"fig":"w_tall"
+},
+"heavy":{
+"fig":"w_heavy"
+},
+"beautiful":{
+"ico":"rose"
+},
+"ugly":{
+"ico":"wilted-flower"
+},
+"healthy":{
+"ico":"flexed-biceps"
+},
+"chic / trendy":{
+"fig":"w_chic"
+},
+"old / ancient (things/places)":{
+"ico":"classical-building"
+},
+"old / antique (for objects/places)":{
+"ico":"classical-building"
+},
+"old (things)":{
+"ico":"classical-building"
+},
+"on / on top of (preposition)":{
+"fig":"w_on"
+},
+"under / below (preposition)":{
+"fig":"w_under"
+},
+"in / at (preposition)":{
+"fig":"w_in"
+},
+"and (conjunction)":{
+"fig":"w_and"
+},
+"also / too":{
+"fig":"w_also"
+},
+"also":{
+"fig":"w_also"
+},
+"also / either":{
+"fig":"w_also"
+},
+"in addition":{
+"fig":"w_also"
+},
+"here":{
+"fig":"w_here"
+},
+"there":{
+"fig":"w_there"
+},
+"name":{
+"fig":"w_name"
+},
+"belonging to / property of":{
+"fig":"w_belongs"
+},
+"belonging to":{
+"fig":"w_belongs"
+},
+"physics":{
+"ico":"atom-symbol"
+},
+"new":{
+"fig":"w_new"
+},
+"bright / lit / light":{
+"ico":"light-bulb"
+},
+"dark":{
+"ico":"new-moon"
+},
+"simple / plain":{
+"fig":"w_plain"
+},
+"small / little":{
+"fig":"w_small"
+},
+"small":{
+"fig":"w_small"
+},
+"short":{
+"fig":"w_short"
+},
+"light (weight)":{
+"fig":"w_light"
+},
+"pharmacy / drugstore":{
+"fig":"w_pharmacy"
+},
+"noon / midday":{
+"ico":"sun"
+},
+"noon":{
+"ico":"sun"
+},
+"where (kojast = where is)":{
+"fig":"w_where"
+},
+"where":{
+"fig":"w_where"
+},
+"what occupation / what do you do (lit. 'what work')":{
+"fig":"w_occupation"
+},
+"work":{
+"ico":"briefcase"
+},
+"busy":{
+"fig":"w_busy"
+},
+"what is (چی + است)":{
+"ico":"red-question-mark"
+},
+"what":{
+"ico":"red-question-mark"
+},
+"which":{
+"fig":"w_which"
+},
+"but":{
+"fig":"w_but"
+},
+"still / yet":{
+"ico":"hourglass-not-done"
+},
+"waiting / expecting":{
+"fig":"w_waiting"
+},
+"now / right now":{
+"ico":"alarm-clock"
+},
+"now":{
+"ico":"alarm-clock"
+},
+"when":{
+"ico":"alarm-clock"
+},
+"early":{
+"fig":"w_early"
+},
+"chemistry":{
+"ico":"test-tube"
+},
+"wide / broad":{
+"fig":"w_wide"
+},
+"bright / shining / brilliant":{
+"fig":"w_shine"
+},
+"shining":{
+"fig":"w_shine"
+},
+"clean":{
+"fig":"w_clean"
+},
+"hungry":{
+"fig":"w_hungry"
+},
+"thirsty":{
+"fig":"w_thirsty"
+},
+"tired":{
+"ico":"tired-face"
+},
+"sleep / asleep":{
+"ico":"sleeping-face"
+},
+"sick / ill":{
+"ico":"face-with-thermometer"
+},
+"patient":{
+"ico":"face-with-thermometer"
+},
+"near / close (to)":{
+"fig":"w_near"
+},
+"near":{
+"fig":"w_near"
+},
+"glass / cup":{
+"ico":"glass-of-milk"
+},
+"drinking glass":{
+"ico":"glass-of-milk"
+},
+"key":{
+"ico":"key"
+},
+"coat / jacket":{
+"ico":"coat"
+},
+"car / machine":{
+"ico":"automobile"
+},
+"car":{
+"ico":"automobile"
+},
+"apple":{
+"ico":"red-apple"
+},
+"chair":{
+"ico":"chair"
+},
+"soap":{
+"ico":"soap"
+},
+"pastry / sweet":{
+"ico":"cupcake"
+},
+"sweets / pastry":{
+"ico":"cupcake"
+},
+"bookcase / library":{
+"fig":"w_library"
+},
+"library":{
+"fig":"w_library"
+},
+"heater / stove":{
+"fig":"w_heater"
+},
+"bed":{
+"ico":"bed"
+},
+"window":{
+"ico":"window"
+},
+"cream":{
+"fig":"w_cream"
+},
+"hallway / corridor":{
+"fig":"w_hallway"
+},
+"hospital":{
+"ico":"hospital"
+},
+"hand":{
+"ico":"raised-hand"
+},
+"finger":{
+"ico":"index-pointing-up"
+},
+"year (also used for age)":{
+"ico":"spiral-calendar"
+},
+"year":{
+"ico":"spiral-calendar"
+},
+"last year":{
+"ico":"spiral-calendar"
+},
+"season":{
+"fig":"w_season"
+},
+"summer":{
+"ico":"sun-with-face"
+},
+"winter":{
+"ico":"snowflake"
+},
+"weather / air":{
+"ico":"sun-behind-rain-cloud"
+},
+"air / weather":{
+"ico":"sun-behind-rain-cloud"
+},
+"sound / voice":{
+"ico":"speaker-high-volume"
+},
+"how many":{
+"fig":"w_howmany"
+},
+"number / quantity":{
+"fig":"w_number"
+},
+"which (in number order)":{
+"fig":"w_whichnumber"
+},
+"there is / there exists":{
+"fig":"w_exists"
+},
+"there is / exists":{
+"fig":"w_exists"
+},
+"hot / warm":{
+"ico":"thermometer"
+},
+"warm / hot":{
+"ico":"thermometer"
+},
+"cold":{
+"ico":"cold-face"
+},
+"awake":{
+"ico":"grinning-face-with-big-eyes"
+},
+"ear":{
+"fig":"w_ear"
+},
+"eye":{
+"fig":"w_eye"
+},
+"eyebrow":{
+"fig":"w_eyebrow"
+},
+"nose":{
+"fig":"w_nose"
+},
+"lip":{
+"fig":"w_lip"
+},
+"picture / image":{
+"ico":"framed-picture"
+},
+"glove":{
+"ico":"gloves"
+},
+"gloves":{
+"ico":"gloves"
+},
+"sock":{
+"ico":"socks"
+},
+"a pair":{
+"ico":"socks"
+},
+"trousers / pants":{
+"ico":"jeans"
+},
+"city / town":{
+"ico":"cityscape"
+},
+"bazaar / market":{
+"fig":"w_bazaar"
+},
+"what colour":{
+"ico":"artist-palette"
+},
+"very":{
+"fig":"w_many"
+},
+"very / a lot":{
+"fig":"w_many"
+},
+"many / much":{
+"fig":"w_many"
+},
+"to like (lit. 'to have a friend')":{
+"ico":"red-heart"
+},
+"round":{
+"ico":"basketball"
+},
+"tiny / small / fine":{
+"fig":"w_tiny"
+},
+"clever / smart":{
+"ico":"brain"
+},
+"kind":{
+"ico":"smiling-face-with-hearts"
+},
+"letter":{
+"ico":"envelope"
+},
+"composition / essay":{
+"ico":"memo"
+},
+"dictation / spelling":{
+"ico":"memo"
+},
+"dictation":{
+"ico":"memo"
+},
+"ball":{
+"ico":"soccer-ball"
+},
+"park":{
+"fig":"w_park"
+},
+"forest":{
+"fig":"w_forest"
+},
+"street":{
+"ico":"motorway"
+},
+"hill":{
+"fig":"w_hill"
+},
+"valley":{
+"ico":"national-park"
+},
+"bread":{
+"ico":"bread"
+},
+"meat":{
+"ico":"cut-of-meat"
+},
+"fruit":{
+"fig":"w_fruit"
+},
+"cucumber":{
+"ico":"cucumber"
+},
+"cherry":{
+"ico":"cherries"
+},
+"pear":{
+"ico":"pear"
+},
+"greens / vegetables / herbs":{
+"ico":"leafy-green"
+},
+"lunch":{
+"ico":"pot-of-food"
+},
+"water":{
+"fig":"w_water"
+},
+"liquid":{
+"ico":"droplet"
+},
+"pure":{
+"fig":"w_pure"
+},
+"tea":{
+"fig":"w_tea"
+},
+"small tea glass":{
+"fig":"w_tea_glass"
+},
+"taste / flavour":{
+"ico":"face-savoring-food"
+},
+"to":{
+"fig":"w_to"
+},
+"from":{
+"fig":"w_from"
+},
+"some / a quantity of":{
+"fig":"w_some"
+},
+"things / household items":{
+"ico":"basket"
+},
+"today":{
+"ico":"calendar"
+},
+"week":{
+"ico":"calendar"
+},
+"last week":{
+"ico":"calendar"
+},
+"month":{
+"ico":"tear-off-calendar"
+},
+"last month":{
+"ico":"tear-off-calendar"
+},
+"after":{
+"fig":"w_after"
+},
+"hello":{
+"fig":"speaking"
+},
+"good":{
+"ico":"thumbs-up"
+},
+"bitter":{
+"ico":"confounded-face"
+},
+"tree":{
+"ico":"deciduous-tree"
+},
+"dish / utensil":{
+"ico":"fork-and-knife-with-plate"
+},
+"university":{
+"fig":"w_university"
+},
+"kitchen":{
+"fig":"w_kitchen"
+},
+"morning":{
+"ico":"sunrise"
+},
+"breakfast":{
+"fig":"w_breakfast"
+},
+"patience":{
+"fig":"w_patience"
+},
+"plural suffix":{
+"txt":"ها"
+},
+"finally":{
+"ico":"chequered-flag"
+},
+"end / last":{
+"ico":"chequered-flag"
+},
+"open":{
+"fig":"w_open"
+},
+"closed":{
+"fig":"w_closed"
+},
+"happy":{
+"ico":"beaming-face-with-smiling-eyes"
+},
+"smiling":{
+"ico":"beaming-face-with-smiling-eyes"
+},
+"upset / unhappy":{
+"ico":"crying-face"
+},
+"upset":{
+"ico":"crying-face"
+},
+"ready":{
+"ico":"check-mark-button"
+},
+"tidy":{
+"fig":"w_tidy"
+},
+"having good taste, neat":{
+"fig":"w_chic"
+},
+"excellent":{
+"ico":"glowing-star"
+},
+"famous":{
+"ico":"glowing-star"
+},
+"animal":{
+"ico":"paw-prints"
+},
+"rabbit":{
+"ico":"rabbit"
+},
+"fox":{
+"ico":"fox"
+},
+"lion":{
+"ico":"lion"
+},
+"wolf":{
+"ico":"wolf"
+},
+"elephant":{
+"ico":"elephant"
+},
+"fish":{
+"ico":"fish"
+},
+"sparrow":{
+"fig":"w_sparrow"
+},
+"pigeon / dove":{
+"ico":"dove"
+},
+"eagle":{
+"ico":"eagle"
+},
+"shirt":{
+"ico":"t-shirt"
+},
+"doll":{
+"ico":"nesting-dolls"
+},
+"box":{
+"ico":"package"
+},
+"something":{
+"ico":"package"
+},
+"photo / picture":{
+"ico":"camera"
+},
+"wall":{
+"ico":"brick"
+},
+"album":{
+"ico":"ledger"
+},
+"candle":{
+"ico":"candle"
+},
+"honey":{
+"ico":"honey-pot"
+},
+"mint":{
+"ico":"herb"
+},
+"lesson":{
+"ico":"open-book"
+},
+"bell / class period":{
+"ico":"bell"
+},
+"drawing / painting":{
+"ico":"artist-palette"
+},
+"poem / poetry":{
+"ico":"scroll"
+},
+"tale":{
+"ico":"books"
+},
+"collected poems":{
+"ico":"closed-book"
+},
+"picture / shape":{
+"ico":"large-blue-diamond"
+},
+"world":{
+"ico":"globe-showing-asia-australia"
+},
+"all over / throughout":{
+"ico":"globe-showing-asia-australia"
+},
+"all":{
+"fig":"people"
+},
+"defence":{
+"ico":"shield"
+},
+"these":{
+"fig":"w_these"
+},
+"those / they":{
+"fig":"w_those"
+},
+"kinds / types":{
+"fig":"w_kinds"
+},
+"brave":{
+"fig":"w_brave"
+},
+"strong":{
+"ico":"flexed-biceps"
+},
+"full":{
+"fig":"w_full"
+},
+"pretty":{
+"ico":"cherry-blossom"
+},
+"in love with":{
+"ico":"sparkling-heart"
+},
+"tonight":{
+"ico":"crescent-moon"
+},
+"yesterday":{
+"ico":"last-track-button"
+},
+"last night":{
+"ico":"night-with-stars"
+},
+"minute":{
+"ico":"stopwatch"
+},
+"hour / o'clock / watch":{
+"ico":"two-oclock"
+},
+"radio":{
+"ico":"radio"
+},
+"vase / flowerpot":{
+"ico":"potted-plant"
+},
+"present / gift":{
+"ico":"wrapped-gift"
+},
+"cake":{
+"ico":"birthday-cake"
+},
+"hair clip":{
+"ico":"ribbon"
+},
+"necklace":{
+"fig":"w_necklace"
+},
+"cinema":{
+"ico":"clapper-board"
+},
+"birthday / birth":{
+"ico":"birthday-cake"
+},
+"time / tense":{
+"ico":"mantelpiece-clock"
+},
+"verb":{
+"fig":"w_verb"
+},
+"suddenly":{
+"ico":"high-voltage"
+},
+"out / outside":{
+"fig":"w_outside"
+},
+"several / a few":{
+"fig":"w_few"
+},
+"happy birthday":{
+"ico":"party-popper"
+},
+"past / last":{
+"ico":"fast-reverse-button"
+},
+"farvardin (1st month)":{
+"ico":"cherry-blossom"
+},
+"spring":{
+"ico":"cherry-blossom"
+},
+"ordibehesht (2nd month)":{
+"ico":"tulip"
+},
+"khordad (3rd month)":{
+"ico":"blossom"
+},
+"tir (4th month)":{
+"ico":"sun"
+},
+"mordad (5th month)":{
+"ico":"sunflower"
+},
+"shahrivar (6th month)":{
+"ico":"grapes"
+},
+"mehr (7th month)":{
+"ico":"fallen-leaf"
+},
+"aban (8th month)":{
+"ico":"maple-leaf"
+},
+"autumn":{
+"ico":"maple-leaf"
+},
+"azar (9th month)":{
+"ico":"cloud-with-rain"
+},
+"dey (10th month)":{
+"ico":"snowflake"
+},
+"bahman (11th month)":{
+"ico":"snowman-without-snow"
+},
+"esfand (12th month)":{
+"ico":"seedling"
+},
+"day":{
+"ico":"sun-with-face"
+},
+"tomorrow":{
+"ico":"sunrise-over-mountains"
+},
+"conversation":{
+"fig":"w_talk"
+},
+"science":{
+"ico":"microscope"
+},
+"topic":{
+"ico":"pushpin"
+},
+"life":{
+"ico":"seedling"
+},
+"equator":{
+"fig":"w_equator"
+},
+"interest":{
+"ico":"star-struck"
+},
+"interesting":{
+"ico":"star-struck"
+},
+"african":{
+"ico":"globe-showing-europe-africa"
+},
+"cloud":{
+"ico":"cloud"
+},
+"soft":{
+"fig":"w_soft"
+},
+"rain":{
+"ico":"cloud-with-rain"
+},
+"soil / dust":{
+"fig":"w_soil"
+},
+"light":{
+"ico":"light-bulb"
+},
+"sun":{
+"ico":"sun"
+},
+"sky":{
+"ico":"sun-behind-cloud"
+},
+"mild":{
+"ico":"sun-behind-small-cloud"
+},
+"star":{
+"ico":"star"
+},
+"flower":{
+"ico":"rose"
+},
+"shoe":{
+"ico":"running-shoe"
+},
+"needle":{
+"ico":"sewing-needle"
+},
+"foot":{
+"ico":"foot"
+},
+"heart":{
+"ico":"red-heart"
+},
+"so":{
+"fig":"w_so"
+},
+"like":{
+"fig":"w_alike"
+},
+"because":{
+"fig":"w_because"
+},
+"moist":{
+"ico":"sweat-droplets"
+},
+"who is (کی + است)":{
+"fig":"people",
+"badge":"red-question-mark"
+},
+"nobody":{
+"fig":"people",
+"badge":"prohibited"
+},
+"young":{
+"fig":"boy"
+},
+"old (person)":{
+"fig":"grandfather"
+},
+"nurse":{
+"fig":"nurse"
+},
+"police officer":{
+"fig":"police_officer"
+},
+"police / police officer":{
+"fig":"police_officer"
+},
+"mail carrier / postman":{
+"fig":"mail_carrier"
+},
+"postman":{
+"fig":"mail_carrier"
+},
+"factory owner":{
+"fig":"factory_owner"
+},
+"businessman / merchant":{
+"fig":"businessman"
+},
+"principal / manager":{
+"fig":"principal"
+},
+"vice principal (school discipline officer)":{
+"fig":"vice_principal"
+},
+"school supervisor":{
+"fig":"vice_principal"
+},
+"colleague / co-worker":{
+"fig":"colleague"
+},
+"sister":{
+"fig":"girl"
+},
+"brother":{
+"fig":"brother"
+},
+"classmate":{
+"fig":"classmates"
+},
+"neighbour":{
+"fig":"neighbour"
+},
+"person (counting word for people)":{
+"fig":"man"
+},
+"person":{
+"fig":"man"
+},
+"head":{
+"fig":"body_head"
+},
+"face":{
+"fig":"body_face"
+},
+"chin":{
+"fig":"body_chin"
+},
+"hair":{
+"fig":"w_hair"
+},
+"child":{
+"fig":"child"
+},
+"mum":{
+"fig":"mother"
+},
+"worker":{
+"fig":"worker"
+},
+"soldier":{
+"fig":"soldier"
+},
+"poet":{
+"fig":"poet"
+},
+"people":{
+"fig":"people"
+},
+"everyone":{
+"fig":"people"
+},
+"together":{
+"fig":"friend"
+},
+"grandmother":{
+"fig":"grandmother"
+},
+"grandfather":{
+"fig":"grandfather"
+},
+"paternal uncle":{
+"fig":"uncle_paternal"
+},
+"maternal uncle":{
+"fig":"uncle_maternal"
+},
+"paternal aunt":{
+"fig":"aunt_paternal"
+},
+"maternal aunt":{
+"fig":"aunt_maternal"
+},
+"guest":{
+"fig":"guest"
+},
+"chador (veil)":{
+"fig":"chador"
+},
+"greeting to someone who has been working or out (lit. may you not be tired)":{
+"fig":"worker",
+"badge":"waving-hand"
+},
+"i / me / my":{
+"fig":"pron_i"
+},
+"you / your (informal singular)":{
+"fig":"pron_you"
+},
+"he / she / him / her / his / her":{
+"fig":"pron_he"
+},
+"we / us / our":{
+"fig":"pron_we"
+},
+"you / your (formal or plural)":{
+"fig":"pron_youall"
+},
+"they / them / their":{
+"fig":"pron_they"
+},
+"i write":{
+"fig":"boy",
+"badge":"pencil"
+},
+"i see":{
+"fig":"boy",
+"badge":"eyes"
+},
+"i go":{
+"fig":"student",
+"badge":"right-arrow"
+},
+"i come":{
+"fig":"student",
+"badge":"left-arrow"
+},
+"i buy":{
+"fig":"mother",
+"badge":"shopping-bags"
+},
+"i eat":{
+"fig":"boy",
+"badge":"fork-and-knife"
+},
+"i drink":{
+"fig":"boy",
+"badge":"cup-with-straw"
+},
+"i say":{
+"fig":"speaking"
+},
+"i stay":{
+"fig":"man",
+"badge":"house"
+},
+"i wash":{
+"fig":"homemaker",
+"badge":"soap"
+},
+"i do":{
+"fig":"man",
+"badge":"check-mark-button"
+},
+"i cook":{
+"fig":"homemaker",
+"badge":"pot-of-food"
+},
+"i read":{
+"fig":"university_student",
+"badge":"open-book"
+},
+"i draw":{
+"fig":"girl",
+"badge":"artist-palette"
+},
+"i like / love":{
+"fig":"boy",
+"badge":"red-heart"
+},
+"to be":{
+"fig":"man",
+"badge":"check-mark-button"
+},
+"to have":{
+"fig":"man",
+"badge":"palms-up-together"
+},
+"to have (infinitive)":{
+"fig":"man",
+"badge":"palms-up-together"
+},
+"to go":{
+"fig":"father",
+"badge":"right-arrow"
+},
+"to come":{
+"fig":"father",
+"badge":"left-arrow"
+},
+"to give":{
+"fig":"guest"
+},
+"to get / receive":{
+"fig":"girl",
+"badge":"wrapped-gift"
+},
+"to bring":{
+"fig":"father",
+"badge":"shopping-bags"
+},
+"to say":{
+"fig":"speaking"
+},
+"one / a":{
+"fig":"w_one"
+},
+"one / a (indefinite article)":{
+"fig":"w_one"
+},
+"i am":{
+"fig":"pron_i",
+"badge":"check-mark-button"
+},
+"you are (singular)":{
+"fig":"pron_you",
+"badge":"check-mark-button"
+},
+"he / she / it is":{
+"fig":"pron_he",
+"badge":"check-mark-button"
+},
+"we are":{
+"fig":"pron_we",
+"badge":"check-mark-button"
+},
+"you are (plural / formal)":{
+"fig":"pron_youall",
+"badge":"check-mark-button"
+},
+"they are":{
+"fig":"pron_they",
+"badge":"check-mark-button"
+},
+"i am not":{
+"fig":"pron_i",
+"badge":"cross-mark"
+},
+"you are not (singular)":{
+"fig":"pron_you",
+"badge":"cross-mark"
+},
+"he / she / it is not":{
+"fig":"pron_he",
+"badge":"cross-mark"
+},
+"we are not":{
+"fig":"pron_we",
+"badge":"cross-mark"
+},
+"you are not (plural / formal)":{
+"fig":"pron_youall",
+"badge":"cross-mark"
+},
+"they are not":{
+"fig":"pron_they",
+"badge":"cross-mark"
+},
+"i have":{
+"fig":"pron_i",
+"badge":"palms-up-together"
+},
+"you have (singular)":{
+"fig":"pron_you",
+"badge":"palms-up-together"
+},
+"he / she / it has":{
+"fig":"pron_he",
+"badge":"palms-up-together"
+},
+"we have":{
+"fig":"pron_we",
+"badge":"palms-up-together"
+},
+"you have (plural / formal)":{
+"fig":"pron_youall",
+"badge":"palms-up-together"
+},
+"they have":{
+"fig":"pron_they",
+"badge":"palms-up-together"
+},
+"i do not have":{
+"fig":"pron_i",
+"badge":"prohibited"
+},
+"you do not have (singular)":{
+"fig":"pron_you",
+"badge":"prohibited"
+},
+"he / she / it does not have":{
+"fig":"pron_he",
+"badge":"prohibited"
+},
+"we do not have":{
+"fig":"pron_we",
+"badge":"prohibited"
+},
+"you do not have (plural / formal)":{
+"fig":"pron_youall",
+"badge":"prohibited"
+},
+"they do not have":{
+"fig":"pron_they",
+"badge":"prohibited"
+},
+"one (۱)":{
+"txt":"۱"
+},
+"first":{
+"txt":"۱م"
+},
+"two (۲)":{
+"txt":"۲"
+},
+"second":{
+"txt":"۲م"
+},
+"three (۳)":{
+"txt":"۳"
+},
+"third":{
+"txt":"۳م"
+},
+"four (۴)":{
+"txt":"۴"
+},
+"fourth":{
+"txt":"۴م"
+},
+"five (۵)":{
+"txt":"۵"
+},
+"fifth":{
+"txt":"۵م"
+},
+"six (۶)":{
+"txt":"۶"
+},
+"sixth":{
+"txt":"۶م"
+},
+"seven (۷)":{
+"txt":"۷"
+},
+"seventh":{
+"txt":"۷م"
+},
+"eight (۸)":{
+"txt":"۸"
+},
+"eighth":{
+"txt":"۸م"
+},
+"nine (۹)":{
+"txt":"۹"
+},
+"ninth":{
+"txt":"۹م"
+},
+"ten (۱۰)":{
+"txt":"۱۰"
+},
+"tenth":{
+"txt":"۱۰م"
+},
+"question particle (yes/no marker)":{
+"txt":"؟"
+},
+"question particle for yes/no questions":{
+"txt":"؟"
+},
+"question marker":{
+"txt":"؟"
+},
+"marker of a definite direct object":{
+"txt":"را"
+},
+"definite direct-object marker":{
+"txt":"را"
+},
+"persian":{
+"txt":"فا"
+},
+"black":{
+"col":"#1b1b22"
+},
+"white":{
+"col":"#ffffff"
+},
+"blue":{
+"col":"#2f74d0"
+},
+"brown":{
+"col":"#7b4a2a"
+},
+"green":{
+"col":"#2f9e58"
+},
+"red":{
+"col":"#d5303e"
+},
+"orange":{
+"col":"#f0861e"
+},
+"yellow":{
+"col":"#f6c926"
+},
+"saturday":{
+"cal":1
+},
+"sunday":{
+"cal":1
+},
+"monday":{
+"cal":1
+},
+"tuesday":{
+"cal":1
+},
+"wednesday":{
+"cal":1
+},
+"thursday":{
+"cal":1
+},
+"friday":{
+"cal":1
+}
+}

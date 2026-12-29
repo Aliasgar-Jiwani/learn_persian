@@ -1,107 +1,82 @@
-/* SummaryPage.css */
-
-.summary-page {
-  padding-bottom: 40px;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
 .summary-page__header {
+  margin-bottom: 28px;
   text-align: center;
-  margin-bottom: 32px;
 }
 
-.summary-page__title {
-  font-size: 2rem;
-  color: var(--color-text);
-  margin-bottom: 8px;
+.summary-page__farsi {
+  font-family: var(--font-farsi-display);
+  font-size: 3rem;
+  line-height: 1.3;
+  color: var(--firoozeh);
 }
 
-.summary-page__subtitle {
-  font-size: 1.2rem;
-  color: var(--color-text-secondary);
-}
+.summary-page__title { font-size: 1.5rem; }
 
-.summary-page__content {
-  animation: fadeIn 0.3s ease-out;
-}
-
-.summary-section {
-  background: white;
-  border-radius: var(--radius-2xl);
-  padding: 24px 16px;
-  margin-bottom: 24px;
-  box-shadow: var(--shadow-md);
-  border: 1px solid var(--color-border);
-}
-
-@media (min-width: 640px) {
-  .summary-section {
-    padding: 32px 24px;
-    margin-bottom: 32px;
-  }
-}
+.summary-section { margin-bottom: 40px; }
 
 .summary-section__title {
-  font-size: 1.5rem;
-  color: var(--color-primary-dark);
-  margin-bottom: 24px;
-  padding-bottom: 12px;
-  border-bottom: 2px dashed var(--color-border);
+  margin-bottom: 14px;
+  font-size: 1.3125rem;
 }
 
-/* Sentence Structures */
+.summary-section__note {
+  margin-bottom: 14px;
+  color: var(--ink-soft);
+}
+
 .summary-section__grid {
   display: grid;
-  gap: 24px;
+  gap: 12px;
 }
 
 .structure-card {
-  padding: 20px;
-  background: var(--color-bg);
-  border-radius: var(--radius-xl);
-  border: 1px solid var(--color-border);
-  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 14px;
+  align-items: center;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
 }
 
-.structure-card__type {
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--color-secondary);
-  margin-bottom: 12px;
-}
+.structure-card__type,
+.structure-card__formula,
+.structure-card__example { grid-column: 1; }
+
+.structure-card__type { font-weight: 600; }
 
 .structure-card__formula {
-  font-size: 1.5rem;
-  font-family: 'Vazirmatn', sans-serif;
-  color: var(--color-primary);
-  margin-bottom: 16px;
-  text-align: right;
+  text-align: left;
+  color: var(--firoozeh);
+  font-weight: 600;
 }
 
 .structure-card__example {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding-top: 16px;
-  border-top: 1px dashed var(--color-border);
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 14px;
 }
 
 .structure-card__farsi {
   font-size: 1.25rem;
-  font-family: 'Vazirmatn', sans-serif;
-  color: var(--color-text);
-  text-align: right;
+  font-weight: 700;
 }
 
-.structure-card__english {
-  color: var(--color-text-secondary);
+.structure-card__english { color: var(--ink-soft); }
+
+.structure-card > .speak-btn {
+  grid-column: 2;
+  grid-row: 1 / span 3;
 }
 
-/* Verb Stems Table */
+/* ── Tables ── */
 .verb-table-wrap {
   overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
 }
 
 .verb-table {
@@ -111,301 +86,183 @@
 
 .verb-table th,
 .verb-table td {
-  padding: 12px 14px;
+  padding: 10px 14px;
   text-align: left;
-  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
 }
 
 .verb-table th {
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  color: var(--color-text-secondary);
-  background: var(--color-bg);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  border-bottom: 2px solid var(--line);
 }
 
+.verb-table tr + tr td { border-top: 1px solid var(--line); }
+
 .verb-table__fa {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.2rem;
-  color: var(--color-text);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  text-align: left;
 }
 
 .verb-table__tr {
-  font-size: 0.8rem;
-  color: var(--color-text-tertiary);
-  font-style: italic;
+  font-size: 0.875rem;
+  color: var(--firoozeh);
 }
 
-.verb-table__en {
-  color: var(--color-text-secondary);
-  font-weight: 500;
-}
-
-/* Verb Conjugation Grid */
 .conj-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 16px;
-}
-
-.conj-card {
-  background: var(--color-bg);
-  border-radius: var(--radius-xl);
-  border: 1px solid var(--color-border);
-  overflow: hidden;
+  gap: 18px;
 }
 
 .conj-card__header {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 12px 16px;
-  background: var(--color-primary-light);
-  border-bottom: 1px solid var(--color-border);
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 8px;
 }
 
 .conj-card__inf {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.375rem;
   font-weight: 700;
-  color: var(--color-primary-dark);
 }
 
-.conj-card__en {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--color-text-secondary);
-}
+.conj-card__en { color: var(--ink-soft); }
 
-/* Vocab Groups */
-.vocab-group {
-  margin-bottom: 24px;
-}
-
-.vocab-group:last-child {
-  margin-bottom: 0;
-}
+/* ── Word groups ── */
+.vocab-group { margin-bottom: 20px; }
 
 .vocab-group__title {
-  font-size: 1.1rem;
-  color: var(--color-text-tertiary);
-  margin-bottom: 12px;
-  text-transform: capitalize;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink-soft);
 }
+
+.vocab-group__title::first-letter { text-transform: uppercase; }
 
 .vocab-group__words {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 8px;
 }
 
 .vocab-word-chip {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 16px;
-  background: var(--color-bg);
-  border-radius: var(--radius-full);
-  border: 1px solid var(--color-border);
+  gap: 10px;
+  padding: 4px 16px 4px 5px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  font-size: 1.125rem;
+  font-weight: 600;
 }
 
-.vocab-word-chip span {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.25rem;
-  color: var(--color-text);
-}
-
-/* Dictation Rules */
-.summary-section__note {
-  color: var(--color-text-secondary);
-  font-style: italic;
-  margin-bottom: 24px;
-}
-
-.dictation-group {
-  margin-bottom: 32px;
-}
-
+/* ── Spelling ── */
 .dictation-group__row {
   display: grid;
-  grid-template-columns: 1fr;
   gap: 16px;
 }
 
-@media (min-width: 640px) {
-  .dictation-group__row {
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-}
-
 .dictation-group__col {
-  flex: 1;
-  background: var(--color-bg);
-  padding: 20px;
-  border-radius: var(--radius-xl);
-  border: 1px solid var(--color-border);
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
 }
 
-.dictation-group__col h4 {
-  font-size: 0.9rem;
-  color: var(--color-text-secondary);
-  margin-bottom: 16px;
-}
+.dictation-group__col h4 { margin-bottom: 10px; }
 
 .dictation-words {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 6px 18px;
 }
 
 .dictation-word {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.5rem;
-  padding: 8px 16px;
-  background: white;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
+  font-size: 1.25rem;
+  font-weight: 600;
 }
 
 .dictation-sounds {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.dictation-sounds__letter {
-  text-align: center;
+  display: grid;
+  gap: 16px;
 }
 
 .dictation-sounds__letter-char {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 4rem;
+  display: block;
+  text-align: center;
+  font-size: 4.5rem;
   font-weight: 700;
-  color: var(--color-primary);
-  display: inline-block;
-  background: var(--color-primary-light);
-  width: 100px;
-  height: 100px;
-  line-height: 100px;
-  border-radius: 50%;
+  line-height: 1.5;
+  color: var(--lajvard);
 }
 
 .dictation-sounds__groups {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+  display: grid;
+  gap: 14px;
 }
 
 .sound-group {
-  background: var(--color-bg);
-  border-radius: var(--radius-xl);
-  padding: 20px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
 }
 
-.sound-group__header {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
-  padding-bottom: 12px;
-  border-bottom: 2px dashed var(--color-border);
-}
+.sound-group__header { margin-bottom: 8px; }
 
 .sound-group__sound {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: var(--color-primary);
+  margin-right: 10px;
+  font-weight: 700;
+  color: var(--firoozeh);
 }
 
-.sound-group__desc {
-  color: var(--color-text-secondary);
-  font-style: italic;
-}
-
-.sound-group__examples {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
+.sound-group__desc { color: var(--ink-soft); }
 
 .sound-group__example {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px 12px;
-  background: white;
-  padding: 12px 14px;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--color-border);
+  gap: 2px 14px;
+  padding: 6px 0;
 }
 
 .sound-group__farsi {
-  font-family: 'Vazirmatn', sans-serif;
-  font-size: 1.35rem;
-  min-width: 100px;
-  flex: 1;
-  text-align: right;
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
-.sound-group__translit {
-  color: var(--color-text-tertiary);
-  font-size: 0.9rem;
-  font-style: italic;
-}
+.sound-group__translit { color: var(--firoozeh); }
 
 .sound-group__english {
-  color: var(--color-text-secondary);
+  flex: 1;
+  color: var(--ink-soft);
 }
 
-/* Completion */
-.summary-page__complete {
-  margin-top: 48px;
-  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
+/* ── All five sections done ── */
 .complete-badge {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 28px 20px;
+  background: var(--lajvard);
+  color: #fff;
+  border-radius: var(--radius-l);
   text-align: center;
-  padding: 40px;
-  background: rgba(255, 255, 255, 0.9);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-radius: var(--radius-2xl);
-  border: 1px solid var(--color-border);
-  box-shadow: var(--shadow-lg);
 }
 
-.complete-badge__emoji {
-  font-size: 4rem;
-  display: inline-block;
-  margin-bottom: 16px;
+.complete-badge__icon {
+  width: 84px;
+  height: 84px;
 }
 
-.complete-badge h2 {
-  font-size: 2rem;
-  color: var(--color-text);
-  margin-bottom: 8px;
-}
+.complete-badge .btn { margin-top: 8px; }
 
-.complete-badge p {
-  color: var(--color-text-secondary);
-  margin-bottom: 32px;
-}
+@media (min-width: 768px) {
+  .dictation-group__row { grid-template-columns: 1fr 1fr; }
 
-.complete-badge__btn {
-  display: inline-block;
-  padding: 16px 32px;
-  background: var(--color-primary);
-  color: white;
-  font-weight: 700;
-  font-size: 1.1rem;
-  border-radius: var(--radius-full);
-  text-decoration: none;
-  transition: all 0.2s;
-  box-shadow: var(--shadow-md);
-}
-
-.complete-badge__btn:hover {
-  background: var(--color-primary-dark);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
+  .conj-grid { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
 }

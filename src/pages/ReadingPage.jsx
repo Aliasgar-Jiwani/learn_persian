@@ -1,16 +1,18 @@
 import { useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
 import SpeakButton from '../components/SpeakButton';
 import StepLayout from '../components/StepLayout';
-import { CheckCircle } from 'lucide-react';
+import Finished from '../components/Finished';
+import { getPortrait } from '../data/imageMap';
+import { useStepIndex } from '../hooks/useStepIndex';
 import './ReadingPage.css';
 
 const modes = [
-  { key: 'farsi', label: 'Farsi Only' },
-  { key: 'translit', label: 'Transliteration' },
-  { key: 'english', label: 'English' },
+  { key: 'farsi', label: 'Farsi only' },
+  { key: 'translit', label: 'With pronunciation' },
+  { key: 'english', label: 'With English' },
 ];
 
 export default function ReadingPage() {
@@ -19,27 +21,29 @@ export default function ReadingPage() {
   const { markComplete } = useProgress(id);
   const [mode, setMode] = useState('translit');
   const [tooltip, setTooltip] = useState(null);
-  const [activeText, setActiveText] = useState(0);
+  const [savedText, setActiveText, forgetPosition] = useStepIndex(id, 'reading');
   const [isFinished, setIsFinished] = useState(false);
 
-  if (!chapter) return <div className="page-loading">Loading...</div>;
+  if (!chapter) return <div className="page-loading">Loading…</div>;
 
   const texts = chapter.reading_texts || [];
+  const activeText = Math.min(savedText, Math.max(0, texts.length - 1));
   const currentText = texts[activeText];
   const characters = chapter.named_characters || [];
 
   function handleContinue() {
     if (activeText < texts.length - 1) {
-      setActiveText(i => i + 1);
+      setActiveText(activeText + 1);
     } else {
       markComplete('reading');
+      forgetPosition();
       setIsFinished(true);
     }
   }
 
   function handleBack() {
     if (activeText > 0) {
-      setActiveText(i => i - 1);
+      setActiveText(activeText - 1);
     }
   }
 
@@ -116,19 +120,17 @@ export default function ReadingPage() {
         onCloseUrl={`/chapter/${id}`}
         onContinue={() => window.location.hash = `/chapter/${id}`}
         onBack={() => setIsFinished(false)}
-        continueLabel="Back to Chapter"
+        continueLabel="Back to the lesson"
         continueVariant="success"
       >
-        <div className="reading-finished">
-          <CheckCircle size={64} color="var(--color-correct)" />
-          <h2>Great Reading!</h2>
-          <p>You have finished all the reading texts for this chapter.</p>
-        </div>
+        <Finished title="Reading finished">
+          <p>You have read every text in this lesson. Test yourself with the exercises next.</p>
+        </Finished>
       </StepLayout>
     );
   }
 
-  if (!currentText) return <div>No reading texts found.</div>;
+  if (!currentText) return <div className="page-loading">This lesson has no reading texts.</div>;
 
   return (
     <StepLayout
@@ -137,7 +139,7 @@ export default function ReadingPage() {
       onCloseUrl={`/chapter/${id}`}
       onContinue={handleContinue}
       onBack={activeText > 0 ? handleBack : undefined}
-      continueLabel={activeText === texts.length - 1 ? "Finish Reading" : "Next Reading"}
+      continueLabel={activeText === texts.length - 1 ? "Finish reading" : "Next text"}
     >
       <div className="reading-content" onClick={() => setTooltip(null)}>
         {/* Character Intro */}
@@ -145,12 +147,10 @@ export default function ReadingPage() {
           <div className="reading-characters">
             {characters.map((char, i) => (
               <div key={i} className="character-chip">
-                <div className="character-chip__avatar">
-                  {char.gender === 'female' ? '👩‍🦱' : '👦'}
-                </div>
+                <img src={getPortrait(char)} alt="" className="character-chip__avatar" />
                 <div>
                   <span className="character-chip__name" dir="rtl">{char.name_farsi}</span>
-                  <span className="character-chip__translit"> ({char.name_transliteration})</span>
+                  <span className="character-chip__translit">{char.name_transliteration}</span>
                 </div>
               </div>
             ))}
@@ -173,8 +173,9 @@ export default function ReadingPage() {
         {/* Reading Text */}
         <div className="reading-card">
           <div className="reading-card__title">
-            <span dir="rtl">{currentText.title}</span>
-            <span> — {currentText.title_english}</span>
+            <span className="reading-card__title-fa" lang="fa" dir="rtl">{currentText.title}</span>
+            <span className="reading-card__title-en">{currentText.title_english}</span>
+            <span className="reading-card__hint">Tap a word to see what it means.</span>
           </div>
 
           <div className="reading-card__sentences">
@@ -210,7 +211,7 @@ export default function ReadingPage() {
           <div
             className="word-tooltip"
             style={{
-              left: `${Math.min(tooltip.x, window.innerWidth - 180)}px`,
+              left: `${Math.max(100, Math.min(tooltip.x, window.innerWidth - 100))}px`,
               top: `${tooltip.y - 70}px`,
             }}
           >

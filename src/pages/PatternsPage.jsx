@@ -1,20 +1,32 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
 import SpeakButton from '../components/SpeakButton';
 import StepLayout from '../components/StepLayout';
-import { getImage, getEmoji, getSceneImage } from '../data/imageMap';
-import { Lightbulb, X, CheckCircle } from 'lucide-react';
+import Finished from '../components/Finished';
+import Arch from '../components/Arch';
+import Art from '../components/Art';
+import { getSentenceArt } from '../data/imageMap';
+import { getChapter } from '../data/chapters';
+import { useStepIndex } from '../hooks/useStepIndex';
+import { Lightbulb, X } from 'lucide-react';
 import './PatternsPage.css';
 
 export default function PatternsPage() {
   const { id } = useParams();
   const chapter = useChapter(id);
   const { markComplete } = useProgress(id);
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [savedIndex, setCurrentIndex, forgetPosition] = useStepIndex(id, 'patterns');
   const [isFinished, setIsFinished] = useState(false);
   const [showGrammarModal, setShowGrammarModal] = useState(false);
+
+  useEffect(() => {
+    if (!showGrammarModal) return undefined;
+    const onKeyDown = e => e.key === 'Escape' && setShowGrammarModal(false);
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [showGrammarModal]);
 
   // Flatten all patterns into a sequence of steps (examples)
   const steps = useMemo(() => {
@@ -30,8 +42,9 @@ export default function PatternsPage() {
     return flat;
   }, [chapter]);
 
-  if (!chapter) return <div className="page-loading">Loading...</div>;
+  if (!chapter) return <div className="page-loading">Loading…</div>;
 
+  const currentIndex = Math.min(savedIndex, Math.max(0, steps.length - 1));
   const currentStep = steps[currentIndex];
   const { pattern, example } = currentStep || {};
   const simpleTable = pattern?.pronouns_table || pattern?.to_be_table || pattern?.have_table || pattern?.negative_table || pattern?.numbers_table || pattern?.number_table;
@@ -39,16 +52,17 @@ export default function PatternsPage() {
 
   function handleContinue() {
     if (currentIndex < steps.length - 1) {
-      setCurrentIndex(i => i + 1);
+      setCurrentIndex(currentIndex + 1);
     } else {
       markComplete('patterns');
+      forgetPosition();
       setIsFinished(true);
     }
   }
 
   function handleBack() {
     if (currentIndex > 0) {
-      setCurrentIndex(i => i - 1);
+      setCurrentIndex(currentIndex - 1);
     }
   }
 
@@ -60,30 +74,21 @@ export default function PatternsPage() {
         onCloseUrl={`/chapter/${id}`}
         onContinue={() => window.location.hash = `/chapter/${id}`}
         onBack={() => setIsFinished(false)}
-        continueLabel="Back to Chapter"
+        continueLabel="Back to the lesson"
         continueVariant="success"
       >
-        <div className="patterns-finished">
-          <CheckCircle size={64} color="var(--color-correct)" />
-          <h2>Great Job!</h2>
-          <p>You have completed all grammar patterns for this chapter.</p>
-        </div>
+        <Finished title="Patterns done">
+          <p>You have seen every sentence pattern in this lesson. Now read them in a short text.</p>
+        </Finished>
       </StepLayout>
     );
   }
 
-  if (!currentStep) return <div>No patterns found.</div>;
+  if (!currentStep) return <div className="page-loading">This lesson has no patterns.</div>;
 
   // Helpers for the current example
   const isYesNo = example.type === 'yes_no';
-  // First try scene image for the full sentence (Lesson 2 spatial patterns)
-  const sceneImg = !isYesNo && example.english ? getSceneImage(example.english) : null;
-  // Fall back to single-word extraction for Lesson 1 "This/That is a ___" patterns
-  const englishWord = !isYesNo && !sceneImg && example.english 
-    ? example.english.replace(/^(This|That) is (a |an )?/, '').replace('.', '').trim() 
-    : null;
-  const img = sceneImg || (englishWord ? getImage(englishWord) : null);
-  const emoji = englishWord ? getEmoji(englishWord) : null;
+  const art = isYesNo ? null : getSentenceArt(example.english);
 
   return (
     <>
@@ -98,7 +103,7 @@ export default function PatternsPage() {
       >
         {/* Pattern Header / Formula */}
         <div className="pattern-step__header">
-          <div className="pattern-step__label">{pattern.label}</div>
+          <div className="pattern-step__label">{pattern.label.startsWith('Pattern') ? pattern.label.split('—')[0].trim() : pattern.label}</div>
           <div className="pattern-step__formula">
             <div className="pattern-step__farsi" dir="rtl">{pattern.farsi}</div>
             <div className="pattern-step__english">{pattern.english}</div>
@@ -106,7 +111,7 @@ export default function PatternsPage() {
           {hasGrammarTip && (
             <button className="pattern-step__tip-btn" onClick={() => setShowGrammarModal(true)}>
               <Lightbulb size={18} />
-              <span>Grammar Tip</span>
+              <span>Grammar tip</span>
             </button>
           )}
         </div>
@@ -115,13 +120,11 @@ export default function PatternsPage() {
         <div className="pattern-step__example-card">
           {!isYesNo ? (
             <div className="example-duo">
-              {img ? (
-                <div className="example-duo__image-wrap">
-                  <img src={img} alt={englishWord || example.english} className="example-duo__image" loading="lazy" />
-                </div>
-              ) : emoji ? (
-                <div className="example-duo__emoji">{emoji}</div>
-              ) : null}
+              {art && (
+                <Arch tone={getChapter(id)?.tone} className="example-duo__arch">
+                  <Art art={art} />
+                </Arch>
+              )}
               <div className="example-duo__text">
                 <div className="example-duo__farsi" dir="rtl">{example.farsi}</div>
                 <div className="example-duo__translit">{example.transliteration}</div>
@@ -132,7 +135,7 @@ export default function PatternsPage() {
           ) : (
             <div className="example-duo example-duo--qa">
               <div className="example-duo__qa-row">
-                <div className="example-duo__qa-label">Q:</div>
+                <div className="example-duo__qa-label">Question</div>
                 <div className="example-duo__text">
                   <div className="example-duo__farsi" dir="rtl">{example.question.farsi}</div>
                   <div className="example-duo__translit">{example.question.transliteration}</div>
@@ -146,7 +149,7 @@ export default function PatternsPage() {
                   className="example-duo__qa-label" 
                   style={{ color: example.correct_answer === 'yes' ? 'var(--color-correct)' : 'var(--color-wrong)' }}
                 >
-                  A: {example.correct_answer === 'yes' ? 'بله' : 'خیر'}
+                  <span lang="fa" dir="rtl">{example.correct_answer === 'yes' ? 'بله' : 'خیر'}</span>
                 </div>
                 <div className="example-duo__text">
                   {example.explanation?.positive && (
@@ -161,7 +164,7 @@ export default function PatternsPage() {
                       <div className="example-duo__english">{example.explanation.negative.english}</div>
                       {example.explanation.correction && (
                         <div className="example-duo__correction">
-                          <span>→ </span>
+                          
                           <span dir="rtl">{example.explanation.correction.farsi}</span>
                           <span> ({example.explanation.correction.english})</span>
                         </div>
@@ -178,13 +181,13 @@ export default function PatternsPage() {
       {/* Grammar Modal */}
       {showGrammarModal && hasGrammarTip && (
         <div className="modal-overlay" onClick={() => setShowGrammarModal(false)}>
-          <div className="modal-content" onClick={e => e.stopPropagation()}>
-            <button className="modal-close" onClick={() => setShowGrammarModal(false)}>
+          <div className="modal-content" role="dialog" aria-modal="true" aria-label="Grammar tip" onClick={e => e.stopPropagation()}>
+            <button className="modal-close" aria-label="Close" onClick={() => setShowGrammarModal(false)}>
               <X size={24} />
             </button>
             <h3 className="modal-title">
-              <Lightbulb size={24} className="modal-title-icon" /> 
-              Grammar Tip
+              <Lightbulb size={24} className="modal-title-icon" />
+              Grammar tip
             </h3>
             
             {pattern.grammar_note && (

@@ -1,8 +1,10 @@
+import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
 import SpeakButton from '../components/SpeakButton';
 import StepLayout from '../components/StepLayout';
+import { Icon } from '../components/Art';
 import './SummaryPage.css';
 
 export default function SummaryPage() {
@@ -10,15 +12,15 @@ export default function SummaryPage() {
   const chapter = useChapter(id);
   const { markComplete, progress, getCompletionPercent } = useProgress(id);
 
-  if (!chapter) return <div className="page-loading">Loading...</div>;
+  // Opening the summary counts as doing it
+  useEffect(() => {
+    if (chapter && !progress.summary) markComplete('summary');
+  }, [chapter, progress.summary, markComplete]);
+
+  if (!chapter) return <div className="page-loading">Loading…</div>;
 
   const summary = chapter.summary;
   const percent = getCompletionPercent();
-
-  // Mark summary as visited
-  if (!progress.summary) {
-    markComplete('summary');
-  }
 
   return (
     <StepLayout
@@ -26,19 +28,19 @@ export default function SummaryPage() {
       totalSteps={1}
       onCloseUrl={`/chapter/${id}`}
       onContinue={() => window.location.hash = `/chapter/${id}`}
-      continueLabel="Return to Chapter"
+      continueLabel="Back to the lesson"
       continueVariant="primary"
     >
       <div className="summary-page">
         <div className="summary-page__header">
-          <h1 className="summary-page__title">📋 Chapter Summary</h1>
-          <p className="summary-page__subtitle" dir="rtl">{chapter.title} — {summary.title_english}</p>
+          <p className="summary-page__farsi" lang="fa" dir="rtl">{chapter.title}</p>
+          <h1 className="summary-page__title">{chapter.title_english} summary</h1>
         </div>
 
         <div className="summary-page__content">
         {/* Sentence Structures */}
         <section className="summary-section">
-          <h2 className="summary-section__title">📐 Sentence Structures</h2>
+          <h2 className="summary-section__title">Sentence structures</h2>
           <div className="summary-section__grid">
             {summary.sentence_structures.map((struct, i) => (
               <div key={i} className="structure-card">
@@ -57,14 +59,14 @@ export default function SummaryPage() {
         {/* Verb Stems Table */}
         {summary.verb_table?.length > 0 && (
           <section className="summary-section">
-            <h2 className="summary-section__title">🔤 Verb Stems</h2>
+            <h2 className="summary-section__title">Verb stems</h2>
             <div className="verb-table-wrap">
               <table className="verb-table">
                 <thead>
                   <tr>
                     <th>Infinitive</th>
-                    <th>Present Stem</th>
-                    <th>Past Stem</th>
+                    <th>Present stem</th>
+                    <th>Past stem</th>
                     <th>English</th>
                   </tr>
                 </thead>
@@ -95,7 +97,7 @@ export default function SummaryPage() {
         {/* Verb Conjugation Tables */}
         {summary.conjugation_tables?.length > 0 && (
           <section className="summary-section">
-            <h2 className="summary-section__title">📊 Present &amp; Past Conjugations</h2>
+            <h2 className="summary-section__title">Present and past conjugations</h2>
             <div className="conj-grid">
               {summary.conjugation_tables.map((table, i) => (
                 <div key={i} className="conj-card">
@@ -137,7 +139,7 @@ export default function SummaryPage() {
 
         {/* Vocabulary Groups */}
         <section className="summary-section">
-          <h2 className="summary-section__title">📚 Key Vocabulary</h2>
+          <h2 className="summary-section__title">Key vocabulary</h2>
           {Object.entries(summary.vocabulary_groups).map(([group, words]) => (
             <div key={group} className="vocab-group">
               <h3 className="vocab-group__title">{group.replace(/_/g, ' ')}</h3>
@@ -156,7 +158,7 @@ export default function SummaryPage() {
         {/* Dictation Section */}
         {chapter.dictation_section && (
           <section className="summary-section">
-            <h2 className="summary-section__title">✍️ {chapter.dictation_section.title_english}</h2>
+            <h2 className="summary-section__title">{chapter.dictation_section.title_english}</h2>
             <p className="summary-section__note">{chapter.dictation_section.phoneme_note}</p>
             
             {/* Chapter 1 style: spelling_groups */}
@@ -220,10 +222,10 @@ export default function SummaryPage() {
         {percent === 100 && (
           <div className="summary-page__complete">
             <div className="complete-badge">
-              <span className="complete-badge__emoji">🎉</span>
-              <h2>Chapter Complete!</h2>
-              <p>You've finished all sections of {chapter.title_english}</p>
-              <Link to="/" className="complete-badge__btn">Back to Home</Link>
+              <Icon name="trophy" className="complete-badge__icon" />
+              <h2>Lesson complete</h2>
+              <p>You have finished all five sections of {chapter.title_english}.</p>
+              <Link to="/" className="btn btn--saffron">Choose the next lesson</Link>
             </div>
           </div>
         )}

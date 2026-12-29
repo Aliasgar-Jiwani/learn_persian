@@ -1,10 +1,9 @@
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
+import { shuffle } from '../data/shuffle';
 import './exercises.css';
 
 export default function Rearrange({ exercise, onComplete }) {
-  const shuffledWords = useMemo(() => {
-    return [...exercise.words_farsi].sort(() => Math.random() - 0.5);
-  }, [exercise.words_farsi]);
+  const [shuffledWords] = useState(() => shuffle(exercise.words_farsi));
 
   const [availableWords, setAvailableWords] = useState(shuffledWords);
   const [sentence, setSentence] = useState([]);
@@ -42,7 +41,7 @@ export default function Rearrange({ exercise, onComplete }) {
 
   return (
     <div className={`exercise-card ${submitted ? (isCorrect ? 'exercise-card--correct' : 'exercise-card--wrong') : ''}`}>
-      <div className="exercise-card__type">Word Rearrangement</div>
+      <div className="exercise-card__type">Put the words in order</div>
       <div className="exercise-card__instruction">{exercise.instruction}</div>
       <div className="exercise-card__question-english">{exercise.correct_sentence_english}</div>
 
@@ -81,11 +80,11 @@ export default function Rearrange({ exercise, onComplete }) {
           </div>
 
           <button
-            className="exercise-card__submit"
+            className="btn btn--primary btn--large exercise-card__submit"
             onClick={handleSubmit}
             disabled={availableWords.length > 0}
           >
-            Check Answer
+            Check answer
           </button>
         </>
       )}
@@ -93,15 +92,15 @@ export default function Rearrange({ exercise, onComplete }) {
       {submitted && (
         <div className="exercise-card__feedback">
           <div className={`feedback-badge ${isCorrect ? 'feedback-badge--correct' : 'feedback-badge--wrong'}`}>
-            {isCorrect ? '✓ Correct!' : '✗ Incorrect'}
+            {isCorrect ? 'Correct' : 'Not quite'}
           </div>
           {!isCorrect && (
-            <div className="exercise-card__answer" dir="rtl">
-              <span>Correct: </span>
-              <span className="exercise-card__farsi-text">{exercise.correct_sentence_farsi}</span>
+            <div className="exercise-card__answer">
+              <span>Correct answer:</span>
+              <span className="exercise-card__farsi-text" dir="rtl">{exercise.correct_sentence_farsi}</span>
             </div>
           )}
-          <button className="exercise-card__retry" onClick={handleReset}>Try Again</button>
+          <button className="btn btn--quiet" onClick={handleReset}>Try again</button>
         </div>
       )}
     </div>

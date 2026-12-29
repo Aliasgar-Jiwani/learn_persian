@@ -1,4 +1,5 @@
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
+import { shuffle } from '../data/shuffle';
 import './exercises.css';
 
 export default function Matching({ exercise, onComplete }) {
@@ -6,9 +7,7 @@ export default function Matching({ exercise, onComplete }) {
   const [matched, setMatched] = useState([]);
   const [wrongPair, setWrongPair] = useState(null);
 
-  const shuffledEnglish = useMemo(() => {
-    return [...exercise.pairs].sort(() => Math.random() - 0.5);
-  }, [exercise.pairs]);
+  const [shuffledEnglish] = useState(() => shuffle(exercise.pairs));
 
   function handleFarsiClick(index) {
     if (matched.includes(index)) return;
@@ -43,7 +42,7 @@ export default function Matching({ exercise, onComplete }) {
 
   return (
     <div className="exercise-card">
-      <div className="exercise-card__type">Matching</div>
+      <div className="exercise-card__type">Match the pairs</div>
       <div className="exercise-card__instruction">{exercise.instruction}</div>
 
       <div className="matching-grid">
@@ -82,7 +81,7 @@ export default function Matching({ exercise, onComplete }) {
       {matched.length === exercise.pairs.length && (
         <div className="exercise-card__feedback">
           <div className="feedback-badge feedback-badge--correct">
-            ✓ All matched correctly!
+            All matched
           </div>
         </div>
       )}

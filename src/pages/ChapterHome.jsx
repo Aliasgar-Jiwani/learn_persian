@@ -1,92 +1,101 @@
 import { useParams, Link } from 'react-router-dom';
-import { getChapter } from '../data/chapters';
+import { ArrowLeft, Check, ChevronRight } from 'lucide-react';
+import { chapters, getChapter } from '../data/chapters';
+import { getFigure } from '../data/imageMap';
 import { useChapter } from '../hooks/useChapter';
-import { useProgress } from '../hooks/useProgress';
-import ProgressBar from '../components/ProgressBar';
-import { Sparkles, Layers, BookOpen, Edit3, ClipboardCheck, ArrowLeft, ChevronRight, CheckCircle2 } from 'lucide-react';
+import { SECTIONS, nextSection, useProgress } from '../hooks/useProgress';
+import Arch from '../components/Arch';
 import './ChapterHome.css';
 
-const sections = [
-  { key: 'vocabulary', icon: Sparkles, title: 'Vocabulary', description: 'Learn new words with flashcards and audio' },
-  { key: 'patterns', icon: Layers, title: 'Patterns', description: 'Study grammar patterns and sentence structures' },
-  { key: 'reading', icon: BookOpen, title: 'Reading', description: 'Practice reading Persian texts' },
-  { key: 'exercises', icon: Edit3, title: 'Exercises', description: 'Test your knowledge with interactive quizzes' },
-  { key: 'summary', icon: ClipboardCheck, title: 'Summary', description: 'Review key vocabulary and grammar points' },
-];
+const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+function describe(chapter) {
+  return {
+    vocabulary: ['Vocabulary', 'Picture cards with sound', null],
+    patterns: ['Patterns', 'How the sentences are built', count(chapter.patterns?.length || 0, 'pattern')],
+    reading: ['Reading', 'Read, listen, and tap a word for its meaning', count(chapter.reading_texts?.length || 0, 'text')],
+    exercises: ['Exercises', 'Check what you remember', count(chapter.exercises?.length || 0, 'question')],
+    summary: ['Summary', 'Key words, tables and spelling on one page', null],
+  };
+}
+
+const persianDigits = ['۱', '۲', '۳', '۴', '۵'];
 
 export default function ChapterHome() {
   const { id } = useParams();
-  const chapterMeta = getChapter(id);
+  const meta = getChapter(id);
   const chapter = useChapter(id);
-  const { progress, getCompletionPercent } = useProgress(id);
+  const { progress } = useProgress(id);
 
-  if (!chapterMeta) {
+  if (!meta) {
     return (
-      <div className="chapter-home__error animate-fade-in">
-        <h2>Chapter not found</h2>
-        <Link to="/" className="btn-back">
-          <ArrowLeft size={18} />
-          Back to Home
-        </Link>
+      <div className="chapter-missing">
+        <h1>This lesson doesn’t exist</h1>
+        <p>There are {chapters.length} lessons. Choose one from the list.</p>
+        <Link to="/" className="btn btn--primary">See all lessons</Link>
       </div>
     );
   }
 
-  if (!chapter) {
-    return <div className="page-loading">Loading...</div>;
-  }
+  if (!chapter) return <div className="page-loading">Loading…</div>;
 
-  const percent = getCompletionPercent();
+  const next = nextSection(progress);
+  const details = describe(chapter);
+  const index = chapters.indexOf(meta);
+  const previousLesson = chapters[index - 1];
+  const nextLesson = chapters[index + 1];
 
   return (
-    <div className="chapter-home animate-fade-in">
-      {/* Header */}
-      <div className="chapter-home__header">
-        <div className="chapter-home__header-bg"></div>
-        <Link to="/" className="chapter-home__back">
-          <ArrowLeft size={18} />
-          <span>Back</span>
-        </Link>
-        <div className="chapter-home__titles">
-          <h1 className="chapter-home__farsi" dir="rtl">{chapter.title}</h1>
-          <p className="chapter-home__translit">{chapter.title_transliteration}</p>
-          <p className="chapter-home__english">{chapter.title_english}</p>
+    <div className="chapter">
+      <header className="chapter__header">
+        <div className="chapter__header-inner">
+          <div className="chapter__titles">
+            <Link to="/" className="chapter__back"><ArrowLeft size={18} aria-hidden="true" /> All lessons</Link>
+            <p className="chapter__farsi" lang="fa" dir="rtl">{chapter.title}</p>
+            <h1 className="chapter__topic">Lesson {meta.chapter}: {meta.topic}</h1>
+            <p className="chapter__about">{meta.about}</p>
+          </div>
+          <Arch tone={meta.tone} className="chapter__arch">
+            <img src={getFigure(meta.art)} alt="" />
+          </Arch>
         </div>
-        <div className="chapter-home__progress-wrap glass">
-          <ProgressBar percent={percent} label="Chapter Progress" />
-        </div>
-      </div>
+      </header>
 
-      {/* Section Cards */}
-      <div className="section-grid">
-        {sections.map((section, i) => {
-          const isComplete = progress[section.key];
-          const Icon = section.icon;
-          return (
-            <Link
-              key={section.key}
-              to={`/chapter/${id}/${section.key}`}
-              className={`section-card hover-lift glass ${isComplete ? 'section-card--complete' : ''}`}
-              style={{ animationDelay: `${i * 0.08}s` }}
-            >
-              <div className="section-card__icon-wrap">
-                <Icon className="section-card__icon" />
-                {isComplete && (
-                  <div className="section-card__check">
-                    <CheckCircle2 size={16} fill="var(--color-correct)" color="white" />
-                  </div>
-                )}
-              </div>
-              <div className="section-card__info">
-                <h3 className="section-card__title">{section.title}</h3>
-                <p className="section-card__desc">{section.description}</p>
-              </div>
-              <div className="section-card__arrow">
-                <ChevronRight size={24} />
-              </div>
-            </Link>
-          );
-        })}
+      <div className="chapter__body">
+        <ol className="steps">
+          {SECTIONS.map((key, i) => {
+            const [title, about, amount] = details[key];
+            const isDone = Boolean(progress[key]);
+            const isNext = key === next;
+            return (
+              <li key={key} className={`step ${isDone ? 'step--done' : ''} ${isNext ? 'step--next' : ''}`}>
+                <span className="step__marker" aria-hidden="true">
+                  {isDone ? <Check size={20} strokeWidth={3} /> : <span lang="fa">{persianDigits[i]}</span>}
+                </span>
+                <Link to={`/chapter/${id}/${key}`} className="step__link">
+                  <span className="step__text">
+                    <span className="step__title">{title}</span>
+                    <span className="step__about">{about}</span>
+                  </span>
+                  {amount && <span className="step__amount">{amount}</span>}
+                  {isNext
+                    ? <span className="step__go">{i === 0 ? 'Start' : 'Continue'}</span>
+                    : <ChevronRight size={22} className="step__chevron" aria-hidden="true" />}
+                  {isDone && <span className="visually-hidden">Done</span>}
+                </Link>
+              </li>
+            );
+          })}
+        </ol>
+
+        <nav className="chapter__siblings" aria-label="Other lessons">
+          {previousLesson ? (
+            <Link to={`/chapter/${previousLesson.id}`}><span>Previous</span>{previousLesson.topic}</Link>
+          ) : <span />}
+          {nextLesson && (
+            <Link to={`/chapter/${nextLesson.id}`} className="chapter__sibling-next"><span>Next</span>{nextLesson.topic}</Link>
+          )}
+        </nav>
       </div>
     </div>
   );

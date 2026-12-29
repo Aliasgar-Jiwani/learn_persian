@@ -2,10 +2,11 @@ import { useState, useMemo, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { useChapter } from '../hooks/useChapter';
 import { useProgress } from '../hooks/useProgress';
-import { loadPreviousChapterWords } from '../data/chapters';
+import { useStepIndex } from '../hooks/useStepIndex';
+import { getChapter, loadPreviousChapterWords } from '../data/chapters';
 import VocabCard from '../components/VocabCard';
 import StepLayout from '../components/StepLayout';
-import { CheckCircle } from 'lucide-react';
+import Finished from '../components/Finished';
 import './VocabularyPage.css';
 
 const categoryLabels = {
@@ -49,7 +50,7 @@ export default function VocabularyPage() {
   const { id } = useParams();
   const chapter = useChapter(id);
   const { markComplete } = useProgress(id);
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [savedIndex, setCurrentIndex, forgetPosition] = useStepIndex(id, 'vocabulary');
   const [isFinished, setIsFinished] = useState(false);
   const [prevWordsState, setPrevWordsState] = useState({ id: null, words: null });
   const previousWords = prevWordsState.id === id ? prevWordsState.words : null;
@@ -95,22 +96,24 @@ export default function VocabularyPage() {
     return flat;
   }, [chapter, previousWords]);
 
-  if (!chapter || !previousWords) return <div className="page-loading">Loading...</div>;
+  if (!chapter || !previousWords) return <div className="page-loading">Loading…</div>;
 
+  const currentIndex = Math.min(savedIndex, Math.max(0, steps.length - 1));
   const currentStep = steps[currentIndex];
 
   function handleContinue() {
     if (currentIndex < steps.length - 1) {
-      setCurrentIndex(i => i + 1);
+      setCurrentIndex(currentIndex + 1);
     } else {
       markComplete('vocabulary');
+      forgetPosition();
       setIsFinished(true);
     }
   }
 
   function handleBack() {
     if (currentIndex > 0) {
-      setCurrentIndex(i => i - 1);
+      setCurrentIndex(currentIndex - 1);
     }
   }
 
@@ -122,19 +125,17 @@ export default function VocabularyPage() {
         onCloseUrl={`/chapter/${id}`}
         onContinue={() => window.location.hash = `/chapter/${id}`}
         onBack={() => setIsFinished(false)}
-        continueLabel="Back to Chapter"
+        continueLabel="Back to the lesson"
         continueVariant="success"
       >
-        <div className="vocab-finished">
-          <CheckCircle size={64} color="var(--color-correct)" />
-          <h2>Great Job!</h2>
-          <p>You have reviewed all the vocabulary for this chapter.</p>
-        </div>
+        <Finished title="All words seen">
+          <p>You went through {steps.length} new words. Next come the patterns that put them into sentences.</p>
+        </Finished>
       </StepLayout>
     );
   }
 
-  if (!currentStep) return <div>No vocabulary found.</div>;
+  if (!currentStep) return <div className="page-loading">This lesson has no new words.</div>;
 
   return (
     <StepLayout
@@ -145,16 +146,13 @@ export default function VocabularyPage() {
       onBack={currentIndex > 0 ? handleBack : undefined}
       continueLabel="Continue"
     >
-      <div className="vocab-step__category">
-        {currentStep.category}
-      </div>
-      <div className="vocab-step__card-wrap">
-        <VocabCard
-          key={`${currentIndex}`} // Force re-render to reset flip state
-          item={currentStep.item}
-          showOpposite={currentStep.isAdjective}
-        />
-      </div>
+      <VocabCard
+        key={currentIndex} // a new card always starts picture side up
+        item={currentStep.item}
+        category={currentStep.category}
+        tone={getChapter(id)?.tone}
+        showOpposite={currentStep.isAdjective}
+      />
     </StepLayout>
   );
 }

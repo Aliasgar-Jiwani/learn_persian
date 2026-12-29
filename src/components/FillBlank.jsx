@@ -1,29 +1,22 @@
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
+import { shuffle } from '../data/shuffle';
 import SpeakButton from './SpeakButton';
 import './exercises.css';
+
+const commonWords = ['کتاب', 'میز', 'در', 'قلم', 'بزرگ', 'کوچک', 'نیست', 'است', 'مداد', 'دفتر'];
+
+function buildWordBank(exercise) {
+  if (exercise.options) return shuffle(exercise.options);
+  const answer = exercise.answer_farsi;
+  return shuffle([answer, ...shuffle(commonWords.filter(w => w !== answer)).slice(0, 3)]);
+}
 
 export default function FillBlank({ exercise, onComplete }) {
   const [userAnswer, setUserAnswer] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
 
-  const wordBank = useMemo(() => {
-    if (exercise.options) {
-      return [...exercise.options].sort(() => Math.random() - 0.5);
-    }
-
-    function getDistractors(correct) {
-      const distractors = ['کتاب', 'میز', 'در', 'قلم', 'بزرگ', 'کوچک', 'نیست', 'است', 'مداد', 'دفتر'];
-      return distractors.filter(w => w !== correct).sort(() => Math.random() - 0.5).slice(0, 3);
-    }
-    
-    return [
-      exercise.answer_farsi,
-      ...getDistractors(exercise.answer_farsi)
-    ].sort(() => Math.random() - 0.5);
-  }, [exercise]);
-
-
+  const [wordBank] = useState(() => buildWordBank(exercise));
 
   function handleSubmit() {
     const correct = userAnswer.trim() === exercise.answer_farsi;
@@ -40,7 +33,7 @@ export default function FillBlank({ exercise, onComplete }) {
 
   return (
     <div className={`exercise-card ${submitted ? (isCorrect ? 'exercise-card--correct' : 'exercise-card--wrong') : ''}`}>
-      <div className="exercise-card__type">Fill in the Blank</div>
+      <div className="exercise-card__type">Fill in the blank</div>
       
       <div className="exercise-card__question" dir="rtl">
         <span className="exercise-card__farsi-text">
@@ -68,11 +61,11 @@ export default function FillBlank({ exercise, onComplete }) {
           </div>
 
           <button
-            className="exercise-card__submit"
+            className="btn btn--primary btn--large exercise-card__submit"
             onClick={handleSubmit}
             disabled={!userAnswer}
           >
-            Check Answer
+            Check answer
           </button>
         </>
       )}
@@ -80,13 +73,13 @@ export default function FillBlank({ exercise, onComplete }) {
       {submitted && (
         <div className="exercise-card__feedback">
           <div className={`feedback-badge ${isCorrect ? 'feedback-badge--correct' : 'feedback-badge--wrong'}`}>
-            {isCorrect ? '✓ Correct!' : '✗ Incorrect'}
+            {isCorrect ? 'Correct' : 'Not quite'}
           </div>
           {!isCorrect && (
             <div className="exercise-card__answer">
-              <span>Correct answer: </span>
+              <span>Correct answer:</span>
               <span dir="rtl" className="exercise-card__farsi-text">{exercise.answer_farsi}</span>
-              <span className="exercise-card__translit"> ({exercise.answer_transliteration})</span>
+              <span className="exercise-card__translit">{exercise.answer_transliteration}</span>
               <SpeakButton text={exercise.answer_farsi} size="small" />
             </div>
           )}

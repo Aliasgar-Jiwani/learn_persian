@@ -1,70 +1,63 @@
 import { useState } from 'react';
+import { RotateCw } from 'lucide-react';
 import SpeakButton from './SpeakButton';
-import { getImage, getEmoji } from '../data/imageMap';
+import Arch from './Arch';
+import Art from './Art';
+import { getArt } from '../data/imageMap';
 import './VocabCard.css';
 
-export default function VocabCard({ item, showOpposite = false }) {
+const difficultyLabels = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
+
+export default function VocabCard({ item, category, tone = 'sky', showOpposite = false }) {
   const [flipped, setFlipped] = useState(false);
-  const image = getImage(item.english);
-  const emoji = getEmoji(item.english);
+  const art = getArt(item.english) || { txt: item.farsi };
+  const opposite = showOpposite ? item.opposite : null;
 
   return (
-    <div className="vocab-card-wrapper">
-      <div className={`vocab-card ${flipped ? 'vocab-card--flipped' : ''}`} onClick={() => setFlipped(!flipped)}>
-        {/* Front: Image Side */}
-        <div className="vocab-card__front">
-          <div className="vocab-card__image-container">
-            {image ? (
-              <img src={image} alt={item.english} className="vocab-card__image" loading="lazy" />
-            ) : (
-              <div className="vocab-card__emoji-fallback">
-                <span>{emoji}</span>
-              </div>
-            )}
-            {/* Arrow + Label Overlay */}
-            <div className="vocab-card__overlay">
-              <svg className="vocab-card__arrow" viewBox="0 0 100 60" preserveAspectRatio="none">
-                <defs>
-                  <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-                    <polygon points="0 0, 10 3.5, 0 7" fill="var(--color-primary)" />
-                  </marker>
-                </defs>
-                <line x1="10" y1="50" x2="70" y2="15" stroke="var(--color-primary)" strokeWidth="2" markerEnd="url(#arrowhead)" />
-              </svg>
-              <div className="vocab-card__farsi-label" dir="rtl">{item.farsi}</div>
-            </div>
-          </div>
-          <div className="vocab-card__hint">Tap to flip</div>
-        </div>
-
-        {/* Back: Details Side */}
-        <div className="vocab-card__back">
-          <div className="vocab-card__farsi" dir="rtl">{item.farsi}</div>
-          <div className="vocab-card__transliteration">{item.transliteration}</div>
-          <div className="vocab-card__english">{item.english}</div>
-          {item.difficulty && (
-            <span className={`vocab-card__badge vocab-card__badge--${item.difficulty}`}>
-              {item.difficulty}
-            </span>
-          )}
-          <div className="vocab-card__audio" onClick={(e) => e.stopPropagation()}>
+    <div className="vocab">
+      <div className={`vocab__card ${flipped ? 'vocab__card--flipped' : ''}`}>
+        <div className="vocab__side vocab__side--front" inert={flipped}>
+          <span className="vocab__category">{category}</span>
+          <Arch tone={tone} className="vocab__arch">
+            <Art art={art} label={item.farsi} />
+          </Arch>
+          <div className="vocab__word">
+            <span className="vocab__farsi" lang="fa" dir="rtl">{item.farsi}</span>
             <SpeakButton text={item.farsi} size="large" />
           </div>
+          <span className="vocab__translit vocab__translit--front">{item.transliteration}</span>
+          <button type="button" className="vocab__flip" onClick={() => setFlipped(true)}>
+            <RotateCw size={18} aria-hidden="true" /> Show the meaning
+          </button>
+        </div>
+
+        <div className="vocab__side vocab__side--back" inert={!flipped}>
+          <span className="vocab__category">{category}</span>
+          <div className="vocab__answer">
+            <span className="vocab__farsi vocab__farsi--big" lang="fa" dir="rtl">{item.farsi}</span>
+            <span className="vocab__translit">{item.transliteration}</span>
+            <span className="vocab__english">{item.english}</span>
+            <SpeakButton text={item.farsi} size="large" />
+            {item.difficulty && difficultyLabels[item.difficulty] && (
+              <span className={`vocab__difficulty vocab__difficulty--${item.difficulty}`}>{difficultyLabels[item.difficulty]} word</span>
+            )}
+          </div>
+          {opposite && (
+            <div className="vocab__opposite">
+              <span className="vocab__opposite-label">Opposite</span>
+              <span className="vocab__opposite-text">
+                <span className="vocab__opposite-farsi" lang="fa" dir="rtl">{opposite.farsi}</span>
+                <span>{opposite.transliteration}</span>
+                <span>{opposite.english}</span>
+              </span>
+              <SpeakButton text={opposite.farsi} size="small" />
+            </div>
+          )}
+          <button type="button" className="vocab__flip" onClick={() => setFlipped(false)}>
+            <RotateCw size={18} aria-hidden="true" /> Back to the picture
+          </button>
         </div>
       </div>
-
-      {/* Opposite pair */}
-      {showOpposite && item.opposite && (
-        <div className="vocab-card__opposite">
-          <div className="vocab-card__opposite-arrow">↔</div>
-          <div className="vocab-card__opposite-content">
-            <span className="vocab-card__farsi-small" dir="rtl">{item.opposite.farsi}</span>
-            <span className="vocab-card__translit-small">{item.opposite.transliteration}</span>
-            <span className="vocab-card__english-small">{item.opposite.english}</span>
-            <SpeakButton text={item.opposite.farsi} size="small" />
-          </div>
-        </div>
-      )}
     </div>
   );
 }

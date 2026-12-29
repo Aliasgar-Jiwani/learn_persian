@@ -15,7 +15,7 @@ export default function MCQ({ exercise, onComplete }) {
 
   return (
     <div className="exercise-card">
-      <div className="exercise-card__type">Multiple Choice</div>
+      <div className="exercise-card__type">Choose the answer</div>
 
       <div className="exercise-card__question">
         {exercise.question.farsi && (
@@ -62,7 +62,7 @@ export default function MCQ({ exercise, onComplete }) {
       {submitted && (
         <div className="exercise-card__feedback">
           <div className={`feedback-badge ${selected === exercise.correct_index ? 'feedback-badge--correct' : 'feedback-badge--wrong'}`}>
-            {selected === exercise.correct_index ? '✓ Correct!' : '✗ Incorrect'}
+            {selected === exercise.correct_index ? 'Correct' : 'Not quite'}
           </div>
         </div>
       )}

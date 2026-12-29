@@ -1,7 +1,7 @@
-import React, { Suspense } from 'react';
-import { HashRouter, Routes, Route } from 'react-router-dom';
+import React, { Suspense, useEffect } from 'react';
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 
-import BottomNav from './components/BottomNav';
+import SiteNav from './components/BottomNav';
 import './App.css';
 
 const Home = React.lazy(() => import('./pages/Home'));
@@ -13,12 +13,22 @@ const ExercisesPage = React.lazy(() => import('./pages/ExercisesPage'));
 const SummaryPage = React.lazy(() => import('./pages/SummaryPage'));
 const GlossaryPage = React.lazy(() => import('./pages/GlossaryPage'));
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
 function App() {
   return (
     <HashRouter>
+      <ScrollToTop />
       <div className="app">
+        <SiteNav />
         <main className="app__main">
-          <Suspense fallback={<div className="page-loading">Loading...</div>}>
+          <Suspense fallback={<div className="page-loading">Loading…</div>}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/chapter/:id" element={<ChapterHome />} />
@@ -28,10 +38,10 @@ function App() {
               <Route path="/chapter/:id/exercises" element={<ExercisesPage />} />
               <Route path="/chapter/:id/summary" element={<SummaryPage />} />
               <Route path="/glossary" element={<GlossaryPage />} />
+              <Route path="*" element={<Home />} />
             </Routes>
           </Suspense>
         </main>
-        <BottomNav />
       </div>
     </HashRouter>
   );

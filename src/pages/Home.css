@@ -1,608 +1,298 @@
-/* ======================================
-   HOME PAGE — REDESIGNED
-   ====================================== */
-
-.home {
-  min-height: 100vh;
-  padding-bottom: 80px;
-}
-
-.home__layout {
-  display: flex;
-  flex-direction: column;
-}
-
 /* ── Header ── */
-.home-header {
+.hero {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
-  padding: 20px 16px 24px;
+  background: var(--lajvard);
+  color: #fff;
 }
 
-.home-header__motif {
-  position: absolute;
-  top: -60px;
-  right: -40px;
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle at 40% 40%,
-    var(--color-primary-light) 0%,
-    rgba(204, 251, 241, 0.3) 50%,
-    transparent 70%
-  );
-  z-index: 0;
-  pointer-events: none;
-}
-
-.home-header__motif-2 {
-  position: absolute;
-  bottom: -30px;
-  left: -60px;
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    var(--color-accent-light) 0%,
-    transparent 70%
-  );
-  opacity: 0.4;
-  z-index: 0;
-  pointer-events: none;
-}
-
-/* ── Hero Card (mobile) ── */
-.home-header__content {
-  position: relative;
-  z-index: 1;
-  background: linear-gradient(145deg, var(--color-primary-dark) 0%, var(--color-primary) 60%, #0d9488 100%);
-  border-radius: var(--radius-xl);
-  padding: 28px 24px 24px;
-  color: white;
-  overflow: hidden;
-}
-
-/* Decorative geometric pattern overlay */
-.home-header__content::before {
+.hero::before {
   content: '';
   position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  background:
-    radial-gradient(circle at 90% 10%, rgba(255,255,255,0.12) 0%, transparent 50%),
-    radial-gradient(circle at 10% 90%, rgba(255,255,255,0.06) 0%, transparent 40%);
-  pointer-events: none;
+  inset: 0;
+  z-index: -1;
+  background: var(--girih) center / 112px;
+  opacity: 0.11;
 }
 
-/* Persian-inspired geometric accent */
-.home-header__content::after {
-  content: '';
-  position: absolute;
-  top: -20px;
-  right: -20px;
-  width: 120px;
-  height: 120px;
-  border: 2px solid rgba(255,255,255,0.1);
-  border-radius: 50%;
-  pointer-events: none;
+.hero__inner {
+  display: grid;
+  gap: 28px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 28px 20px 0;
 }
 
-.home-header__greeting {
+.hero__greeting {
   display: flex;
   align-items: baseline;
-  gap: 8px;
-  margin-bottom: 12px;
-  position: relative;
+  gap: 10px;
+  color: #cfdcf5;
 }
 
-.home-header__greeting-en {
-  font-family: var(--font-heading);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.7);
-  text-transform: uppercase;
-  letter-spacing: 2px;
+.hero__title-fa {
+  display: block;
+  font-family: var(--font-farsi-display);
+  font-weight: 400;
+  font-size: clamp(3.25rem, 15vw, 6rem);
+  line-height: 1.25;
+  text-align: left;
 }
 
-.home-header__greeting-fa {
-  font-family: var(--font-farsi);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.55);
-  opacity: 1;
+.hero__title-en {
+  display: block;
+  font-size: clamp(1.375rem, 5vw, 1.875rem);
 }
 
-.home-header__title {
-  margin-bottom: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  position: relative;
+.hero__desc {
+  max-width: 46ch;
+  margin-top: 14px;
+  color: #dbe5f8;
 }
 
-.home-header__title-fa {
-  font-family: var(--font-farsi);
-  font-size: 2.4rem;
-  font-weight: 900;
-  line-height: 1.3;
-  letter-spacing: 0;
-  /* Override gradient on mobile — use white */
-  background: none;
-  -webkit-background-clip: unset;
-  -webkit-text-fill-color: white;
-  background-clip: unset;
-  color: white;
+.hero__actions {
+  margin-top: 24px;
 }
 
-.home-header__title-en {
-  font-family: var(--font-heading);
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.75);
-  letter-spacing: -0.01em;
-}
-
-.home-header__desc {
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.55);
-  font-weight: 500;
-  line-height: 1.5;
-  position: relative;
-}
-
-/* Quick Stats — hidden on mobile, shown on desktop */
-.home-header__stats {
-  display: none;
-}
-
-/* ── Chapters Section ── */
-.chapters-section {
-  padding: 20px 16px 0;
-  max-width: 700px;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.chapters-section__label {
+.hero__progress {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-family: var(--font-heading);
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--color-text-tertiary);
-  margin-bottom: 16px;
-  padding-left: 4px;
+  gap: 14px;
+  margin-top: 20px;
+  max-width: 420px;
+  font-size: 0.9375rem;
+  color: #dbe5f8;
 }
 
-.chapters-grid {
+.hero__progress-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.2);
+  overflow: hidden;
+}
+
+.hero__progress-fill {
+  height: 100%;
+  min-width: 8px;
+  border-radius: 4px;
+  background: var(--zaferan);
+}
+
+/* The family stands in front of the arch, not inside it */
+.hero__scene {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 400px);
+  padding: 34px 0 0;
+}
+
+.hero__arch {
+  position: absolute;
+  inset: 0 7% 0;
+  clip-path: var(--arch);
+  background: var(--zaferan);
+  padding: 8px 8px 0;
+}
+
+.hero__arch-pane {
+  display: block;
+  width: 100%;
+  height: 100%;
+  clip-path: var(--arch);
+  background: linear-gradient(#17a7ad, #bfe6e3 72%);
+}
+
+.hero__family {
+  position: relative;
+  width: 100%;
+  padding: 36px 0 6px;
+}
+
+/* ── Lessons ── */
+.lessons {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 32px 16px 40px;
+}
+
+.lessons__title {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.lessons__grid {
+  display: grid;
+  gap: 14px;
+}
+
+.lesson-card {
+  display: flex;
+  gap: 16px;
+  height: 100%;
+  padding: 14px 16px 14px 14px;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-l);
+  transition: border-color 0.15s;
+}
+
+.lesson-card:hover {
+  border-color: var(--firoozeh-bright);
+}
+
+.lesson-card--current,
+.lesson-card--current:hover {
+  border-color: var(--zaferan);
+}
+
+.lesson-card__arch {
+  --thickness: 4px;
+  flex: none;
+  align-self: stretch;
+  width: 100px;
+  min-height: 138px;
+}
+
+.lesson-card__arch img {
+  position: absolute;
+  inset: auto 0 0;
+  margin: 0 auto;
+  max-width: 94%;
+  height: 76%;
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.lesson-card__body {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
 }
 
-/* ── Chapter Card ── */
-.chapter-card {
+.lesson-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lesson-card__number {
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+.lesson-card__farsi {
+  font-family: var(--font-farsi-display);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--firoozeh);
+}
+
+.lesson-card__topic {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.lesson-card__about {
+  margin: 4px 0 12px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.lesson-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.lesson-card__done {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--sabz);
+}
+
+.lesson-card__next {
+  padding: 2px 11px;
+  border-radius: 99px;
+  background: var(--zaferan-pale);
+  color: #7a4f00;
+}
+
+.glossary-link {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 18px 16px;
-  border-radius: var(--radius-lg);
-  text-decoration: none;
-  color: inherit;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  border: 1.5px solid var(--color-border);
-  position: relative;
+  margin-top: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius-l);
+  background: var(--firoozeh-pale);
+  color: #0a4f58;
 }
 
-.chapter-card:hover {
-  border-color: var(--color-primary);
-  box-shadow: 0 4px 20px rgba(15, 118, 110, 0.08);
+.glossary-link:hover .glossary-link__title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
-.chapter-card--complete {
-  border-color: var(--color-correct-bg);
-  background: linear-gradient(135deg, rgba(220, 252, 231, 0.3) 0%, rgba(255,255,255,0.7) 100%);
-}
-
-.chapter-card--complete:hover {
-  border-color: var(--color-correct);
-}
-
-.chapter-card--locked {
-  opacity: 0.45;
-  cursor: default;
-  pointer-events: none;
-  background: rgba(255, 255, 255, 0.3);
-}
-
-/* Number Badge */
-.chapter-card__number {
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
-  background: var(--color-primary);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-heading);
-  font-size: 1.35rem;
-  font-weight: 800;
-  flex-shrink: 0;
-  transition: all 0.25s ease;
-}
-
-.chapter-card__number--done {
-  background: var(--color-correct);
-}
-
-.chapter-card__number--locked {
-  background: var(--color-border);
-  color: var(--color-text-tertiary);
-}
-
-/* Info */
-.chapter-card__info {
+.glossary-link__text {
   flex: 1;
-  min-width: 0;
 }
 
-.chapter-card__farsi {
-  font-family: var(--font-farsi);
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: var(--color-text);
-  line-height: 1.4;
-}
-
-.chapter-card__farsi--locked {
-  font-family: var(--font-heading);
-  color: var(--color-text-tertiary);
-}
-
-.chapter-card__meta {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 2px;
-}
-
-.chapter-card__english {
-  font-size: 0.85rem;
-  color: var(--color-text-secondary);
+.glossary-link__title {
+  display: block;
+  font-size: 1.125rem;
   font-weight: 600;
 }
 
-.chapter-card__dot {
-  color: var(--color-border);
-  font-weight: 800;
+.glossary-link__farsi {
+  font-family: var(--font-farsi-display);
+  font-size: 1.75rem;
+  line-height: 1.3;
 }
 
-.chapter-card__translit {
-  font-size: 0.82rem;
-  color: var(--color-primary);
-  font-style: italic;
-  font-weight: 500;
-}
-
-/* Progress inside card */
-.chapter-card__progress {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.chapter-card__progress-track {
-  flex: 1;
-  height: 5px;
-  background: var(--color-border);
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.chapter-card__progress-fill {
-  height: 100%;
-  border-radius: 10px;
-  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-correct) 100%);
-  transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-.chapter-card__progress-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: var(--color-text-tertiary);
-  white-space: nowrap;
-  font-family: var(--font-heading);
-}
-
-/* Arrow */
-.chapter-card__arrow {
-  color: var(--color-text-tertiary);
-  transition: transform 0.2s, color 0.2s;
-  flex-shrink: 0;
-}
-
-.chapter-card:hover .chapter-card__arrow {
-  transform: translateX(3px);
-  color: var(--color-primary);
-}
-
-/* ── Responsive: Small Mobile ── */
-@media (max-width: 400px) {
-  .home-header {
-    padding: 16px 12px 20px;
-  }
-
-  .home-header__content {
-    padding: 22px 18px 20px;
-  }
-
-  .home-header__title-fa {
-    font-size: 2rem;
-  }
-
-  .home-header__title-en {
-    font-size: 1.05rem;
-  }
-
-  .chapters-section {
-    padding: 16px 12px 0;
-  }
-
-  .chapter-card {
-    padding: 14px 12px;
-    gap: 12px;
-  }
-
-  .chapter-card__number {
-    width: 40px;
-    height: 40px;
-    font-size: 1.1rem;
-    border-radius: 12px;
-  }
-
-  .chapter-card__farsi {
-    font-size: 1.15rem;
-  }
-}
-
-/* ── Responsive: Tablet ── */
 @media (min-width: 768px) {
-  .home-header {
-    padding: 32px 32px 32px;
-  }
-
-  .home-header__content {
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 36px 32px 32px;
-  }
-
-  .home-header__title-fa {
-    font-size: 2.8rem;
-  }
-
-  .home-header__title-en {
-    font-size: 1.4rem;
-  }
-
-  .home-header__motif {
-    width: 400px;
-    height: 400px;
-    top: -100px;
-    right: 0;
-  }
-
-  .chapters-section {
-    padding: 24px 32px 0;
-  }
-}
-
-/* ── Responsive: Desktop / Laptop ── */
-@media (min-width: 1024px) {
-  .home {
-    padding-bottom: 0;
-    display: flex;
-    align-items: stretch;
-    min-height: 100vh;
-  }
-
-  .home__layout {
-    flex-direction: row;
-    width: 100%;
-    max-width: 1400px;
-    margin: 0 auto;
-    gap: 0;
-  }
-
-  /* Header becomes a sticky left sidebar panel — reset hero card */
-  .home-header {
-    position: sticky;
-    top: 0;
-    align-self: flex-start;
-    width: 440px;
-    min-width: 440px;
-    min-height: 100vh;
-    padding: 80px 48px 48px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    border-right: 1px solid var(--color-border);
-    background: linear-gradient(
-      180deg,
-      rgba(204, 251, 241, 0.08) 0%,
-      var(--color-bg) 50%,
-      rgba(254, 243, 199, 0.06) 100%
-    );
-  }
-
-  .home-header__motif {
-    width: 500px;
-    height: 500px;
-    top: -150px;
-    right: -100px;
-    opacity: 0.6;
-  }
-
-  .home-header__motif-2 {
-    width: 300px;
-    height: 300px;
-    bottom: -50px;
-    left: -80px;
-    opacity: 0.3;
-  }
-
-  /* Reset hero card back to transparent sidebar style */
-  .home-header__content {
-    max-width: none;
-    margin: 0;
-    background: none;
-    border-radius: 0;
-    padding: 0;
-    color: var(--color-text);
-    overflow: visible;
-  }
-
-  .home-header__content::before,
-  .home-header__content::after {
-    display: none;
-  }
-
-  .home-header__greeting-en {
-    font-size: 0.85rem;
-    color: var(--color-primary);
-  }
-
-  .home-header__greeting-fa {
-    color: var(--color-primary-dark);
-    opacity: 0.7;
-  }
-
-  .home-header__title-fa {
-    font-size: 3.2rem;
-    background: linear-gradient(135deg, var(--color-text) 0%, var(--color-primary-dark) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    color: var(--color-text);
-  }
-
-  .home-header__title-en {
-    font-size: 1.6rem;
-    color: var(--color-text-secondary);
-  }
-
-  .home-header__desc {
-    font-size: 1.05rem;
-    margin-top: 4px;
-    color: var(--color-text-tertiary);
-  }
-
-  /* Show stats on desktop */
-  .home-header__stats {
-    display: flex;
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
     align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    margin-top: 32px;
-    padding: 18px 20px;
-    background: rgba(255, 255, 255, 0.6);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
+    gap: 40px;
+    padding: 32px 32px 0;
   }
 
-  .home-header__stat {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
+  .hero__text {
+    padding-bottom: 44px;
   }
 
-  .home-header__stat-num {
-    font-family: var(--font-heading);
-    font-size: 1.6rem;
-    font-weight: 800;
-    color: var(--color-primary);
+  .hero__scene {
+    align-self: end;
+    width: 100%;
   }
 
-  .home-header__stat-label {
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--color-text-tertiary);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+  .lessons {
+    padding: 44px 32px 64px;
   }
 
-  .home-header__stat-divider {
-    width: 1px;
-    height: 36px;
-    background: var(--color-border);
-    flex-shrink: 0;
+  .lessons__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
   }
 
-  /* Chapters take the right side */
-  .chapters-section {
-    flex: 1;
-    max-width: none;
-    padding: 64px 48px 104px 56px;
-    margin: 0;
-    overflow-y: auto;
+  .lesson-card__arch {
+    width: 112px;
+    min-height: 152px;
   }
 
-  .chapters-section__label {
-    margin-bottom: 20px;
-    font-size: 0.85rem;
-  }
-
-  .chapters-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-    gap: 14px;
-    max-width: 860px;
-  }
-
-  .chapter-card {
-    padding: 20px 20px;
-    gap: 20px;
-  }
-
-  .chapter-card__number {
-    width: 52px;
-    height: 52px;
-    font-size: 1.4rem;
-  }
-
-  .chapter-card__farsi {
-    font-size: 1.4rem;
-  }
-}
-
-/* ── Responsive: Extra wide ── */
-@media (min-width: 1440px) {
-  .home-header {
-    width: 520px;
-    min-width: 520px;
-    padding: 80px 64px 48px;
-  }
-
-  .home-header__title-fa {
-    font-size: 3.5rem;
-  }
-
-  .home-header__title-en {
-    font-size: 1.75rem;
-  }
-
-  .chapters-section {
-    padding: 72px 64px 112px 72px;
+  .glossary-link {
+    margin-top: 18px;
+    padding: 22px 28px;
   }
 }

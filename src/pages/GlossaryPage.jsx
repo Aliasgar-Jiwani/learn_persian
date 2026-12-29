@@ -74,12 +74,12 @@ export default function GlossaryPage() {
       <header className="glossary-header">
         <div className="glossary-header__top">
           <Link to="/" className="glossary-back" aria-label="Back to Home">
-            <ArrowLeft size={20} />
+            <ArrowLeft size={18} aria-hidden="true" /> All lessons
           </Link>
           <div className="glossary-header__titles">
             <h1 className="glossary-header__title-fa" dir="rtl">{supplementary.title}</h1>
             <p className="glossary-header__title-en">
-              {supplementary.title_english} · {supplementary.entry_count} entries
+              {supplementary.title_english}
             </p>
           </div>
         </div>
@@ -92,7 +92,7 @@ export default function GlossaryPage() {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search Persian, transliteration, or English..."
+            placeholder="Search in Persian or English"
             className="glossary-search__input"
             aria-label="Search glossary"
           />
@@ -109,12 +109,13 @@ export default function GlossaryPage() {
         </div>
 
         {/* Type Filters */}
-        <div className="glossary-filters" role="tablist" aria-label="Entry type filter">
+        <div className="glossary-filters" role="group" aria-label="Type of entry">
           {FILTERS.map((f) => (
             <button
               key={f.key}
               type="button"
               className={`glossary-filter-btn ${activeFilter === f.key ? 'glossary-filter-btn--active' : ''}`}
+              aria-pressed={activeFilter === f.key}
               onClick={() => setActiveFilter(f.key)}
             >
               <span>{f.label}</span>
@@ -152,17 +153,17 @@ export default function GlossaryPage() {
 
         {grouped.length === 0 ? (
           <div className="glossary-empty">
-            <p>No matching entries found.</p>
+            <p>No words match. Check the spelling, or clear the filters to search all {ENTRIES.length} entries.</p>
             <button
               type="button"
-              className="glossary-empty__reset"
+              className="btn btn--primary"
               onClick={() => {
                 setQuery('');
                 setActiveFilter('all');
                 setActiveLetter('all');
               }}
             >
-              Reset filters
+              Clear filters
             </button>
           </div>
         ) : (
@@ -175,7 +176,7 @@ export default function GlossaryPage() {
 
               <div className="glossary-list">
                 {items.map((entry) => (
-                  <article key={entry.id} className="glossary-card glass">
+                  <article key={entry.id} className="glossary-card">
                     <div className="glossary-card__main">
                       <div className="glossary-card__left">
                         <div className="glossary-card__english-row">
@@ -203,14 +204,14 @@ export default function GlossaryPage() {
                     {entry.verb_stems && (
                       <div className="glossary-card__stems">
                         <div className="glossary-stem">
-                          <span className="glossary-stem__label">Present stem:</span>
+                          <span className="glossary-stem__label">Present stem</span>
                           <span className="glossary-stem__fa" dir="rtl">{entry.verb_stems.present.farsi}</span>
-                          <span className="glossary-stem__tr">({entry.verb_stems.present.transliteration})</span>
+                          <span className="glossary-stem__tr">{entry.verb_stems.present.transliteration}</span>
                         </div>
                         <div className="glossary-stem">
-                          <span className="glossary-stem__label">Past stem:</span>
+                          <span className="glossary-stem__label">Past stem</span>
                           <span className="glossary-stem__fa" dir="rtl">{entry.verb_stems.past.farsi}</span>
-                          <span className="glossary-stem__tr">({entry.verb_stems.past.transliteration})</span>
+                          <span className="glossary-stem__tr">{entry.verb_stems.past.transliteration}</span>
                         </div>
                       </div>
                     )}

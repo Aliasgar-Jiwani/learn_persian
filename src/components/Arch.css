@@ -1,0 +1,24 @@
+.arch {
+  --pane: #dcedf4;
+  --frame: var(--firoozeh);
+  --thickness: 5px;
+  display: block;
+  clip-path: var(--arch);
+  background: var(--frame);
+  padding: var(--thickness) var(--thickness) 0;
+}
+
+.arch__pane {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: calc(100% + 1px); /* overlap the frame, so no hairline shows under the pane */
+  clip-path: var(--arch);
+  background: var(--pane);
+}
+
+.arch--saffron { --pane: #fdeecb; --frame: var(--zaferan); }
+.arch--mint { --pane: #dcf1e4; --frame: #2f9565; }
+.arch--rose { --pane: #fae3e4; --frame: #c4475b; }

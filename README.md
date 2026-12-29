@@ -1,14 +1,23 @@
 # Learn Persian (فارسی بیاموزید)
 
-A modern, interactive web application designed to help users learn the Persian (Farsi) language. The application features a premium, responsive glassmorphic UI, native audio integration, and a variety of interactive exercises to master vocabulary, grammar patterns, and reading comprehension.
+A modern, interactive web application designed to help users learn the Persian (Farsi) language. It has pictures and recorded audio for every lesson, plus exercises to practise vocabulary, grammar patterns and reading.
 
 ## Features
 
-- **Premium UI/UX:** A beautiful, responsive design system utilizing CSS variables, glassmorphism, and smooth micro-animations.
+- **Illustrated throughout:** Every word has a picture. People are always drawn in modest Islamic dress: hijab for women and girls, thobe with ghutra or kufi for men and boys.
+- **Design based on Persian tilework:** Lapis, turquoise and saffron colours, and pictures framed in the pointed Persian arch. Works on phones and desktops.
+- **Pick up where you left off:** The home page links to the next unfinished section, and word lists remember your place.
 - **Interactive Exercises:** Multiple exercise types including Fill in the Blanks, Multiple Choice (MCQ), Word Matching, and Sentence Rearrangement.
 - **Audio Integration:** Pre-generated native Persian text-to-speech audio for vocabulary words and sentences.
 - **Local Progress Tracking:** Automatically saves your chapter completion and exercise scores locally in your browser.
 - **Structured Learning:** Organized into chapters focusing on specific vocabulary sets, grammar patterns, and reading materials.
+
+## Pictures
+
+- Illustrations live in `src/assets/images/`. To replace one, overwrite the file and keep its name.
+- Files starting with `w_` explain one word, such as `w_hair.webp` or `w_tall.webp`.
+- `src/data/artMap.json` says which picture each English word uses: `fig` is an illustration, `ico` an object icon, `txt` large Persian type, `col` a colour, `cal` a calendar page, and `badge` a small icon in the corner.
+- Object icons in `src/data/icons/` come from [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT licence).
 
 ## Tech Stack
 

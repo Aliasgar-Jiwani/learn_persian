@@ -1,6 +1,27 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useCallback } from 'react';
 
 const STORAGE_KEY = 'learnpersian_progress';
+
+export const SECTIONS = ['vocabulary', 'patterns', 'reading', 'exercises', 'summary'];
+
+/** First unfinished section of a lesson, or null when the lesson is complete. */
+export function nextSection(chapterProgress) {
+  return SECTIONS.find(s => !chapterProgress?.[s]) || null;
+}
+
+/** Everything saved so far, plus where the learner should go next. */
+export function getJourney(chapters) {
+  const all = loadProgress();
+  const done = chapters.reduce((n, c) => n + SECTIONS.filter(s => all[c.id]?.[s]).length, 0);
+  const inProgress = chapters.filter(c => SECTIONS.some(s => all[c.id]?.[s]) && nextSection(all[c.id]));
+  const current = inProgress[0] || chapters.find(c => nextSection(all[c.id])) || null;
+  return {
+    done,
+    total: chapters.length * SECTIONS.length,
+    current,
+    section: current ? nextSection(all[current.id]) : null,
+  };
+}
 
 function loadProgress() {
   try {
@@ -64,9 +85,8 @@ export function useProgress(chapterId) {
   }, [chapterId]);
 
   const getCompletionPercent = useCallback(() => {
-    const sections = ['vocabulary', 'patterns', 'reading', 'exercises', 'summary'];
-    const completed = sections.filter(s => chapterProgress[s]).length;
-    return Math.round((completed / sections.length) * 100);
+    const completed = SECTIONS.filter(s => chapterProgress[s]).length;
+    return Math.round((completed / SECTIONS.length) * 100);
   }, [chapterProgress]);
 
   return {

@@ -1,0 +1,19 @@
+.tiles {
+  display: inline-flex;
+  gap: 5px;
+  padding: 2px;
+}
+
+.tiles__tile {
+  width: 13px;
+  height: 13px;
+  rotate: 45deg;
+  border: 2px solid var(--line-strong);
+  border-radius: 2px;
+  scale: 0.85;
+}
+
+.tiles__tile--done {
+  background: var(--firoozeh-bright);
+  border-color: var(--firoozeh);
+}
